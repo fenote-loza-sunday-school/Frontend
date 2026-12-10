@@ -1,0 +1,44 @@
+{
+  "admin": {
+    "userId": "mock-admin",
+    "firstName": "ሰላም",
+    "lastName": "ተስፋዬ",
+    "roles": ["admin"],
+    "studentId": null
+  },
+  "super_admin": {
+    "userId": "mock-super-admin",
+    "firstName": "ዳዊት",
+    "lastName": "መኮንን",
+    "roles": ["super_admin"],
+    "studentId": null
+  },
+  "coordinator": {
+    "userId": "mock-coordinator",
+    "firstName": "ሩት",
+    "lastName": "አለሙ",
+    "roles": ["coordinator"],
+    "studentId": null
+  },
+  "teacher": {
+    "userId": "mock-teacher",
+    "firstName": "ሳሙኤል",
+    "lastName": "ታደሰ",
+    "roles": ["teacher"],
+    "studentId": null
+  },
+  "parent": {
+    "userId": "mock-parent",
+    "firstName": "መሰረት",
+    "lastName": "ከበደ",
+    "roles": ["parent"],
+    "studentId": null
+  },
+  "student": {
+    "userId": "mock-student",
+    "firstName": "አቤል",
+    "lastName": "ከበደ",
+    "roles": ["student"],
+    "studentId": "stu-0001"
+  }
+}

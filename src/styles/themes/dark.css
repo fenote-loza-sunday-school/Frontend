@@ -1,0 +1,96 @@
+/*
+ * Dark theme. Applied when <html data-theme="dark"> (ThemeProvider sets it from the
+ * user's choice: light | dark | system). Built from the logo: night navy grounds, gold accents.
+ *
+ * The base block repeats on every [data-surface] element so it beats the light surface
+ * overrides in light.css (closer declarations win for custom properties). It MUST define every
+ * token a light surface sets; src/styles/tokens.test.ts checks that, and the contrast of every pair.
+ * Only SEMANTIC tokens are overridden — never palette steps.
+ */
+[data-theme="dark"],
+[data-theme="dark"] [data-surface] {
+  color-scheme: dark;
+
+  --color-bg: var(--palette-night-950);
+  --color-surface: var(--palette-night-900);
+  --color-surface-muted: var(--palette-night-850);
+  --color-surface-raised: var(--palette-night-850);
+  --color-callout: var(--palette-night-800);
+  --color-text: var(--palette-night-50);
+  --color-text-muted: var(--palette-night-200);
+  --color-text-inverse: var(--palette-primary-900);
+  --color-text-inverse-muted: var(--palette-primary-700);
+  --color-heading: var(--palette-secondary-400);
+  --color-eyebrow: var(--palette-secondary-300);
+  --color-link: var(--palette-accent-300);
+  --color-border: var(--palette-night-700);
+  --color-border-strong: var(--palette-night-500);
+  --color-focus: var(--palette-secondary-400);
+  --color-focus-halo: var(--palette-accent-400);
+
+  --color-brand: var(--palette-primary-800);
+  --color-on-brand: var(--palette-neutral-0);
+  --color-brand-mark: var(--palette-secondary-400);
+
+  --color-action: var(--palette-secondary-500);
+  --color-action-hover: var(--palette-secondary-400);
+  --color-on-action: var(--palette-primary-900);
+  --color-highlight: var(--palette-secondary-500);
+  --color-highlight-hover: var(--palette-secondary-400);
+  --color-on-highlight: var(--palette-primary-900);
+  --color-highlight-border: var(--palette-secondary-500);
+
+  --color-chrome: var(--palette-night-900);
+  --color-on-chrome: var(--palette-night-50);
+  --color-on-chrome-muted: var(--palette-night-200);
+  --color-chrome-accent: var(--palette-secondary-500);
+
+  --color-nav-active: var(--palette-secondary-500);
+  --color-on-nav-active: var(--palette-primary-900);
+  --color-nav-hover: var(--palette-night-800);
+  --color-nav-group: var(--palette-secondary-300);
+
+  --color-success: var(--palette-success-300);
+  --color-success-bg: var(--palette-success-950);
+  --color-danger: var(--palette-danger-300);
+  --color-danger-bg: var(--palette-danger-950);
+  --color-warning: var(--palette-warning-300);
+  --color-warning-bg: var(--palette-warning-950);
+  --color-info: var(--palette-accent-300);
+  --color-info-bg: var(--palette-info-950);
+
+  --color-overlay: rgb(0 0 0 / 0.65);
+  --color-skeleton: var(--palette-night-800);
+}
+
+/* Family portal at night: blue accents instead of gold. */
+[data-theme="dark"] [data-surface="portal"] {
+  --color-heading: var(--palette-accent-300);
+  --color-eyebrow: var(--palette-accent-300);
+  --color-action: var(--palette-accent-300);
+  --color-action-hover: var(--palette-accent-200);
+  --color-nav-active: var(--palette-accent-300);
+  --color-nav-group: var(--palette-accent-300);
+  --color-focus: var(--palette-accent-300);
+}
+
+/* Staff at night: calm slate-blue actions, gold kept for group labels. */
+[data-theme="dark"] [data-surface="staff"] {
+  --color-heading: var(--palette-night-50);
+  --color-action: var(--palette-primary-200);
+  --color-action-hover: var(--palette-primary-100);
+  --color-nav-active: var(--palette-primary-200);
+}
+
+/* Hymns at night: warm ember grounds, parchment text. */
+[data-theme="dark"] [data-surface="hymns"] {
+  --color-bg: var(--palette-ember-950);
+  --color-surface: var(--palette-ember-900);
+  --color-surface-muted: var(--palette-ember-800);
+  --color-surface-raised: var(--palette-ember-800);
+  --color-callout: var(--palette-ember-800);
+  --color-text: var(--palette-secondary-100);
+  --color-text-muted: var(--palette-secondary-200);
+  --color-border: var(--palette-ember-700);
+  --color-nav-hover: var(--palette-ember-800);
+}

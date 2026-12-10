@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "id": "stu-0001",
+      "studentNumber": "G2-2019-0001",
+      "firstName": "Abel",
+      "lastName": "Kebede",
+      "amharicName": "አቤል ከበደ",
+      "baptismName": "ገብረ ማርያም",
+      "gender": "male",
+      "dateOfBirth": "2018-03-14",
+      "enrollmentStatus": "active",
+      "photoUrl": null
+    },
+    {
+      "id": "stu-0002",
+      "studentNumber": "KG-2019-0002",
+      "firstName": "Hanna",
+      "lastName": "Girma",
+      "amharicName": "ሐና ግርማ",
+      "baptismName": "ወለተ ማርያም",
+      "gender": "female",
+      "dateOfBirth": "2021-09-01",
+      "enrollmentStatus": "active",
+      "photoUrl": null
+    }
+  ],
+  "total": 2,
+  "page": 1,
+  "pageSize": 25
+}

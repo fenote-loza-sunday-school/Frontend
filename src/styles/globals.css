@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./themes/light.css";
+@import "./themes/dark.css";
+@import "./base.css";
+
+/* Utilities for tokens that are not in a Tailwind namespace. */
+@utility container-page {
+  width: 100%;
+  max-width: var(--layout-container);
+  margin-inline: auto;
+  padding-inline: var(--layout-gutter);
+}
+@utility min-touch {
+  min-height: var(--layout-touch-target);
+  min-width: var(--layout-touch-target);
+}
+@utility transition-standard {
+  transition-duration: var(--duration-base);
+  transition-timing-function: var(--ease-standard);
+}

@@ -1,0 +1,6 @@
+{
+  "students": { "total": 248, "newThisWeek": 12 },
+  "attendance": { "present": 201, "total": 232 },
+  "pendingRegistrations": 7,
+  "upcomingEvents": 3
+}

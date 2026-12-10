@@ -1,0 +1,95 @@
+import Link from "next/link";
+import type { ReactNode } from "react";
+import { getTranslations } from "next-intl/server";
+import { HELP_LINES, toTelHref } from "@/config/help-lines";
+import { academicYearForDate, todayInEthiopia } from "@/lib/date";
+import { buttonClasses } from "@/components/ui/button";
+import { BrandMark } from "./brand-mark";
+import { LanguageSwitch } from "./language-switch";
+import { ThemeSwitch } from "./theme-switch";
+import { MobileMenu, MobileMenuToggle, PublicNav } from "./public-nav";
+
+/** Header + nav + footer for the public site (Figma 114:2). */
+export async function PublicLayout({
+  children,
+  surface,
+}: {
+  children: ReactNode;
+  surface?: "hymns";
+}) {
+  const t = await getTranslations();
+  const year = academicYearForDate(todayInEthiopia());
+  return (
+    <div className="flex min-h-dvh flex-col" data-surface={surface}>
+      <header
+        className="sticky top-0 z-[var(--z-header)] border-b-2 border-chrome-accent/50 bg-chrome text-on-chrome shadow-sm"
+        data-print="hide"
+      >
+        <div className="container-page flex min-h-[var(--layout-header)] items-center justify-between gap-4 py-3">
+          <Link
+            href="/"
+            aria-label={t("app.homeLink")}
+            className="flex items-center gap-3 no-underline"
+          >
+            <BrandMark size={44} />
+            <span className="flex flex-col">
+              <span className="font-serif text-base font-semibold text-on-chrome md:text-lg">
+                {t("app.name")}
+              </span>
+              <span className="text-xs font-medium text-chrome-accent">
+                {t("app.academicYear", { year })}
+              </span>
+            </span>
+          </Link>
+          <PublicNav className="hidden lg:block" />
+          <div className="flex items-center gap-2.5">
+            <ThemeSwitch className="hidden sm:inline-flex" />
+            <LanguageSwitch />
+            <Link
+              href="/login"
+              className={buttonClasses({
+                variant: "inverse",
+                className: "hidden rounded-full sm:inline-flex",
+              })}
+            >
+              {t("publicNav.login")}
+            </Link>
+            <Link
+              href="/register"
+              className={buttonClasses({
+                variant: "highlight",
+                className: "hidden rounded-full shadow-none sm:inline-flex",
+              })}
+            >
+              {t("publicNav.register")}
+            </Link>
+            <MobileMenuToggle />
+          </div>
+        </div>
+        <MobileMenu />
+      </header>
+      <main id="main" className="flex-1">
+        {children}
+      </main>
+      <footer
+        className="border-t-2 border-chrome-accent/50 bg-chrome py-6 text-on-chrome"
+        data-print="hide"
+      >
+        <div className="container-page flex flex-col items-start justify-between gap-2 sm:flex-row sm:items-center">
+          <p className="text-sm text-on-chrome-muted">{t("footer.copyright", { year })}</p>
+          <p className="text-sm font-semibold text-chrome-accent">
+            <span className="sr-only">{t("footer.helpLines")}: </span>
+            {HELP_LINES.map((n, i) => (
+              <span key={n}>
+                {i > 0 ? " · " : null}
+                <a href={toTelHref(n)} className="no-underline hover:underline">
+                  {n}
+                </a>
+              </span>
+            ))}
+          </p>
+        </div>
+      </footer>
+    </div>
+  );
+}

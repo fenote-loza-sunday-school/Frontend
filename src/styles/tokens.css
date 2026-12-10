@@ -1,0 +1,244 @@
+/*
+ * Fenote Loza v2 — design tokens. SINGLE SOURCE OF TRUTH.
+ *
+ * Tailwind v4 reads this @theme block natively and every entry is emitted as a
+ * CSS custom property on :root (`static` keeps unused ones too).
+ *
+ * Rules (see docs/DESIGN-TOKENS.md):
+ *  - Components use SEMANTIC tokens only (bg-surface, text-text-muted, border-border…).
+ *  - `--palette-*` steps are private to src/styles/**.
+ *  - Brand colours come from the logo (navy + gold, the v1 "ፍ" emblem). Figma
+ *    colours are mapped onto steps of these scales; exact Figma hexes are noted.
+ *  - Never change the logo itself.
+ */
+@theme static {
+  /* Disable Tailwind's default palette: only our tokens exist. */
+  --color-*: initial;
+
+  /* ── Palette: primary (royal navy — logo ground, redesigned home, staff slate) ── */
+  --palette-primary-50: #eef2f7;
+  --palette-primary-100: #d9e1eb;
+  --palette-primary-200: #b4c3d6;
+  --palette-primary-300: #8199b6;
+  --palette-primary-400: #4d6b91;
+  --palette-primary-500: #233d5b; /* Figma staff "slate navy" */
+  --palette-primary-600: #163a63;
+  --palette-primary-700: #0c335d;
+  --palette-primary-800: #062b55; /* BRAND — logo ground / Figma "royal navy" */
+  --palette-primary-900: #12233a; /* Figma "dark navy" text */
+
+  /* ── Palette: secondary (gold — logo glyph, accents, warm surfaces) ── */
+  --palette-secondary-50: #fbf8ef; /* Figma "cream" */
+  --palette-secondary-100: #f6eddf; /* Figma hymns "parchment" */
+  --palette-secondary-200: #ead8bf; /* Figma hymns "sand" */
+  --palette-secondary-300: #e9c97f;
+  --palette-secondary-400: #f3cd6b; /* logo glyph gold (v1 ID card) */
+  --palette-secondary-500: #d6a83a; /* BRAND — Figma "gold" */
+  --palette-secondary-600: #b8892a;
+  --palette-secondary-700: #9a6b1f; /* Figma hymns "ochre" */
+  --palette-secondary-800: #8a6414; /* Figma "muted gold" — gold TEXT on light */
+  --palette-secondary-900: #5c420d;
+
+  /* ── Palette: accent (deep blue — original public site & family portal) ── */
+  --palette-accent-50: #f4f8fd; /* Figma "ice blue" */
+  --palette-accent-100: #eaf1fa; /* Figma "pale blue" callouts */
+  --palette-accent-200: #d5e1ef; /* Figma "blue-gray" borders */
+  --palette-accent-300: #a7c0de;
+  --palette-accent-400: #5b8bc6;
+  --palette-accent-500: #0d4d97; /* Figma "deep blue" */
+  --palette-accent-600: #0b4c87; /* Figma "blue" accents */
+  --palette-accent-700: #0a3e6f;
+  --palette-accent-800: #083159;
+  --palette-accent-900: #062544;
+
+  /* ── Palette: neutral (warm) ── */
+  --palette-neutral-0: #ffffff;
+  --palette-neutral-50: #faf8f5; /* Figma "warm ivory" */
+  --palette-neutral-100: #f3f0eb;
+  --palette-neutral-200: #e6e2dc; /* Figma "warm gray border" */
+  --palette-neutral-300: #d4cec5;
+  --palette-neutral-400: #a39d94;
+  --palette-neutral-500: #6b6356;
+  --palette-neutral-600: #5f5b55; /* Figma "warm gray" muted text */
+  --palette-neutral-700: #45413b;
+  --palette-neutral-800: #2f2c27;
+  --palette-neutral-900: #22201c; /* Figma "warm charcoal" text */
+  --palette-neutral-950: #1a1814;
+
+  /* ── Palette: status ── */
+  --palette-success-50: #ecf7f0;
+  --palette-success-100: #d1ecdb;
+  --palette-success-500: #1f8a4c;
+  --palette-success-700: #166534; /* Figma success */
+  --palette-success-800: #11502a;
+  --palette-danger-50: #fdf0ef;
+  --palette-danger-100: #f9d9d6;
+  --palette-danger-500: #d93b31;
+  --palette-danger-700: #b3261e; /* Figma error */
+  --palette-danger-800: #8c1d17;
+  --palette-warning-50: #fff8e6;
+  --palette-warning-100: #fdecc0;
+  --palette-warning-500: #e0a100;
+  --palette-warning-700: #8a5a00;
+  --palette-warning-800: #6b4500;
+  --palette-info-50: #f4f8fd;
+  --palette-info-100: #eaf1fa;
+  --palette-info-500: #0d4d97;
+  --palette-info-700: #0a3e6f;
+
+  /* ── Logo (v1 "ፍ" emblem, ID-card variant: apps/family-portal registration-wizard).
+     NEVER change these two values — the logo itself must not change. ── */
+  /* NIGHT — dark-theme grounds derived from the logo navy (themes/dark.css only). */
+  --palette-night-950: #0a1422;
+  --palette-night-900: #0f1c2e;
+  --palette-night-850: #14243a;
+  --palette-night-800: #1b2e48;
+  --palette-night-700: #2a3f5c;
+  --palette-night-500: #6f86a6;
+  --palette-night-200: #a9b6c8;
+  --palette-night-50: #e8edf4;
+  /* EMBER — dark grounds for the hymns surface (parchment at night). */
+  --palette-ember-950: #17120b;
+  --palette-ember-900: #201911;
+  --palette-ember-800: #2c2318;
+  --palette-ember-700: #4a3b24;
+  /* Status colours for dark grounds. */
+  --palette-success-300: #7ad3a0;
+  --palette-success-950: #0f2a1c;
+  --palette-danger-300: #ff9a91;
+  --palette-danger-950: #3a1512;
+  --palette-warning-300: #f5c451;
+  --palette-warning-950: #33270a;
+  --palette-info-950: #0d2238;
+
+  --color-logo-ground: #082c53;
+  --color-logo-glyph: #f3cd6b;
+
+  /* ── Semantic colours (default = "public" surface, the redesigned home) ──
+     Surfaces override these in themes/light.css via [data-surface]. */
+  --color-bg: var(--palette-secondary-50);
+  --color-surface: var(--palette-neutral-0);
+  --color-surface-muted: var(--palette-secondary-50);
+  --color-surface-raised: var(--palette-neutral-0);
+  --color-callout: var(--palette-secondary-50);
+  --color-text: var(--palette-primary-900);
+  --color-text-muted: var(--palette-neutral-600);
+  --color-text-inverse: var(--palette-neutral-0);
+  --color-text-inverse-muted: var(--palette-primary-100);
+  --color-heading: var(--palette-primary-800);
+  --color-eyebrow: var(--palette-secondary-800);
+  --color-link: var(--palette-accent-600);
+  --color-border: var(--palette-neutral-200);
+  --color-border-strong: var(--palette-neutral-500);
+  --color-focus: var(--palette-accent-500);
+  --color-focus-halo: var(--palette-secondary-400);
+
+  --color-brand: var(--palette-primary-800);
+  --color-on-brand: var(--palette-neutral-0);
+  --color-brand-mark: var(--palette-secondary-400);
+
+  --color-action: var(--palette-primary-800);
+  --color-action-hover: var(--palette-primary-900);
+  --color-on-action: var(--palette-neutral-0);
+  --color-highlight: var(--palette-secondary-500);
+  --color-highlight-hover: var(--palette-secondary-400);
+  --color-on-highlight: var(--palette-primary-900);
+  --color-highlight-border: var(--palette-secondary-500);
+
+  --color-chrome: var(--palette-primary-800);
+  --color-on-chrome: var(--palette-neutral-0);
+  --color-on-chrome-muted: var(--palette-primary-100);
+  --color-chrome-accent: var(--palette-secondary-500);
+
+  --color-nav-active: var(--palette-secondary-500);
+  --color-on-nav-active: var(--palette-primary-900);
+  --color-nav-hover: var(--palette-secondary-50);
+  --color-nav-group: var(--palette-secondary-800);
+
+  --color-success: var(--palette-success-700);
+  --color-success-bg: var(--palette-success-50);
+  --color-danger: var(--palette-danger-700);
+  --color-danger-bg: var(--palette-danger-50);
+  --color-warning: var(--palette-warning-700);
+  --color-warning-bg: var(--palette-warning-50);
+  --color-info: var(--palette-info-700);
+  --color-info-bg: var(--palette-info-50);
+
+  --color-overlay: rgb(6 43 85 / 0.6);
+  --color-skeleton: var(--palette-neutral-100);
+
+  /* ── Typography ── (fonts are injected by next/font as --font-noto-*) */
+  --font-sans: var(--font-noto-sans-ethiopic), "Nyala", "Abyssinica SIL", system-ui, sans-serif;
+  --font-serif: var(--font-noto-serif-ethiopic), var(--font-noto-sans-ethiopic), "Nyala", serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+
+  /* Line heights are tall on purpose: Ge'ez glyphs need room (Figma: 1.4–1.65). */
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1.6;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.65;
+  --text-base: 1rem;
+  --text-base--line-height: 1.65;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.5;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.5;
+  --text-2xl: 1.5rem;
+  --text-2xl--line-height: 1.45;
+  --text-3xl: 1.875rem;
+  --text-3xl--line-height: 1.4;
+  --text-4xl: 2.5rem;
+  --text-4xl--line-height: 1.4;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ── Spacing (4px base: p-1 = 4px, p-6 = 24px) ── */
+  --spacing: 0.25rem;
+
+  /* ── Radii ── */
+  --radius-sm: 0.5rem; /* 8 — staff controls, nav items */
+  --radius-md: 0.75rem; /* 12 — buttons, inputs, small cards */
+  --radius-lg: 1rem; /* 16 — cards, panels */
+  --radius-full: 9999px;
+
+  /* ── Shadows (from Figma) ── */
+  --shadow-xs: 0 1px 1px rgb(0 0 0 / 0.05);
+  --shadow-sm: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-md: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+
+  /* ── Breakpoints (Figma frames: 390 mobile, 768 tablet, 1280 desktop) ── */
+  --breakpoint-*: initial;
+  --breakpoint-sm: 24.375rem; /* 390 */
+  --breakpoint-md: 48rem; /* 768 */
+  --breakpoint-lg: 80rem; /* 1280 */
+
+  /* ── Motion ── */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-emphasized: cubic-bezier(0.3, 0, 0, 1.3);
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 320ms;
+
+  /* ── Z-index layers ── */
+  --z-base: 0;
+  --z-dropdown: 1000;
+  --z-sticky: 1100;
+  --z-header: 1200;
+  --z-overlay: 1300;
+  --z-modal: 1400;
+  --z-toast: 1500;
+  --z-tooltip: 1600;
+
+  /* ── Layout constants ── */
+  --layout-container: 80rem; /* 1280 */
+  --layout-gutter: 1.5rem; /* 24 public */
+  --layout-gutter-staff: 2rem; /* 32 staff */
+  --layout-sidebar: 16.25rem; /* 260 */
+  --layout-header: 4.375rem; /* 70: 12 + 44 + 13 + 1 border (Figma 114:4, 42:4) */
+  --layout-bottom-nav: 4rem; /* 64 mobile bottom nav */
+  --layout-touch-target: 2.75rem; /* 44 */
+}

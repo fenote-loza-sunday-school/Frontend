@@ -1,0 +1,18 @@
+[
+  {
+    "id": "class-kg",
+    "name": "KG",
+    "ageGroupMin": 4,
+    "ageGroupMax": 6,
+    "telegramUrl": null,
+    "academicYearId": "ay-2019"
+  },
+  {
+    "id": "class-g2",
+    "name": "2ኛ ክፍል",
+    "ageGroupMin": 8,
+    "ageGroupMax": 8,
+    "telegramUrl": "https://t.me/fenoteloza_g2",
+    "academicYearId": "ay-2019"
+  }
+]

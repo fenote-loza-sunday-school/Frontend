@@ -1,0 +1,61 @@
+/*
+ * Light theme surfaces. The three Figma palettes are the same tokens, scoped by
+ * the layout that owns the page:
+ *   (default)                → redesigned home: royal navy + gold + cream
+ *   [data-surface="portal"]  → original public/family portal: deep blue + ice blue
+ *   [data-surface="staff"]   → staff/admin: slate navy + warm ivory + muted gold
+ *   [data-surface="hymns"]   → hymns page: parchment + sand + ochre
+ * Only SEMANTIC tokens are overridden here — never palette steps.
+ * Dark mode: themes/dark.css (derived from the logo; no Figma source yet — review with design).
+ */
+[data-surface="portal"] {
+  --color-bg: var(--palette-accent-50);
+  --color-surface-muted: var(--palette-accent-50);
+  --color-callout: var(--palette-accent-100);
+  --color-text: var(--palette-neutral-900);
+  --color-heading: var(--palette-accent-500);
+  --color-eyebrow: var(--palette-accent-600);
+  --color-link: var(--palette-accent-500);
+  --color-border: var(--palette-accent-200);
+  --color-action: var(--palette-accent-500);
+  --color-action-hover: var(--palette-accent-700);
+  --color-chrome: var(--palette-accent-500);
+  --color-nav-active: var(--palette-accent-500);
+  --color-on-nav-active: var(--palette-neutral-0);
+  --color-nav-hover: var(--palette-accent-100);
+  --color-nav-group: var(--palette-accent-600);
+  --color-focus: var(--palette-accent-500);
+}
+
+[data-surface="staff"] {
+  --color-bg: var(--palette-neutral-50);
+  --color-surface-muted: var(--palette-neutral-50);
+  --color-callout: var(--palette-neutral-50);
+  --color-text: var(--palette-neutral-900);
+  --color-heading: var(--palette-neutral-900);
+  --color-eyebrow: var(--palette-secondary-800);
+  --color-link: var(--palette-primary-500);
+  --color-border: var(--palette-neutral-200);
+  --color-action: var(--palette-primary-500);
+  --color-action-hover: var(--palette-primary-800);
+  --color-chrome: var(--palette-neutral-0);
+  --color-on-chrome: var(--palette-neutral-900);
+  --color-on-chrome-muted: var(--palette-neutral-600);
+  --color-chrome-accent: var(--palette-secondary-800);
+  --color-nav-active: var(--palette-primary-500);
+  --color-on-nav-active: var(--palette-neutral-0);
+  --color-nav-hover: var(--palette-neutral-100);
+  --color-nav-group: var(--palette-secondary-800);
+  --color-focus: var(--palette-primary-500);
+}
+
+[data-surface="hymns"] {
+  --color-bg: var(--palette-secondary-100);
+  --color-surface-muted: var(--palette-secondary-100);
+  --color-callout: var(--palette-secondary-100);
+  --color-text: var(--palette-neutral-900);
+  --color-heading: var(--palette-neutral-900);
+  /* Figma ochre #9a6b1f on parchment is 4.02:1 (fails AA) → ochre only for borders/large text; eyebrow text uses gold-800. */
+  --color-eyebrow: var(--palette-secondary-800);
+  --color-border: var(--palette-secondary-200);
+}
