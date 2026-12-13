@@ -1,5 +1,6 @@
 "use client";
 
+import type { ReactNode } from "react";
 import Link from "next/link";
 import type { Route } from "next";
 import { usePathname } from "next/navigation";
@@ -64,20 +65,22 @@ export function MobileMenuToggle() {
       aria-expanded={mobileMenuOpen}
       aria-controls="public-mobile-menu"
       onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-      className="md:hidden"
+      className="lg:hidden"
     />
   );
 }
 
-export function MobileMenu() {
+/** Collapsed nav below lg. `children` holds header actions that are hidden on small screens. */
+export function MobileMenu({ children }: { children?: ReactNode }) {
   const { mobileMenuOpen } = useUi();
   return (
     <div
       id="public-mobile-menu"
       hidden={!mobileMenuOpen}
-      className="border-t border-on-chrome/20 px-4 pb-4 md:hidden"
+      className="border-t border-on-chrome/20 px-4 pb-4 lg:hidden"
     >
       <PublicNav className="pt-3 [&_ul]:flex-col [&_ul]:items-stretch" />
+      {children}
     </div>
   );
 }

@@ -43,13 +43,13 @@ export async function PublicLayout({
           </Link>
           <PublicNav className="hidden lg:block" />
           <div className="flex items-center gap-2.5">
-            <ThemeSwitch className="hidden sm:inline-flex" />
+            <ThemeSwitch className="max-md:hidden" />
             <LanguageSwitch />
             <Link
               href="/login"
               className={buttonClasses({
                 variant: "inverse",
-                className: "hidden rounded-full sm:inline-flex",
+                className: "rounded-full max-md:hidden",
               })}
             >
               {t("publicNav.login")}
@@ -58,7 +58,7 @@ export async function PublicLayout({
               href="/register"
               className={buttonClasses({
                 variant: "highlight",
-                className: "hidden rounded-full shadow-none sm:inline-flex",
+                className: "rounded-full shadow-none max-md:hidden",
               })}
             >
               {t("publicNav.register")}
@@ -66,7 +66,31 @@ export async function PublicLayout({
             <MobileMenuToggle />
           </div>
         </div>
-        <MobileMenu />
+        <MobileMenu>
+          <div className="flex flex-col gap-3 border-t border-on-chrome/20 pt-4 md:hidden">
+            <ThemeSwitch className="self-start" />
+            <Link
+              href="/login"
+              className={buttonClasses({
+                variant: "inverse",
+                fullWidth: true,
+                className: "rounded-full",
+              })}
+            >
+              {t("publicNav.login")}
+            </Link>
+            <Link
+              href="/register"
+              className={buttonClasses({
+                variant: "highlight",
+                fullWidth: true,
+                className: "rounded-full shadow-none",
+              })}
+            >
+              {t("publicNav.register")}
+            </Link>
+          </div>
+        </MobileMenu>
       </header>
       <main id="main" className="flex-1">
         {children}
