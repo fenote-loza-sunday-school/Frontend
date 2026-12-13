@@ -26,19 +26,38 @@ export async function RegistrationGuide() {
             content: (
               <div className="grid gap-6 rounded-lg border border-border bg-surface-muted p-6 md:grid-cols-[1fr_auto] md:p-8">
                 <div className="space-y-4">
-                  <p className="text-sm font-semibold text-eyebrow">{t(`steps.${step}.subtitle`)}</p>
-                  <h3 className="font-serif text-2xl font-semibold text-heading">{t(`steps.${step}.title`)}</h3>
+                  <p className="text-sm font-semibold text-eyebrow">
+                    {t(`steps.${step}.subtitle`)}
+                  </p>
+                  <h3 className="font-serif text-2xl font-semibold text-heading">
+                    {t(`steps.${step}.title`)}
+                  </h3>
                   <ul className="space-y-2">
                     {[t(`steps.${step}.item1`), t(`steps.${step}.item2`)].map((item) => (
-                      <li key={item} className="flex items-start gap-3 rounded-md border border-border bg-surface p-3 text-text">
-                        <Icon name="checkCircle" size={18} className="mt-0.5 shrink-0 text-success" />
+                      <li
+                        key={item}
+                        className="flex items-start gap-3 rounded-md border border-border bg-surface p-3 text-text"
+                      >
+                        <Icon
+                          name="checkCircle"
+                          size={18}
+                          className="mt-0.5 shrink-0 text-success"
+                        />
                         {item}
                       </li>
                     ))}
                   </ul>
-                  <p className="text-sm text-text-muted">{t("guideHelp", { phones: HELP_LINES.join(" · ") })}</p>
+                  <p className="text-sm text-text-muted">
+                    {t("guideHelp", { phones: HELP_LINES.join(" · ") })}
+                  </p>
                 </div>
-                <Image src="/images/home-church.png" alt={t("guideImageAlt")} width={299} height={400} className="hidden h-64 w-48 rounded-lg object-cover md:block" />
+                <Image
+                  src="/images/home-church.png"
+                  alt={t("guideImageAlt")}
+                  width={299}
+                  height={400}
+                  className="hidden h-64 w-48 rounded-lg object-cover md:block"
+                />
               </div>
             ),
           }))}

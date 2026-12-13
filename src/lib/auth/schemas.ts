@@ -26,13 +26,22 @@ const password = z.string().min(PASSWORD_MIN_LENGTH).max(PASSWORD_MAX_LENGTH);
 /** Request bodies — also used for client-side form validation before submitting. */
 export const staffLoginRequestSchema = z.object({ email: z.email("validation.email"), password });
 /** Messages are i18n keys (see useZodForm). */
-const phone = z.string().trim().min(1, "validation.required").refine(isValidPhoneNumber, "validation.phone");
+const phone = z
+  .string()
+  .trim()
+  .min(1, "validation.required")
+  .refine(isValidPhoneNumber, "validation.phone");
 export const parentLoginRequestSchema = z.object({ phone, password });
 export const parentRegisterRequestSchema = parentLoginRequestSchema.extend({
   parentName: z.string().trim().min(2, "validation.required").max(200),
 });
 export const studentLoginRequestSchema = z.object({
-  studentId: z.string().trim().toUpperCase().min(1, "validation.required").refine(isValidStudentId, "validation.studentId"),
+  studentId: z
+    .string()
+    .trim()
+    .toUpperCase()
+    .min(1, "validation.required")
+    .refine(isValidStudentId, "validation.studentId"),
   password: z.string().min(1, "validation.required").max(128),
 });
 

@@ -4,7 +4,17 @@ import { type ChangeEvent, useState } from "react";
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import { Alert } from "@/components/feedback/alert";
-import { Badge, Button, Card, FormField, Icon, Input, Radio, Select, Textarea } from "@/components/ui";
+import {
+  Badge,
+  Button,
+  Card,
+  FormField,
+  Icon,
+  Input,
+  Radio,
+  Select,
+  Textarea,
+} from "@/components/ui";
 import { classForAge } from "@/config/classes";
 import { PASSWORD_MIN_LENGTH } from "@/config/constants";
 import { getAge } from "@/lib/date/age";
@@ -12,7 +22,13 @@ import { formatIsoAsEthiopian } from "@/lib/date/ethiopian";
 import { validateFile } from "@/lib/api/upload";
 import { useZodForm } from "@/lib/forms/use-zod-form";
 import { registerStudent } from "../api";
-import { RELATIONSHIPS, type RegistrationFields, type RegistrationResult, SECULAR_GRADES, registrationFieldsSchema } from "../schemas";
+import {
+  RELATIONSHIPS,
+  type RegistrationFields,
+  type RegistrationResult,
+  SECULAR_GRADES,
+  registrationFieldsSchema,
+} from "../schemas";
 
 const EMPTY: Record<keyof RegistrationFields, string> = {
   englishName: "",
@@ -50,7 +66,11 @@ export function ChildRegistrationForm({ parentName, phone = "" }: Props) {
   return <ChildForm key={formKey} parentName={parentName} phone={phone} onDone={setResult} />;
 }
 
-function ChildForm({ parentName, phone, onDone }: Props & { phone: string; onDone: (result: RegistrationResult) => void }) {
+function ChildForm({
+  parentName,
+  phone,
+  onDone,
+}: Props & { phone: string; onDone: (result: RegistrationResult) => void }) {
   const t = useTranslations();
   const locale = useLocale();
   const form = useZodForm(registrationFieldsSchema, { ...EMPTY, parentName, phone } as never);
@@ -98,7 +118,9 @@ function ChildForm({ parentName, phone, onDone }: Props & { phone: string; onDon
         setUpload(controller);
         setProgress(0);
         try {
-          onDone(await registerStudent(body, { signal: controller.signal, onProgress: setProgress }));
+          onDone(
+            await registerStudent(body, { signal: controller.signal, onProgress: setProgress }),
+          );
         } finally {
           setProgress(null);
           setUpload(null);
@@ -106,7 +128,9 @@ function ChildForm({ parentName, phone, onDone }: Props & { phone: string; onDon
       })}
     >
       <Card padding="lg" className="space-y-4">
-        <h2 className="font-serif text-xl font-semibold text-heading">{t("register.childTitle")}</h2>
+        <h2 className="font-serif text-xl font-semibold text-heading">
+          {t("register.childTitle")}
+        </h2>
         <div className="grid gap-4 md:grid-cols-2">
           <FormField label={t("register.amharicName")} error={form.error("amharicName")} required>
             <Input {...form.field("amharicName")} lang="am" />
@@ -123,23 +147,39 @@ function ChildForm({ parentName, phone, onDone }: Props & { phone: string; onDon
               {radio("gender", "male", t("register.male"))}
               {radio("gender", "female", t("register.female"))}
             </div>
-            {form.error("gender") ? <p className="text-sm text-danger">{form.error("gender")}</p> : null}
+            {form.error("gender") ? (
+              <p className="text-sm text-danger">{form.error("gender")}</p>
+            ) : null}
           </fieldset>
           <FormField
             label={t("register.dob")}
-            help={form.values.dob ? t("register.dobHelp", { ethiopian: formatIsoAsEthiopian(form.values.dob, { locale: locale === "en" ? "en" : "am" }) }) : undefined}
+            help={
+              form.values.dob
+                ? t("register.dobHelp", {
+                    ethiopian: formatIsoAsEthiopian(form.values.dob, {
+                      locale: locale === "en" ? "en" : "am",
+                    }),
+                  })
+                : undefined
+            }
             error={form.error("dob")}
             required
           >
             <Input {...form.field("dob")} type="date" max={new Date().toISOString().slice(0, 10)} />
           </FormField>
           <FormField label={t("register.secularGrade")} error={form.error("secularGrade")} required>
-            <Select {...form.field("secularGrade")} placeholder={t("register.selectPlaceholder")} options={SECULAR_GRADES.map((g) => ({ value: g, label: g }))} />
+            <Select
+              {...form.field("secularGrade")}
+              placeholder={t("register.selectPlaceholder")}
+              options={SECULAR_GRADES.map((g) => ({ value: g, label: g }))}
+            />
           </FormField>
         </div>
         {form.values.dob ? (
           expectedClass ? (
-            <Alert tone="info">{t("register.classPreview", { className: t(expectedClass.labelKey) })}</Alert>
+            <Alert tone="info">
+              {t("register.classPreview", { className: t(expectedClass.labelKey) })}
+            </Alert>
           ) : (
             <Alert tone="warning">{t("register.classNone")}</Alert>
           )
@@ -147,7 +187,9 @@ function ChildForm({ parentName, phone, onDone }: Props & { phone: string; onDon
       </Card>
 
       <Card padding="lg" className="space-y-4">
-        <h2 className="font-serif text-xl font-semibold text-heading">{t("register.parentTitle")}</h2>
+        <h2 className="font-serif text-xl font-semibold text-heading">
+          {t("register.parentTitle")}
+        </h2>
         <div className="grid gap-4 md:grid-cols-2">
           <FormField label={t("register.parentName")} error={form.error("parentName")} required>
             <Input {...form.field("parentName")} autoComplete="name" />
@@ -156,7 +198,10 @@ function ChildForm({ parentName, phone, onDone }: Props & { phone: string; onDon
             <Select
               {...form.field("relationship")}
               placeholder={t("register.selectPlaceholder")}
-              options={RELATIONSHIPS.map((r) => ({ value: r, label: t(`register.relationships.${r}`) }))}
+              options={RELATIONSHIPS.map((r) => ({
+                value: r,
+                label: t(`register.relationships.${r}`),
+              }))}
             />
           </FormField>
           <FormField label={t("register.phone")} error={form.error("phone")} required>
@@ -171,7 +216,9 @@ function ChildForm({ parentName, phone, onDone }: Props & { phone: string; onDon
               {radio("confessor", "yes", t("register.yes"))}
               {radio("confessor", "no", t("register.no"))}
             </div>
-            {form.error("confessor") ? <p className="text-sm text-danger">{form.error("confessor")}</p> : null}
+            {form.error("confessor") ? (
+              <p className="text-sm text-danger">{form.error("confessor")}</p>
+            ) : null}
           </fieldset>
           <fieldset className="space-y-1">
             <legend className="text-sm font-semibold text-text">{t("register.service")}</legend>
@@ -179,7 +226,9 @@ function ChildForm({ parentName, phone, onDone }: Props & { phone: string; onDon
               {radio("service", "yes", t("register.yes"))}
               {radio("service", "no", t("register.no"))}
             </div>
-            {form.error("service") ? <p className="text-sm text-danger">{form.error("service")}</p> : null}
+            {form.error("service") ? (
+              <p className="text-sm text-danger">{form.error("service")}</p>
+            ) : null}
           </fieldset>
         </div>
       </Card>
@@ -189,22 +238,45 @@ function ChildForm({ parentName, phone, onDone }: Props & { phone: string; onDon
           <FormField
             label={t("register.studentPassword")}
             help={t("register.studentPasswordHelp", { min: PASSWORD_MIN_LENGTH })}
-            error={form.errors.studentPassword ? t("validation.passwordLength", { min: PASSWORD_MIN_LENGTH }) : undefined}
+            error={
+              form.errors.studentPassword
+                ? t("validation.passwordLength", { min: PASSWORD_MIN_LENGTH })
+                : undefined
+            }
             required
           >
             <Input {...form.field("studentPassword")} type="password" autoComplete="new-password" />
           </FormField>
-          <FormField label={t("register.photo")} help={t("register.photoHelp")} error={photoError ? t(photoError as "upload.required") : undefined} required>
-            <Input name="photo" type="file" accept="image/png,image/jpeg,image/webp" onChange={onPhoto} />
+          <FormField
+            label={t("register.photo")}
+            help={t("register.photoHelp")}
+            error={photoError ? t(photoError as "upload.required") : undefined}
+            required
+          >
+            <Input
+              name="photo"
+              type="file"
+              accept="image/png,image/jpeg,image/webp"
+              onChange={onPhoto}
+            />
           </FormField>
         </div>
       </Card>
 
-      {form.formError ? <Alert tone="danger">{t(form.formError.messageKey as "errors.unknown")}</Alert> : null}
+      {form.formError ? (
+        <Alert tone="danger">{t(form.formError.messageKey as "errors.unknown")}</Alert>
+      ) : null}
       {progress !== null ? (
         <div className="flex items-center gap-3">
-          <progress className="h-2 flex-1 accent-[var(--color-action)]" value={progress} max={1} aria-label={t("upload.progress", { percent: Math.round(progress * 100) })} />
-          <span className="text-sm text-text-muted">{t("upload.progress", { percent: Math.round(progress * 100) })}</span>
+          <progress
+            className="h-2 flex-1 accent-[var(--color-action)]"
+            value={progress}
+            max={1}
+            aria-label={t("upload.progress", { percent: Math.round(progress * 100) })}
+          />
+          <span className="text-sm text-text-muted">
+            {t("upload.progress", { percent: Math.round(progress * 100) })}
+          </span>
           <Button size="sm" variant="ghost" onClick={() => upload?.abort()}>
             {t("upload.cancel")}
           </Button>
@@ -217,7 +289,13 @@ function ChildForm({ parentName, phone, onDone }: Props & { phone: string; onDon
   );
 }
 
-function RegistrationSuccess({ result, onAnother }: { result: RegistrationResult; onAnother: () => void }) {
+function RegistrationSuccess({
+  result,
+  onAnother,
+}: {
+  result: RegistrationResult;
+  onAnother: () => void;
+}) {
   const t = useTranslations("register");
   return (
     <Card padding="lg" featured className="space-y-5 text-center">
@@ -232,14 +310,22 @@ function RegistrationSuccess({ result, onAnother }: { result: RegistrationResult
       <p>{result.className}</p>
       <div className="flex flex-col gap-3 sm:flex-row sm:justify-center">
         {result.telegramUrl ? (
-          <a href={result.telegramUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-touch items-center justify-center gap-2 rounded-md bg-highlight px-4 font-semibold text-on-highlight">
+          <a
+            href={result.telegramUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-touch items-center justify-center gap-2 rounded-md bg-highlight px-4 font-semibold text-on-highlight"
+          >
             {t("telegram")}
           </a>
         ) : null}
         <Button variant="secondary" onClick={onAnother}>
           {t("another")}
         </Button>
-        <Link href="/family" className="inline-flex min-touch items-center justify-center rounded-md px-4 font-semibold text-link underline-offset-4 hover:underline">
+        <Link
+          href="/family"
+          className="inline-flex min-touch items-center justify-center rounded-md px-4 font-semibold text-link underline-offset-4 hover:underline"
+        >
           {t("familyHome")}
         </Link>
       </div>

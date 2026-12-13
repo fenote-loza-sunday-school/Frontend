@@ -14,11 +14,25 @@ export async function ClassList() {
       </header>
       <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {CLASSES.map((c) => (
-          <li key={c.code} className="flex items-center gap-4 rounded-md border border-border bg-surface p-4">
-            <span className="inline-flex min-w-12 justify-center rounded-full bg-brand px-3 py-1 text-xs font-bold text-on-brand">{c.code}</span>
+          <li
+            key={c.code}
+            className="flex items-center gap-4 rounded-md border border-border bg-surface p-4"
+          >
+            <span className="inline-flex min-w-12 justify-center rounded-full bg-brand px-3 py-1 text-xs font-bold text-on-brand">
+              {c.code}
+            </span>
             <div>
               <p className="font-serif font-bold text-heading">{t(c.labelKey)}</p>
-              <p className="text-xs font-medium text-text-muted">{t("classes.age", { range: c.maxAge === null ? `${c.minAge}+` : c.minAge === c.maxAge ? `${c.minAge}` : `${c.minAge}–${c.maxAge}` })}</p>
+              <p className="text-xs font-medium text-text-muted">
+                {t("classes.age", {
+                  range:
+                    c.maxAge === null
+                      ? `${c.minAge}+`
+                      : c.minAge === c.maxAge
+                        ? `${c.minAge}`
+                        : `${c.minAge}–${c.maxAge}`,
+                })}
+              </p>
             </div>
           </li>
         ))}
