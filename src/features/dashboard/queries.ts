@@ -11,6 +11,7 @@ export const dashboardKeys = createQueryKeys("dashboard");
 export function useAdminSummary() {
   return useQuery({
     queryKey: [...dashboardKeys.all, "admin"],
-    queryFn: ({ signal }) => apiFetch(ENDPOINTS.dashboard.admin, { signal, schema: adminSummarySchema }),
+    queryFn: ({ signal }) =>
+      apiFetch(ENDPOINTS.dashboard.admin, { signal, schema: adminSummarySchema }),
   });
 }

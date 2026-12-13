@@ -5,9 +5,14 @@ import { LoginForm } from "@/features/auth/components/login-form";
 
 export const generateMetadata = screenMetadata("auth.login");
 
-export default async function LoginPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+export default async function LoginPage({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}) {
   const [params, t] = await Promise.all([searchParams, getTranslations("auth")]);
-  const first = (value: string | string[] | undefined) => (Array.isArray(value) ? (value[0] ?? null) : (value ?? null));
+  const first = (value: string | string[] | undefined) =>
+    Array.isArray(value) ? (value[0] ?? null) : (value ?? null);
   return (
     <Card padding="lg" className="mx-auto max-w-lg space-y-6">
       <header className="space-y-1 text-center">

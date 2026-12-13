@@ -42,7 +42,10 @@ export const registrationFieldsSchema = z.object({
   confessor: yesNo,
   service: yesNo,
   relationship: z.enum(RELATIONSHIPS, "validation.required"),
-  studentPassword: z.string().min(PASSWORD_MIN_LENGTH, "validation.passwordLength").max(PASSWORD_MAX_LENGTH),
+  studentPassword: z
+    .string()
+    .min(PASSWORD_MIN_LENGTH, "validation.passwordLength")
+    .max(PASSWORD_MAX_LENGTH),
 });
 export type RegistrationFields = z.infer<typeof registrationFieldsSchema>;
 

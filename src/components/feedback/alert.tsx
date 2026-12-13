@@ -12,10 +12,23 @@ const TONES: Record<AlertTone, { box: string; icon: IconName }> = {
 };
 
 /** Inline message inside a page or form. danger/warning are announced immediately (role="alert"). */
-export function Alert({ tone = "info", title, children, className }: { tone?: AlertTone; title?: string; children: ReactNode; className?: string }) {
+export function Alert({
+  tone = "info",
+  title,
+  children,
+  className,
+}: {
+  tone?: AlertTone;
+  title?: string;
+  children: ReactNode;
+  className?: string;
+}) {
   const { box, icon } = TONES[tone];
   return (
-    <div role={tone === "danger" || tone === "warning" ? "alert" : "status"} className={cn("flex gap-3 rounded-md border p-3 text-sm", box, className)}>
+    <div
+      role={tone === "danger" || tone === "warning" ? "alert" : "status"}
+      className={cn("flex gap-3 rounded-md border p-3 text-sm", box, className)}
+    >
       <Icon name={icon} size={18} className="mt-0.5 shrink-0" />
       <div className="space-y-1">
         {title ? <p className="font-semibold">{title}</p> : null}

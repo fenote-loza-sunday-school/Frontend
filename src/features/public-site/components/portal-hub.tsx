@@ -6,7 +6,12 @@ import { Card } from "@/components/ui/card";
 import { Icon, type IconName } from "@/components/ui/icon";
 import { cn } from "@/lib/utils/cn";
 
-const CARDS: ReadonlyArray<{ key: "Register" | "Family" | "Staff" | "Hymns"; href: Route; icon: IconName; featured?: boolean }> = [
+const CARDS: ReadonlyArray<{
+  key: "Register" | "Family" | "Staff" | "Hymns";
+  href: Route;
+  icon: IconName;
+  featured?: boolean;
+}> = [
   { key: "Register", href: "/register", icon: "personAdd", featured: true },
   { key: "Family", href: "/family", icon: "home" },
   { key: "Staff", href: "/login", icon: "teacher" },
@@ -31,14 +36,24 @@ export async function PortalHub() {
               <span
                 className={cn(
                   "inline-flex size-12 items-center justify-center rounded-md",
-                  featured ? "bg-brand text-brand-mark" : "border border-highlight/40 bg-surface-muted text-heading",
+                  featured
+                    ? "bg-brand text-brand-mark"
+                    : "border border-highlight/40 bg-surface-muted text-heading",
                 )}
               >
                 <Icon name={icon} size={24} />
               </span>
-              <h3 className="font-serif text-lg font-semibold text-heading">{t(`hub${key}Title`)}</h3>
+              <h3 className="font-serif text-lg font-semibold text-heading">
+                {t(`hub${key}Title`)}
+              </h3>
               <p className="flex-1 text-sm text-text-muted">{t(`hub${key}Body`)}</p>
-              <Link href={href} className={buttonClasses({ variant: featured ? "primary" : "secondary", fullWidth: true })}>
+              <Link
+                href={href}
+                className={buttonClasses({
+                  variant: featured ? "primary" : "secondary",
+                  fullWidth: true,
+                })}
+              >
                 {t(`hub${key}Cta`)}
               </Link>
             </Card>

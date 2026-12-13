@@ -36,7 +36,7 @@ export async function PortalLayout({
               <span className="font-serif text-base font-semibold">{t("name")}</span>
             </Link>
             <div className="flex items-center gap-2">
-              <ThemeSwitch className="hidden sm:inline-flex" />
+              <ThemeSwitch className="max-sm:hidden" />
               <LanguageSwitch />
               <div className="hidden w-32 sm:block">
                 <SignOutButton />

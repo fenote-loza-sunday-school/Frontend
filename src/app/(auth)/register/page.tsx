@@ -15,9 +15,17 @@ export default async function RegisterPage() {
       <header className="space-y-1 text-center">
         <h1 className="font-serif text-3xl font-bold text-heading">{t("title")}</h1>
         <p className="text-text-muted">{t("subtitle")}</p>
-        {isParent && session ? <p className="text-sm text-text-muted">{t("signedInAs", { name: `${session.firstName} ${session.lastName}` })}</p> : null}
+        {isParent && session ? (
+          <p className="text-sm text-text-muted">
+            {t("signedInAs", { name: `${session.firstName} ${session.lastName}` })}
+          </p>
+        ) : null}
       </header>
-      {isParent && session ? <ChildRegistrationForm parentName={`${session.firstName} ${session.lastName}`.trim()} /> : <FamilyAccountForm />}
+      {isParent && session ? (
+        <ChildRegistrationForm parentName={`${session.firstName} ${session.lastName}`.trim()} />
+      ) : (
+        <FamilyAccountForm />
+      )}
     </div>
   );
 }
