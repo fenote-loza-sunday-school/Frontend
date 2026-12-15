@@ -37,11 +37,17 @@ export async function NewsEvents() {
         <header className="flex flex-wrap items-end justify-between gap-4">
           <div className="space-y-1">
             <p className="text-xs font-medium tracking-wide text-eyebrow">{t("eyebrow")}</p>
-            <h2 id="news-events-title" className="font-serif text-2xl font-bold text-heading md:text-3xl">
+            <h2
+              id="news-events-title"
+              className="font-serif text-2xl font-bold text-heading md:text-3xl"
+            >
               {t("title")}
             </h2>
           </div>
-          <Link href="/news-events" className="inline-flex items-center gap-1 text-sm font-semibold text-link">
+          <Link
+            href="/news-events"
+            className="inline-flex items-center gap-1 text-sm font-semibold text-link"
+          >
             {t("seeAll")}
             <Icon name="arrowRight" size={16} />
           </Link>
@@ -63,7 +69,10 @@ export async function NewsEvents() {
               className="-z-20 object-cover object-[center_30%]"
             />
             <div aria-hidden className="absolute inset-0 -z-10 bg-scrim/50" />
-            <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-scrim/60 via-transparent to-transparent" />
+            <div
+              aria-hidden
+              className="absolute inset-0 -z-10 bg-gradient-to-t from-scrim/60 via-transparent to-transparent"
+            />
             <div className="flex items-center justify-between gap-3">
               <span className="rounded-full bg-highlight px-3 py-1 text-xs font-semibold text-on-highlight">
                 {t("next")}
@@ -74,13 +83,20 @@ export async function NewsEvents() {
             <div className="mt-8">
               {nextDays > 1 ? (
                 <p className="flex items-baseline gap-2">
-                  <span className="font-serif text-6xl leading-none font-bold text-highlight">{nextDays}</span>
+                  <span className="font-serif text-6xl leading-none font-bold text-highlight">
+                    {nextDays}
+                  </span>
                   <span className="text-lg text-on-chrome-muted">{t("daysToGo")}</span>
                 </p>
               ) : (
-                <p className="font-serif text-4xl leading-none font-bold text-highlight">{countdown(nextDays)}</p>
+                <p className="font-serif text-4xl leading-none font-bold text-highlight">
+                  {countdown(nextDays)}
+                </p>
               )}
-              <h3 id="next-event-title" className="mt-4 font-serif text-2xl leading-snug font-bold text-on-brand md:text-3xl">
+              <h3
+                id="next-event-title"
+                className="mt-4 font-serif text-2xl leading-snug font-bold text-on-brand md:text-3xl"
+              >
                 {t(`events.${next.key}`)}
               </h3>
               <p className="mt-2 flex items-center gap-2 text-sm text-on-chrome-muted">
@@ -97,10 +113,17 @@ export async function NewsEvents() {
               {later.map((event, i) => {
                 const et = toEthiopian(event.date);
                 return (
-                  <li key={`${event.key}-${et.year}`} className="relative flex items-center gap-3 rounded-lg py-2 md:gap-5 md:p-2">
+                  <li
+                    key={`${event.key}-${et.year}`}
+                    className="relative flex items-center gap-3 rounded-lg py-2 md:gap-5 md:p-2"
+                  >
                     <div className="w-12 shrink-0 text-center md:w-14">
-                      <p className="font-serif text-2xl leading-none font-bold text-heading">{et.day}</p>
-                      <p className="mt-1 text-xs text-text-muted">{ethiopianMonthName(et.month, lang)}</p>
+                      <p className="font-serif text-2xl leading-none font-bold text-heading">
+                        {et.day}
+                      </p>
+                      <p className="mt-1 text-xs text-text-muted">
+                        {ethiopianMonthName(et.month, lang)}
+                      </p>
                     </div>
                     <span
                       aria-hidden
@@ -111,13 +134,16 @@ export async function NewsEvents() {
                     />
                     <div className="min-w-0 flex-1 rounded-lg border border-border bg-surface px-4 py-3">
                       <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
-                        <p className="font-serif font-bold text-heading">{t(`events.${event.key}`)}</p>
+                        <p className="font-serif font-bold text-heading">
+                          {t(`events.${event.key}`)}
+                        </p>
                         <span className="text-xs font-semibold text-eyebrow">
                           {countdown(daysUntil(today, event.date))}
                         </span>
                       </div>
                       <p className="mt-0.5 text-xs text-text-muted">
-                        {formatEthiopianDate(event.date, { locale: lang, era: false })} · {t(`kind.${event.kind}`)}
+                        {formatEthiopianDate(event.date, { locale: lang, era: false })} ·{" "}
+                        {t(`kind.${event.kind}`)}
                       </p>
                     </div>
                   </li>
@@ -133,7 +159,10 @@ export async function NewsEvents() {
             <h3 className="font-serif text-lg font-semibold text-heading">{t("announcements")}</h3>
             <ul className="grid gap-5 md:grid-cols-3">
               {announcements.map((a) => (
-                <li key={a.id} className="flex flex-col rounded-xl border border-border bg-surface p-5 shadow-xs">
+                <li
+                  key={a.id}
+                  className="flex flex-col rounded-xl border border-border bg-surface p-5 shadow-xs"
+                >
                   <p className="text-xs font-medium text-eyebrow">
                     {formatIsoAsEthiopian(a.date, { locale: lang, weekday: false })}
                   </p>

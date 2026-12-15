@@ -103,7 +103,13 @@ export async function PublicLayout({
       >
         <div className="container-page flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
           <div className="flex items-center gap-4">
-            <Image src="/brand/logo-white.png" alt={t("app.name")} width={54} height={64} className="h-16 w-auto" />
+            <Image
+              src="/brand/logo-white.png"
+              alt={t("app.name")}
+              width={54}
+              height={64}
+              className="h-16 w-auto"
+            />
             <p className="text-sm text-on-chrome-muted">{t("footer.copyright", { year })}</p>
           </div>
           <p className="text-sm font-semibold text-chrome-accent">

@@ -12,7 +12,11 @@ const PROMO_KEYS = ["point1", "point2", "point3"] as const;
 
 /** Figma 114:40 — hero with the photo as a darkened backdrop and a season card (Bega: promo, Kiremt: how to register). */
 export async function HomeHero() {
-  const [t, tAll, locale] = await Promise.all([getTranslations("home"), getTranslations(), getLocale()]);
+  const [t, tAll, locale] = await Promise.all([
+    getTranslations("home"),
+    getTranslations(),
+    getLocale(),
+  ]);
   const today = todayInEthiopia();
   const season = seasonForDate(today);
   const seasonLabel = tAll(SEASON_LABEL_KEYS[season]);
@@ -31,7 +35,10 @@ export async function HomeHero() {
         className="-z-20 object-cover"
       />
       <div aria-hidden className="absolute inset-0 -z-10 bg-scrim/55" />
-      <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-scrim/40 via-transparent to-brand/30" />
+      <div
+        aria-hidden
+        className="absolute inset-0 -z-10 bg-gradient-to-r from-scrim/40 via-transparent to-brand/30"
+      />
 
       <div className="container-page grid items-center gap-10 py-14 lg:grid-cols-12 lg:py-20">
         <div className="space-y-6 lg:col-span-7">
@@ -41,7 +48,9 @@ export async function HomeHero() {
           <h1 className="font-serif text-3xl leading-tight font-bold text-on-brand drop-shadow-sm md:text-5xl">
             {t("heroTitle")}
           </h1>
-          <p className="max-w-prose text-base leading-relaxed text-on-chrome-muted">{t("heroLead")}</p>
+          <p className="max-w-prose text-base leading-relaxed text-on-chrome-muted">
+            {t("heroLead")}
+          </p>
           <div className="flex flex-wrap gap-3">
             <Link href="/register" className={buttonClasses({ variant: "highlight", size: "lg" })}>
               {t("ctaRegister")}
@@ -68,15 +77,22 @@ export async function HomeHero() {
               ) : null}
               {season === "kiremt" ? t("registration.open") : t("promo.badge")}
             </span>
-            <span className="rounded-full border border-on-brand/20 px-3 py-1 text-xs text-on-chrome-muted">{seasonLabel}</span>
+            <span className="rounded-full border border-on-brand/20 px-3 py-1 text-xs text-on-chrome-muted">
+              {seasonLabel}
+            </span>
           </div>
 
           {season === "kiremt" ? (
             <>
-              <h2 id="home-season-title" className="mt-4 font-serif text-2xl leading-snug font-bold text-on-brand">
+              <h2
+                id="home-season-title"
+                className="mt-4 font-serif text-2xl leading-snug font-bold text-on-brand"
+              >
                 {t("registration.title")}
               </h2>
-              <p className="mt-2 text-sm leading-relaxed text-on-chrome-muted">{t("registration.body")}</p>
+              <p className="mt-2 text-sm leading-relaxed text-on-chrome-muted">
+                {t("registration.body")}
+              </p>
               <ol className="mt-4 space-y-2">
                 {STEP_KEYS.map((n) => (
                   <li key={n} className="flex items-center gap-3 text-sm text-on-brand">
@@ -89,14 +105,22 @@ export async function HomeHero() {
               </ol>
               <Link
                 href="/register"
-                className={buttonClasses({ variant: "highlight", size: "lg", fullWidth: true, className: "mt-6" })}
+                className={buttonClasses({
+                  variant: "highlight",
+                  size: "lg",
+                  fullWidth: true,
+                  className: "mt-6",
+                })}
               >
                 {t("registration.cta")}
               </Link>
             </>
           ) : (
             <>
-              <h2 id="home-season-title" className="mt-4 font-serif text-2xl leading-snug font-bold text-on-brand">
+              <h2
+                id="home-season-title"
+                className="mt-4 font-serif text-2xl leading-snug font-bold text-on-brand"
+              >
                 {t("promo.title")}
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-on-chrome-muted">{t("promo.body")}</p>
@@ -110,7 +134,12 @@ export async function HomeHero() {
               </ul>
               <Link
                 href="/curriculum"
-                className={buttonClasses({ variant: "highlight", size: "lg", fullWidth: true, className: "mt-6" })}
+                className={buttonClasses({
+                  variant: "highlight",
+                  size: "lg",
+                  fullWidth: true,
+                  className: "mt-6",
+                })}
               >
                 {t("promo.cta")}
               </Link>

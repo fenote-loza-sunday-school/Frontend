@@ -48,10 +48,14 @@ export async function PortalHub() {
                   </span>
                 ) : null}
               </div>
-              <h3 className="font-serif text-lg font-semibold text-heading">{t(`hubGroups.${key}.title`)}</h3>
+              <h3 className="font-serif text-lg font-semibold text-heading">
+                {t(`hubGroups.${key}.title`)}
+              </h3>
               <p className="flex-1 text-sm text-text-muted">{t(`hubGroups.${key}.body`)}</p>
               <Link
-                href={key === "kids" ? "/register" : { pathname: "/register", query: { group: key } }}
+                href={
+                  key === "kids" ? "/register" : { pathname: "/register", query: { group: key } }
+                }
                 className={buttonClasses({ variant: "primary", fullWidth: true })}
               >
                 {t(`hubGroups.${key}.cta`)}
