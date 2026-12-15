@@ -50,9 +50,9 @@ describe.each(MATRIX)("%s theme, surface %s", (theme, surface) => {
 
 describe("palette", () => {
   it("keeps exact Figma/logo anchors", () => {
-    expect(root.get("--palette-primary-800")).toBe("#062b55");
+    expect(root.get("--palette-primary-800")).toBe("#10509b");
     expect(root.get("--palette-secondary-500")).toBe("#d6a83a");
-    expect(root.get("--palette-accent-500")).toBe("#0d4d97");
+    expect(root.get("--palette-accent-500")).toBe("#10509b");
     expect(root.get("--palette-primary-500")).toBe("#233d5b");
     expect(root.get("--color-logo-ground")).toBe("#082c53");
     expect(root.get("--color-logo-glyph")).toBe("#f3cd6b");

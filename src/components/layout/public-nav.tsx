@@ -29,7 +29,7 @@ export function PublicNav({ className }: { className?: string }) {
   const pathname = usePathname();
   return (
     <nav aria-label={t("label")} className={className}>
-      <ul className="flex flex-wrap items-center gap-1.5">
+      <ul className="flex items-center gap-1">
         {PUBLIC_NAV.map((item) => {
           const active = isActive(item.href, pathname);
           return (
@@ -38,7 +38,7 @@ export function PublicNav({ className }: { className?: string }) {
                 href={item.href}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "inline-flex min-touch items-center rounded-full px-4 text-sm no-underline transition-colors transition-standard",
+                  "inline-flex min-touch items-center rounded-full px-3.5 text-sm whitespace-nowrap no-underline transition-colors transition-standard",
                   active
                     ? "bg-nav-active font-bold text-on-nav-active"
                     : "font-medium text-on-chrome hover:bg-on-chrome/10",

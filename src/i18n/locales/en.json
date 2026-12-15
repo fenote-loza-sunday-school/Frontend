@@ -2,6 +2,7 @@
   "app": {
     "name": "Fenote Loza Sunday School",
     "shortName": "Fenote Loza",
+    "tagline": "Sunday School",
     "academicYear": "{year} E.C. · Academic year",
     "skipToContent": "Skip to main content",
     "homeLink": "Fenote Loza home",
@@ -328,20 +329,32 @@
     "ctaSignIn": "Family sign-in",
     "heroImageAlt": "Children gathered at Sunday school",
     "verse": "“Train up a child in the way he should go.” — Proverbs 22:6",
-    "hubEyebrow": "Portals",
+    "hubEyebrow": "Registration",
     "hubTitle": "Everything in one place",
-    "hubRegisterTitle": "Register a child",
-    "hubRegisterBody": "Create a family account and register your children for this academic year.",
-    "hubRegisterCta": "Start registration",
-    "hubFamilyTitle": "Family portal",
-    "hubFamilyBody": "Follow attendance, results and your children’s ID cards.",
-    "hubFamilyCta": "Open family portal",
-    "hubStaffTitle": "Staff portal",
-    "hubStaffBody": "Teachers, coordinators and administrators sign in here.",
-    "hubStaffCta": "Staff sign-in",
-    "hubHymnsTitle": "Hymns",
-    "hubHymnsBody": "Read and learn the hymns taught in each class.",
-    "hubHymnsCta": "Open hymns",
+    "hubGroups": {
+      "kids": {
+        "title": "Children",
+        "body": "Faith, prayers and hymns for young children. Parents register their children through a family account.",
+        "cta": "Register a child"
+      },
+      "maekelawiyan": {
+        "title": "Intermediate",
+        "body": "Deeper study of the faith and preparation for service for students in the intermediate group.",
+        "cta": "Register for Intermediate"
+      },
+      "tadagi": {
+        "title": "Teens",
+        "body": "Faith formation, hymns and fellowship for teenagers growing up in the Church.",
+        "cta": "Register for Teens"
+      },
+      "wetat": {
+        "title": "Youth",
+        "body": "Teaching, service and active participation in the life of the Church for young people.",
+        "cta": "Register for Youth"
+      }
+    },
+    "hubAgesRange": "Ages {min}–{max}",
+    "hubAgesFrom": "Ages {min}+",
     "guideEyebrow": "How to register",
     "guideTitle": "Five simple steps",
     "guideTabsLabel": "Registration steps",
@@ -385,7 +398,53 @@
     "guideImageAlt": "The church where classes are held",
     "guideHelp": "Questions? Call {phones}.",
     "classesEyebrow": "Classes",
-    "classesTitle": "A class for every age"
+    "classesTitle": "A class for every age",
+    "promo": {
+      "badge": "Every Sunday",
+      "title": "Faith, hymns and fellowship every Sunday",
+      "body": "Bring your family to Fenote Loza. Children, teens and youth learn the faith of the Ethiopian Orthodox Tewahedo Church together.",
+      "point1": "Bible and faith lessons",
+      "point2": "Hymns and prayer",
+      "point3": "Church traditions and values",
+      "cta": "See our programs"
+    },
+    "registration": {
+      "open": "Registration open",
+      "title": "How to register",
+      "body": "Registration is open this Kiremt. Follow these steps:",
+      "cta": "Register now"
+    },
+    "newsEvents": {
+      "eyebrow": "Stay up to date",
+      "title": "News & events",
+      "seeAll": "All news & events",
+      "upcoming": "Upcoming",
+      "announcements": "Announcements",
+      "readMore": "Read more",
+      "today": "Today",
+      "tomorrow": "Tomorrow",
+      "inDays": "In {days} days",
+      "kind": {
+        "feast": "Church feast",
+        "school": "School"
+      },
+      "emptyTitle": "No announcements yet.",
+      "emptyBody": "School news and notices will appear here.",
+      "events": {
+        "enkutatash": "Ethiopian New Year & new academic year",
+        "meskel": "Finding of the True Cross (Meskel)",
+        "genna": "Christmas (Genna)",
+        "timket": "Epiphany (Timket)",
+        "abiyTsom": "Great Lent begins",
+        "hosanna": "Palm Sunday (Hosanna)",
+        "siklet": "Good Friday (Siklet)",
+        "fasika": "Easter (Fasika)",
+        "kiremtStart": "Kiremt programme begins",
+        "debreTabor": "Transfiguration (Debre Tabor)"
+      },
+      "next": "Next",
+      "daysToGo": "days to go"
+    }
   },
   "dashboard": {
     "title": "Dashboard",

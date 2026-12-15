@@ -193,7 +193,7 @@ Feature folders: `public-site, auth, family, students, classes, attendance, exam
 
 ## 9. Open questions
 
-1. **Logo:** please send the school logo (SVG preferred) and, if wanted, the EOTC emblem. Until then the palette is provisional and `public/logo.svg` is a placeholder.
+1. **Logo:** received (Semur Designs, 2015). Files live in `public/brand/` (badge, blue, white, blue-on-white) and the brand sheet in `docs/brand/brand-guide.png` (blue `#10509B`, Bahnschrift + Ethiopic Sadiss). The palette now uses the sheet blue as `primary-800` (replacing navy `#062b55`) and `accent-500`; fonts are not yet aligned.
 2. **Framework:** OK with **Next.js 16** (vs staying on 15.x like v1)?
 3. **Auth storage (ADR-0005):** server-only httpOnly sessions (more secure; every client data call goes through our server) **or** the v1 model (supabase-js in the browser with readable cookies; simpler, relies on RLS)? I recommend httpOnly.
 4. **Palette conflicts** in section 4 (unify staff navy `#233d5b`, warm vs cool text, bg/border): approve the "unify" proposals?

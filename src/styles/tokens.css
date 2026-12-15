@@ -24,7 +24,7 @@
   --palette-primary-500: #233d5b; /* Figma staff "slate navy" */
   --palette-primary-600: #163a63;
   --palette-primary-700: #0c335d;
-  --palette-primary-800: #062b55; /* BRAND — logo ground / Figma "royal navy" */
+  --palette-primary-800: #10509b; /* BRAND — logo sheet blue (PANTONE 2945 C); was Figma navy #062b55 */
   --palette-primary-900: #12233a; /* Figma "dark navy" text */
 
   /* ── Palette: secondary (gold — logo glyph, accents, warm surfaces) ── */
@@ -45,7 +45,7 @@
   --palette-accent-200: #d5e1ef; /* Figma "blue-gray" borders */
   --palette-accent-300: #a7c0de;
   --palette-accent-400: #5b8bc6;
-  --palette-accent-500: #0d4d97; /* Figma "deep blue" */
+  --palette-accent-500: #10509b; /* = brand blue (was Figma "deep blue" #0d4d97) */
   --palette-accent-600: #0b4c87; /* Figma "blue" accents */
   --palette-accent-700: #0a3e6f;
   --palette-accent-800: #083159;
@@ -127,10 +127,10 @@
   --color-text-inverse-muted: var(--palette-primary-100);
   --color-heading: var(--palette-primary-800);
   --color-eyebrow: var(--palette-secondary-800);
-  --color-link: var(--palette-accent-600);
+  --color-link: var(--palette-primary-800);
   --color-border: var(--palette-neutral-200);
   --color-border-strong: var(--palette-neutral-500);
-  --color-focus: var(--palette-accent-500);
+  --color-focus: var(--palette-primary-800);
   --color-focus-halo: var(--palette-secondary-400);
 
   --color-brand: var(--palette-primary-800);
@@ -148,7 +148,7 @@
   --color-chrome: var(--palette-primary-800);
   --color-on-chrome: var(--palette-neutral-0);
   --color-on-chrome-muted: var(--palette-primary-100);
-  --color-chrome-accent: var(--palette-secondary-500);
+  --color-chrome-accent: var(--palette-secondary-400); /* gold-500 is only 3.6:1 on brand blue */
 
   --color-nav-active: var(--palette-secondary-500);
   --color-on-nav-active: var(--palette-primary-900);
@@ -164,7 +164,9 @@
   --color-info: var(--palette-info-700);
   --color-info-bg: var(--palette-info-50);
 
-  --color-overlay: rgb(6 43 85 / 0.6);
+  --color-overlay: rgb(8 30 58 / 0.6);
+  /* Pure black for darkening photos (hero, feature cards); use with an opacity, e.g. bg-scrim/60. */
+  --color-scrim: #000000;
   --color-skeleton: var(--palette-neutral-100);
 
   /* ── Typography ── (fonts are injected by next/font as --font-noto-*) */

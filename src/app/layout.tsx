@@ -17,15 +17,14 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: { default: t("name"), template: `%s · ${t("shortName")}` },
     applicationName: t("shortName"),
-    icons: { icon: "/logo.svg" },
   };
 }
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  // eslint-disable-next-line no-restricted-syntax -- browser chrome colour must be a literal; equals --palette-primary-800
-  themeColor: "#062b55",
+  // eslint-disable-next-line no-restricted-syntax -- browser chrome colour must be a literal; equals --palette-primary-800 (brand blue)
+  themeColor: "#10509b",
 };
 
 export default async function RootLayout({ children }: { children: ReactNode }) {

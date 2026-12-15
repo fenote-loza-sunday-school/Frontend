@@ -41,6 +41,6 @@ export function proxy(request: NextRequest) {
 export const config = {
   // /api/* is rewritten to the backend (next.config.ts) and is not guarded here.
   matcher: [
-    "/((?!api/|_next/static|_next/image|favicon.ico|logo.svg|mockServiceWorker.js|fonts/).*)",
+    "/((?!api/|_next/static|_next/image|favicon.ico|icon.png|apple-icon.png|brand/|mockServiceWorker.js|fonts/).*)",
   ],
 };
