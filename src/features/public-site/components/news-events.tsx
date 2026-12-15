@@ -62,8 +62,8 @@ export async function NewsEvents() {
               sizes="(min-width: 80rem) 40vw, 100vw"
               className="-z-20 object-cover object-[center_30%]"
             />
-            <div aria-hidden className="absolute inset-0 -z-10 bg-scrim/60" />
-            <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-scrim/70 via-transparent to-transparent" />
+            <div aria-hidden className="absolute inset-0 -z-10 bg-scrim/50" />
+            <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-scrim/60 via-transparent to-transparent" />
             <div className="flex items-center justify-between gap-3">
               <span className="rounded-full bg-highlight px-3 py-1 text-xs font-semibold text-on-highlight">
                 {t("next")}

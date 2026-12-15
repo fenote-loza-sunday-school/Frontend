@@ -26,6 +26,7 @@
   --palette-primary-700: #0c335d;
   --palette-primary-800: #10509b; /* BRAND — logo sheet blue (PANTONE 2945 C); was Figma navy #062b55 */
   --palette-primary-900: #12233a; /* Figma "dark navy" text */
+  --palette-primary-950: #04162d; /* near-black brand blue — photo overlays */
 
   /* ── Palette: secondary (gold — logo glyph, accents, warm surfaces) ── */
   --palette-secondary-50: #fbf8ef; /* Figma "cream" */
@@ -165,8 +166,8 @@
   --color-info-bg: var(--palette-info-50);
 
   --color-overlay: rgb(8 30 58 / 0.6);
-  /* Pure black for darkening photos (hero, feature cards); use with an opacity, e.g. bg-scrim/60. */
-  --color-scrim: #000000;
+  /* Darkens photos (hero, feature cards) in the brand blue family; use with an opacity, e.g. bg-scrim/70. */
+  --color-scrim: var(--palette-primary-950);
   --color-skeleton: var(--palette-neutral-100);
 
   /* ── Typography ── (fonts are injected by next/font as --font-noto-*) */

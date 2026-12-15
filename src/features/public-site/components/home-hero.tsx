@@ -20,7 +20,7 @@ export async function HomeHero() {
 
   return (
     <section className="relative isolate overflow-hidden border-b-4 border-highlight bg-scrim text-on-brand">
-      {/* Background photo at full clarity, darkened with a neutral black overlay so the text stays readable. */}
+      {/* Background photo darkened with a deep brand-blue overlay so the text stays readable. */}
       <Image
         src="/images/home-hero.png"
         alt=""
@@ -30,8 +30,8 @@ export async function HomeHero() {
         sizes="100vw"
         className="-z-20 object-cover"
       />
-      <div aria-hidden className="absolute inset-0 -z-10 bg-scrim/65" />
-      <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-scrim/40 via-transparent to-transparent" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-scrim/55" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-scrim/40 via-transparent to-brand/30" />
 
       <div className="container-page grid items-center gap-10 py-14 lg:grid-cols-12 lg:py-20">
         <div className="space-y-6 lg:col-span-7">
