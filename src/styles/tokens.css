@@ -15,15 +15,15 @@
   /* Disable Tailwind's default palette: only our tokens exist. */
   --color-*: initial;
 
-  /* ── Palette: primary (royal navy — logo ground, redesigned home, staff slate) ── */
-  --palette-primary-50: #eef2f7;
-  --palette-primary-100: #d9e1eb;
-  --palette-primary-200: #b4c3d6;
-  --palette-primary-300: #8199b6;
-  --palette-primary-400: #4d6b91;
-  --palette-primary-500: #233d5b; /* Figma staff "slate navy" */
-  --palette-primary-600: #163a63;
-  --palette-primary-700: #0c335d;
+  /* ── Palette: primary (brand blue #10509b = step 800; 50–700 are tints of it) ── */
+  --palette-primary-50: #eef4fb;
+  --palette-primary-100: #d7e4f4;
+  --palette-primary-200: #aec8e6;
+  --palette-primary-300: #7fa6d4;
+  --palette-primary-400: #5287c3;
+  --palette-primary-500: #316eb5;
+  --palette-primary-600: #2263ae;
+  --palette-primary-700: #1859a5;
   --palette-primary-800: #10509b; /* BRAND — logo sheet blue (PANTONE 2945 C); was Figma navy #062b55 */
   --palette-primary-900: #12233a; /* Figma "dark navy" text */
   --palette-primary-950: #04162d; /* near-black brand blue — photo overlays */
@@ -84,7 +84,7 @@
   --palette-warning-800: #6b4500;
   --palette-info-50: #f4f8fd;
   --palette-info-100: #eaf1fa;
-  --palette-info-500: #0d4d97;
+  --palette-info-500: #10509b; /* = brand blue */
   --palette-info-700: #0a3e6f;
 
   /* ── Logo (v1 "ፍ" emblem, ID-card variant: apps/family-portal registration-wizard).
@@ -139,7 +139,7 @@
   --color-brand-mark: var(--palette-secondary-400);
 
   --color-action: var(--palette-primary-800);
-  --color-action-hover: var(--palette-primary-900);
+  --color-action-hover: var(--palette-accent-700); /* darker brand blue */
   --color-on-action: var(--palette-neutral-0);
   --color-highlight: var(--palette-secondary-500);
   --color-highlight-hover: var(--palette-secondary-400);
@@ -169,6 +169,8 @@
   /* Darkens photos (hero, feature cards) in the brand blue family; use with an opacity, e.g. bg-scrim/70. */
   --color-scrim: var(--palette-primary-950);
   --color-skeleton: var(--palette-neutral-100);
+  --color-scrollbar: var(--palette-primary-300); /* brand-blue tint */
+  --color-scrollbar-hover: var(--palette-primary-800);
 
   /* ── Typography ── (fonts are injected by next/font as --font-noto-*) */
   --font-sans: var(--font-noto-sans-ethiopic), "Nyala", "Abyssinica SIL", system-ui, sans-serif;
