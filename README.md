@@ -115,8 +115,11 @@ design/           Downloaded designs used as the reference
 
 ## Contributing
 
-- Branch from `main`, open a pull request, and wait for CI to pass. Don't push straight to
-  `main`.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before your first change. In short:
+
+- Branch from `dev`, open a pull request **into `dev`**, and wait for CI and review.
+  Never push straight to `dev` or `main`.
+- Only the maintainer merges `dev` into `main`.
 - Commit messages follow [Conventional Commits](https://www.conventionalcommits.org)
   (`feat:`, `fix:`, `docs:`, `chore:` …).
 - Use design tokens (`bg-surface`, `text-heading` …), not raw colours.
