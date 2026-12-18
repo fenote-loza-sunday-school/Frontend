@@ -6,7 +6,6 @@ import { LOCALE_TAGS, isLocale } from "@/i18n/config";
 import { cn } from "@/lib/utils/cn";
 import { notoSansEthiopic, notoSerifEthiopic } from "./fonts";
 import { cookies } from "next/headers";
-import { DevAuthBanner } from "@/components/layout/dev-auth-banner";
 import { THEME_COOKIE, THEME_SYSTEM_COOKIE } from "@/config/constants";
 import { parseThemePreference, resolveTheme } from "@/config/theme";
 import { AppProviders } from "@/providers";
@@ -52,7 +51,6 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
           {t("skipToContent")}
         </a>
         <NextIntlClientProvider>
-          <DevAuthBanner />
           <AppProviders theme={theme}>{children}</AppProviders>
         </NextIntlClientProvider>
       </body>

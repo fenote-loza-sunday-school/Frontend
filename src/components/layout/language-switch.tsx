@@ -19,9 +19,9 @@ export function LanguageSwitch({ variant = "pill" }: { variant?: "pill" | "butto
         onClick={() => change(next)}
         disabled={pending}
         aria-label={t("switch")}
-        className="inline-flex min-touch items-center gap-1.5 rounded-sm border border-border bg-surface-muted px-3 text-xs font-bold text-text"
+        className="inline-flex min-touch shrink-0 items-center gap-1.5 rounded-sm border border-border bg-surface-muted px-3 text-xs font-bold whitespace-nowrap text-text"
       >
-        <Icon name="language" size={16} />
+        <Icon name="language" size={16} className="hidden sm:block" />
         <span>
           {t("am")} / {t("en")}
         </span>

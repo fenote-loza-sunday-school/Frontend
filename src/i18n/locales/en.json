@@ -67,7 +67,10 @@
       "communication": "Communication",
       "system": "System",
       "coordination": "Coordination"
-    }
+    },
+    "toggleMenu": "Show or hide the menu",
+    "closeMenu": "Close the menu",
+    "back": "Go back"
   },
   "roles": {
     "student": "Student",
@@ -256,9 +259,6 @@
     "forgot": "Forgot password?",
     "sessionExpired": "Your session ended. Please sign in again.",
     "help": "Need help? Call {phones}."
-  },
-  "dev": {
-    "authBypass": "Dev mode: login is bypassed. You are signed in as a dev user with roles: {roles}. Set DEV_AUTH_BYPASS=false in .env.local to test real sign-in."
   },
   "theme": {
     "label": "Theme",

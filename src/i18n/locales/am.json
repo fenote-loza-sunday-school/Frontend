@@ -67,7 +67,10 @@
       "communication": "ግንኙነት",
       "system": "ሥርዓት",
       "coordination": "ማስተባበር"
-    }
+    },
+    "toggleMenu": "ምናሌውን አሳይ ወይም ደብቅ",
+    "closeMenu": "ምናሌውን ዝጋ",
+    "back": "ተመለስ"
   },
   "roles": {
     "student": "ተማሪ",
@@ -256,9 +259,6 @@
     "forgot": "የይለፍ ቃል ረሱ?",
     "sessionExpired": "ክፍለ ጊዜዎ አብቅቷል። እባክዎ እንደገና ይግቡ።",
     "help": "እርዳታ ይፈልጋሉ? ይደውሉ፦ {phones}።"
-  },
-  "dev": {
-    "authBypass": "የልማት ሁኔታ፦ መግቢያ ታልፏል። እንደ የልማት ተጠቃሚ ገብተዋል፤ ሚናዎች፦ {roles}። እውነተኛ መግቢያን ለመሞከር በ.env.local ውስጥ DEV_AUTH_BYPASS=false ያድርጉ።"
   },
   "theme": {
     "label": "ገጽታ",
