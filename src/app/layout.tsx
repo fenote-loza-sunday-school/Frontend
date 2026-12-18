@@ -6,7 +6,6 @@ import { LOCALE_TAGS, isLocale } from "@/i18n/config";
 import { cn } from "@/lib/utils/cn";
 import { notoSansEthiopic, notoSerifEthiopic } from "./fonts";
 import { cookies } from "next/headers";
-import { DevAuthBanner } from "@/components/layout/dev-auth-banner";
 import { THEME_COOKIE, THEME_SYSTEM_COOKIE } from "@/config/constants";
 import { parseThemePreference, resolveTheme } from "@/config/theme";
 import { AppProviders } from "@/providers";
@@ -17,15 +16,14 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: { default: t("name"), template: `%s · ${t("shortName")}` },
     applicationName: t("shortName"),
-    icons: { icon: "/logo.svg" },
   };
 }
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  // eslint-disable-next-line no-restricted-syntax -- browser chrome colour must be a literal; equals --palette-primary-800
-  themeColor: "#062b55",
+  // eslint-disable-next-line no-restricted-syntax -- browser chrome colour must be a literal; equals --palette-primary-800 (brand blue)
+  themeColor: "#10509b",
 };
 
 export default async function RootLayout({ children }: { children: ReactNode }) {
@@ -53,7 +51,6 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
           {t("skipToContent")}
         </a>
         <NextIntlClientProvider>
-          <DevAuthBanner />
           <AppProviders theme={theme}>{children}</AppProviders>
         </NextIntlClientProvider>
       </body>

@@ -1,5 +1,5 @@
 import { screenMetadata } from "@/components/layout/screen-placeholder";
-import { ClassList, HomeHero, PortalHub, RegistrationGuide } from "@/features/public-site";
+import { HomeHero, NewsEvents, PortalHub } from "@/features/public-site";
 
 export const generateMetadata = screenMetadata("public.home");
 
@@ -9,8 +9,7 @@ export default function HomePage() {
     <>
       <HomeHero />
       <PortalHub />
-      <RegistrationGuide />
-      <ClassList />
+      <NewsEvents />
     </>
   );
 }

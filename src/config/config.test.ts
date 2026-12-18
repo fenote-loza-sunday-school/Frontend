@@ -18,12 +18,30 @@ describe("theme preference", () => {
 describe("dev login bypass", () => {
   afterEach(() => vi.unstubAllEnvs());
 
-  it("is only active under next dev", () => {
+  it("is active under next dev", () => {
     vi.stubEnv("DEV_AUTH_BYPASS", "true");
-    vi.stubEnv("NODE_ENV", "production");
-    expect(devAuthBypassEnabled()).toBe(false);
+    vi.stubEnv("NEXT_PUBLIC_USE_MOCKS", "false");
     vi.stubEnv("NODE_ENV", "development");
     expect(devAuthBypassEnabled()).toBe(true);
+  });
+
+  it("is active in a build only with mocks on, and never in production", () => {
+    vi.stubEnv("DEV_AUTH_BYPASS", "true");
+    vi.stubEnv("NODE_ENV", "production");
+    vi.stubEnv("NEXT_PUBLIC_APP_ENV", "staging");
+    vi.stubEnv("NEXT_PUBLIC_USE_MOCKS", "false");
+    expect(devAuthBypassEnabled()).toBe(false);
+    vi.stubEnv("NEXT_PUBLIC_USE_MOCKS", "true");
+    expect(devAuthBypassEnabled()).toBe(true);
+    vi.stubEnv("NEXT_PUBLIC_APP_ENV", "production");
+    expect(devAuthBypassEnabled()).toBe(false);
+  });
+
+  it("is off unless requested", () => {
+    vi.stubEnv("NODE_ENV", "development");
+    vi.stubEnv("NEXT_PUBLIC_USE_MOCKS", "true");
+    vi.stubEnv("DEV_AUTH_BYPASS", "false");
+    expect(devAuthBypassEnabled()).toBe(false);
   });
 
   it("gives all roles by default, or only the valid ones requested", () => {

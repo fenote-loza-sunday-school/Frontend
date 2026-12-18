@@ -61,6 +61,8 @@
 
   --color-overlay: rgb(0 0 0 / 0.65);
   --color-skeleton: var(--palette-night-800);
+  --color-scrollbar: var(--palette-night-700);
+  --color-scrollbar-hover: var(--palette-night-500);
 }
 
 /* Family portal at night: blue accents instead of gold. */

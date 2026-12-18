@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { getTranslations } from "next-intl/server";
@@ -29,15 +30,16 @@ export async function PublicLayout({
           <Link
             href="/"
             aria-label={t("app.homeLink")}
-            className="flex items-center gap-3 no-underline"
+            className="flex shrink-0 items-center gap-3 no-underline"
           >
-            <BrandMark size={44} />
-            <span className="flex flex-col">
-              <span className="font-serif text-base font-semibold text-on-chrome md:text-lg">
-                {t("app.name")}
+            <BrandMark size={48} />
+            {/* Mirrors the logo lockup: big "ፍኖተ ሎዛ", small "ሰንበት ትምህርት ቤት" beneath. */}
+            <span className="flex flex-col gap-1 whitespace-nowrap">
+              <span className="font-serif text-xl leading-none font-bold text-on-chrome">
+                {t("app.shortName")}
               </span>
-              <span className="text-xs font-medium text-chrome-accent">
-                {t("app.academicYear", { year })}
+              <span className="text-xs leading-none font-medium tracking-wide text-chrome-accent">
+                {t("app.tagline")}
               </span>
             </span>
           </Link>
@@ -99,8 +101,17 @@ export async function PublicLayout({
         className="border-t-2 border-chrome-accent/50 bg-chrome py-6 text-on-chrome"
         data-print="hide"
       >
-        <div className="container-page flex flex-col items-start justify-between gap-2 sm:flex-row sm:items-center">
-          <p className="text-sm text-on-chrome-muted">{t("footer.copyright", { year })}</p>
+        <div className="container-page flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
+          <div className="flex items-center gap-4">
+            <Image
+              src="/brand/logo-white.png"
+              alt={t("app.name")}
+              width={54}
+              height={64}
+              className="h-16 w-auto"
+            />
+            <p className="text-sm text-on-chrome-muted">{t("footer.copyright", { year })}</p>
+          </div>
           <p className="text-sm font-semibold text-chrome-accent">
             <span className="sr-only">{t("footer.helpLines")}: </span>
             {HELP_LINES.map((n, i) => (

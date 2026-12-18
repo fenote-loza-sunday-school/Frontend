@@ -19,6 +19,8 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // Hide the Next.js dev badge (errors still show). Dev-only; builds never render it.
+  devIndicators: false,
   // v2 is its own app inside the v1 repo: stop Turbopack from treating the repo root (v1 lockfile) as the root.
   turbopack: { root: __dirname },
   typedRoutes: true,

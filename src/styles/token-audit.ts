@@ -26,6 +26,7 @@ export const CONTRAST_PAIRS: ReadonlyArray<readonly [string, string, number]> = 
   ["--color-on-highlight", "--color-highlight-hover", 4.5],
   ["--color-on-chrome", "--color-chrome", 4.5],
   ["--color-on-chrome-muted", "--color-chrome", 4.5],
+  ["--color-chrome-accent", "--color-chrome", 4.5],
   ["--color-on-nav-active", "--color-nav-active", 4.5],
   ["--color-text", "--color-nav-hover", 4.5],
   ["--color-nav-group", "--color-surface", 4.5],
