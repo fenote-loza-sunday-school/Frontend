@@ -47,7 +47,7 @@ by [`src/config/env.ts`](src/config/env.ts). The main ones:
 | `NEXT_PUBLIC_USE_MOCKS`              | `true` = mock data answers every API call. Refused when `NEXT_PUBLIC_APP_ENV=production`. |
 | `API_BASE_URL`                       | The backend's base URL. Leave it empty while mocks are on. Needed at **build** time.      |
 | `SESSION_COOKIE_NAME`                | Name of the backend's httpOnly session cookie (default `fl_session`).                     |
-| `DEV_AUTH_BYPASS` / `DEV_AUTH_ROLES` | Local dev only: open every page without logging in.                                       |
+| `DEV_AUTH_BYPASS` / `DEV_AUTH_ROLES` | Open every page without logging in (dev, or builds using mocks).                          |
 
 Never commit `.env.local`, and never put real secrets in `.env.example`.
 
@@ -63,11 +63,12 @@ While the backend is being built, [MSW](https://mswjs.io) answers every request.
 
 ## Seeing every page without logging in
 
-In local development, `DEV_AUTH_BYPASS=true` signs you in as a fake user with every role. A
-banner at the top of the page shows that it is on. To see the app as one role, set for example
+Until the backend's token-based auth is ready, `DEV_AUTH_BYPASS=true` signs you in as a fake user with every role. The
+server logs a warning at startup while it is on. To see the app as one role, set for example
 `DEV_AUTH_ROLES=teacher` or `DEV_AUTH_ROLES=parent`.
 
-The bypass works only under `pnpm dev`. It is ignored in every build.
+The bypass works under `pnpm dev`, and in builds only while `NEXT_PUBLIC_USE_MOCKS=true`. A build
+that uses the real backend ignores it. Set `DEV_AUTH_BYPASS=false` to require login again.
 
 ## Security: the backend enforces permissions
 
