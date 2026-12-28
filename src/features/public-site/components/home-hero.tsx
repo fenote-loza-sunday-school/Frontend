@@ -1,16 +1,22 @@
-import Image from "next/image";
 import Link from "next/link";
 import { getLocale, getTranslations } from "next-intl/server";
 import { buttonClasses } from "@/components/ui/button";
 import { Icon } from "@/components/ui/icon";
+import { PhotoBackdrop } from "@/components/ui/photo-backdrop";
 import { formatEthiopianDate, todayInEthiopia } from "@/lib/date/ethiopian";
 import { SEASON_LABEL_KEYS, seasonForDate } from "@/lib/date/season";
+import { cn } from "@/lib/utils/cn";
+import { isAdEffectActive } from "../content/advertisement";
 
 /** Registration steps, shared with the "Five simple steps" section (home.steps). */
 const STEP_KEYS = ["1", "2", "3", "4", "5"] as const;
 const PROMO_KEYS = ["point1", "point2", "point3"] as const;
 
-/** Figma 114:40 — hero with the photo as a darkened backdrop and a season card (Bega: promo, Kiremt: how to register). */
+/**
+ * Landing section: the church photo with the headline and the advertisement on transparent panels
+ * (Bega: promo, Kiremt: how to register). The card moves only on the dates in
+ * content/advertisement.ts.
+ */
 export async function HomeHero() {
   const [t, tAll, locale] = await Promise.all([
     getTranslations("home"),
@@ -19,38 +25,23 @@ export async function HomeHero() {
   ]);
   const today = todayInEthiopia();
   const season = seasonForDate(today);
+  const adEffect = isAdEffectActive(today);
   const seasonLabel = tAll(SEASON_LABEL_KEYS[season]);
   const date = formatEthiopianDate(today, { locale: locale === "en" ? "en" : "am" });
 
   return (
-    <section className="relative isolate overflow-hidden border-b-4 border-highlight bg-scrim text-on-brand">
-      {/* Background photo darkened with a deep brand-blue overlay so the text stays readable. */}
-      <Image
-        src="/images/home-hero.png"
-        alt=""
-        aria-hidden
-        fill
-        priority
-        sizes="100vw"
-        className="-z-20 object-cover"
-      />
-      <div aria-hidden className="absolute inset-0 -z-10 bg-scrim/55" />
-      <div
-        aria-hidden
-        className="absolute inset-0 -z-10 bg-gradient-to-r from-scrim/40 via-transparent to-brand/30"
-      />
+    <section className="photo-frame border-b-4 border-highlight">
+      <PhotoBackdrop src="/images/home-church.png" position="center 15%" sizes="100vw" preload />
 
-      <div className="container-page grid items-center gap-10 py-14 lg:grid-cols-12 lg:py-20">
-        <div className="space-y-6 lg:col-span-7">
-          <p className="inline-flex rounded-full border border-highlight/40 bg-on-brand/10 px-3 py-1 text-xs backdrop-blur-sm">
+      <div className="container-page grid items-end gap-6 pt-64 pb-10 lg:min-h-[46rem] lg:grid-cols-2 lg:gap-10">
+        <div className="space-y-5 photo-panel">
+          <p className="inline-flex rounded-full border border-border px-3 py-1 text-xs">
             {t("dateChip", { date, season: seasonLabel })}
           </p>
-          <h1 className="font-serif text-3xl leading-tight font-bold text-on-brand drop-shadow-sm md:text-5xl">
+          <h1 className="font-serif text-3xl leading-snug font-bold text-heading md:text-4xl">
             {t("heroTitle")}
           </h1>
-          <p className="max-w-prose text-base leading-relaxed text-on-chrome-muted">
-            {t("heroLead")}
-          </p>
+          <p className="max-w-prose text-base leading-relaxed md:text-lg">{t("heroLead")}</p>
           <div className="flex flex-wrap gap-3">
             <Link href="/register" className={buttonClasses({ variant: "highlight", size: "lg" })}>
               {t("ctaRegister")}
@@ -59,13 +50,16 @@ export async function HomeHero() {
               {t("ctaSignIn")}
             </Link>
           </div>
-          <p className="font-serif text-sm text-on-chrome-muted italic">{t("verse")}</p>
+          <p className="font-serif text-sm text-text-muted italic">{t("verse")}</p>
         </div>
 
         {/* Season card: Bega shows a promo for the Sunday school, Kiremt shows how to register. */}
         <aside
           aria-labelledby="home-season-title"
-          className="relative rounded-xl border border-highlight/50 bg-scrim/70 p-6 shadow-2xl backdrop-blur-md lg:col-span-5"
+          className={cn(
+            "relative rounded-lg border p-6 photo-panel md:p-8",
+            adEffect ? "ad-effect" : "border-border",
+          )}
         >
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center gap-2 rounded-full bg-highlight px-3 py-1 text-xs font-semibold text-on-highlight">
@@ -77,7 +71,7 @@ export async function HomeHero() {
               ) : null}
               {season === "kiremt" ? t("registration.open") : t("promo.badge")}
             </span>
-            <span className="rounded-full border border-on-brand/20 px-3 py-1 text-xs text-on-chrome-muted">
+            <span className="rounded-full border border-border-strong px-3 py-1 text-xs text-text-muted">
               {seasonLabel}
             </span>
           </div>
@@ -86,17 +80,17 @@ export async function HomeHero() {
             <>
               <h2
                 id="home-season-title"
-                className="mt-4 font-serif text-2xl leading-snug font-bold text-on-brand"
+                className="mt-4 font-serif text-2xl leading-snug font-bold text-heading"
               >
                 {t("registration.title")}
               </h2>
-              <p className="mt-2 text-sm leading-relaxed text-on-chrome-muted">
+              <p className="mt-2 text-sm leading-relaxed text-text-muted">
                 {t("registration.body")}
               </p>
               <ol className="mt-4 space-y-2">
                 {STEP_KEYS.map((n) => (
-                  <li key={n} className="flex items-center gap-3 text-sm text-on-brand">
-                    <span className="inline-flex size-7 shrink-0 items-center justify-center rounded-full border border-highlight/60 text-xs font-bold text-highlight">
+                  <li key={n} className="flex items-center gap-3 text-sm text-text">
+                    <span className="inline-flex size-7 shrink-0 items-center justify-center rounded-full border border-highlight-border text-xs font-bold text-eyebrow">
                       {n}
                     </span>
                     {t(`steps.${n}.title`)}
@@ -119,21 +113,21 @@ export async function HomeHero() {
             <>
               <h2
                 id="home-season-title"
-                className="mt-4 font-serif text-2xl leading-snug font-bold text-on-brand"
+                className="mt-4 font-serif text-2xl leading-snug font-bold text-heading"
               >
                 {t("promo.title")}
               </h2>
-              <p className="mt-2 text-sm leading-relaxed text-on-chrome-muted">{t("promo.body")}</p>
+              <p className="mt-2 text-sm leading-relaxed text-text-muted">{t("promo.body")}</p>
               <ul className="mt-4 space-y-2">
                 {PROMO_KEYS.map((k) => (
-                  <li key={k} className="flex items-center gap-3 text-sm text-on-brand">
-                    <Icon name="checkCircle" size={20} className="shrink-0 text-highlight" />
+                  <li key={k} className="flex items-center gap-3 text-sm text-text">
+                    <Icon name="checkCircle" size={20} className="shrink-0 text-eyebrow" />
                     {t(`promo.${k}`)}
                   </li>
                 ))}
               </ul>
               <Link
-                href="/curriculum"
+                href="/#classes"
                 className={buttonClasses({
                   variant: "highlight",
                   size: "lg",

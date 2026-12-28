@@ -1,19 +1,18 @@
-import type { Route } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Icon } from "@/components/ui/icon";
+import { PhotoBackdrop } from "@/components/ui/photo-backdrop";
 import {
   daysUntil,
   ethiopianMonthName,
   formatEthiopianDate,
-  formatIsoAsEthiopian,
   todayInEthiopia,
   toEthiopian,
   upcomingEvents,
 } from "@/lib/date";
 import { cn } from "@/lib/utils/cn";
 import { ANNOUNCEMENTS } from "../content/announcements";
+import { NewsCard } from "./news-card";
 
 /**
  * Home "News & events": the next feast as a featured countdown card, the following
@@ -45,7 +44,7 @@ export async function NewsEvents() {
             </h2>
           </div>
           <Link
-            href="/news-events"
+            href="/news"
             className="inline-flex items-center gap-1 text-sm font-semibold text-link"
           >
             {t("seeAll")}
@@ -57,49 +56,42 @@ export async function NewsEvents() {
           {/* Featured: the next feast or school date */}
           <article
             aria-labelledby="next-event-title"
-            className="relative isolate flex min-h-80 flex-col justify-between overflow-hidden rounded-xl border-b-4 border-highlight bg-scrim p-6 text-on-brand shadow-lg sm:p-8 lg:col-span-5"
+            className="photo-frame flex min-h-80 flex-col justify-between rounded-xl border-b-4 border-highlight p-6 shadow-lg sm:p-8 lg:col-span-5"
           >
-            {/* The church photo, treated like the hero: full bleed under a dark overlay. */}
-            <Image
+            <PhotoBackdrop
               src="/images/home-church.png"
-              alt=""
-              aria-hidden
-              fill
+              position="center 20%"
               sizes="(min-width: 80rem) 40vw, 100vw"
-              className="-z-20 object-cover object-[center_30%]"
-            />
-            <div aria-hidden className="absolute inset-0 -z-10 bg-scrim/50" />
-            <div
-              aria-hidden
-              className="absolute inset-0 -z-10 bg-gradient-to-t from-scrim/60 via-transparent to-transparent"
             />
             <div className="flex items-center justify-between gap-3">
               <span className="rounded-full bg-highlight px-3 py-1 text-xs font-semibold text-on-highlight">
                 {t("next")}
               </span>
-              <span className="text-xs text-on-chrome-muted">{t(`kind.${next.kind}`)}</span>
+              <span className="rounded-full border border-border px-3 py-1 text-xs photo-panel">
+                {t(`kind.${next.kind}`)}
+              </span>
             </div>
 
-            <div className="mt-8">
+            <div className="mt-52 photo-panel">
               {nextDays > 1 ? (
                 <p className="flex items-baseline gap-2">
-                  <span className="font-serif text-6xl leading-none font-bold text-highlight">
+                  <span className="font-serif text-6xl leading-none font-bold text-eyebrow">
                     {nextDays}
                   </span>
-                  <span className="text-lg text-on-chrome-muted">{t("daysToGo")}</span>
+                  <span className="text-lg text-text-muted">{t("daysToGo")}</span>
                 </p>
               ) : (
-                <p className="font-serif text-4xl leading-none font-bold text-highlight">
+                <p className="font-serif text-4xl leading-none font-bold text-eyebrow">
                   {countdown(nextDays)}
                 </p>
               )}
               <h3
                 id="next-event-title"
-                className="mt-4 font-serif text-2xl leading-snug font-bold text-on-brand md:text-3xl"
+                className="mt-4 font-serif text-2xl leading-snug font-bold text-heading md:text-3xl"
               >
                 {t(`events.${next.key}`)}
               </h3>
-              <p className="mt-2 flex items-center gap-2 text-sm text-on-chrome-muted">
+              <p className="mt-2 flex items-center gap-2 text-sm text-text-muted">
                 <Icon name="calendar" size={16} />
                 {formatEthiopianDate(next.date, { locale: lang })}
               </p>
@@ -159,24 +151,8 @@ export async function NewsEvents() {
             <h3 className="font-serif text-lg font-semibold text-heading">{t("announcements")}</h3>
             <ul className="grid gap-5 md:grid-cols-3">
               {announcements.map((a) => (
-                <li
-                  key={a.id}
-                  className="flex flex-col rounded-xl border border-border bg-surface p-5 shadow-xs"
-                >
-                  <p className="text-xs font-medium text-eyebrow">
-                    {formatIsoAsEthiopian(a.date, { locale: lang, weekday: false })}
-                  </p>
-                  <p className="mt-2 font-serif text-lg font-bold text-heading">{a.title[lang]}</p>
-                  <p className="mt-1 flex-1 text-sm text-text-muted">{a.body[lang]}</p>
-                  {a.href ? (
-                    <Link
-                      href={a.href as Route}
-                      className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-link"
-                    >
-                      {t("readMore")}
-                      <Icon name="arrowRight" size={16} />
-                    </Link>
-                  ) : null}
+                <li key={a.id}>
+                  <NewsCard item={a} />
                 </li>
               ))}
             </ul>

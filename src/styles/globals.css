@@ -18,6 +18,79 @@
     display: none;
   }
 }
+/* Background photos (<PhotoBackdrop>). The parent is photo-frame; text goes on a photo-panel. */
+@utility photo-frame {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-color: var(--color-chrome); /* only seen while the photo loads */
+}
+@utility photo-image {
+  opacity: var(--photo-opacity);
+}
+/* Completely transparent: no outline, fill, blur or dimming. The shadow is on the
+   letters, so choose photos (or imagePosition) that are dark where the text sits.
+   The text tokens are re-pointed, so content inside is written like content anywhere else. */
+@utility photo-panel {
+  color: var(--color-on-brand);
+  text-shadow:
+    0 1px 2px rgb(0 0 0 / 0.95),
+    0 0 4px rgb(0 0 0 / 0.85),
+    0 0 14px rgb(0 0 0 / 0.9);
+  & .bg-highlight {
+    text-shadow: none;
+  }
+  --color-text: var(--color-on-brand);
+  --color-text-muted: var(--color-on-brand);
+  --color-heading: var(--color-on-brand);
+  --color-eyebrow: var(--color-brand-mark);
+  --color-border: color-mix(in srgb, var(--color-on-brand) 35%, transparent);
+  --color-border-strong: var(--color-on-brand);
+  --color-on-chrome: var(--color-on-brand);
+  --color-on-chrome-muted: var(--color-on-brand);
+  --color-focus: var(--color-brand-mark);
+}
+/* Advertisement on its special dates: a gold light runs around the border and the card glows. */
+@property --ad-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+@keyframes ad-spin {
+  to {
+    --ad-angle: 360deg;
+  }
+}
+@keyframes ad-glow {
+  50% {
+    box-shadow: 0 0 3.5rem -0.25rem var(--color-highlight);
+  }
+}
+@utility ad-effect {
+  border-color: transparent;
+  box-shadow: 0 0 1.5rem -0.5rem var(--color-highlight);
+  animation: ad-glow 4s ease-in-out infinite;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    padding: 3px;
+    border-radius: inherit;
+    pointer-events: none;
+    background: conic-gradient(
+      from var(--ad-angle),
+      var(--color-highlight),
+      transparent 25%,
+      var(--color-highlight-hover) 50%,
+      transparent 75%,
+      var(--color-highlight)
+    );
+    mask:
+      linear-gradient(black 0 0) content-box exclude,
+      linear-gradient(black 0 0);
+    animation: ad-spin 6s linear infinite;
+  }
+}
 @utility min-touch {
   min-height: var(--layout-touch-target);
   min-width: var(--layout-touch-target);

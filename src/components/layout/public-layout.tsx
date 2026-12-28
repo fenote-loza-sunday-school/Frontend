@@ -8,7 +8,7 @@ import { buttonClasses } from "@/components/ui/button";
 import { BrandMark } from "./brand-mark";
 import { LanguageSwitch } from "./language-switch";
 import { ThemeSwitch } from "./theme-switch";
-import { MobileMenu, MobileMenuToggle, PublicNav } from "./public-nav";
+import { MobileMenu, MobileMenuLink, MobileMenuToggle, PublicNav } from "./public-nav";
 
 /** Header + nav + footer for the public site (Figma 114:2). */
 export async function PublicLayout({
@@ -56,22 +56,13 @@ export async function PublicLayout({
             >
               {t("publicNav.login")}
             </Link>
-            <Link
-              href="/register"
-              className={buttonClasses({
-                variant: "highlight",
-                className: "rounded-full shadow-none max-md:hidden",
-              })}
-            >
-              {t("publicNav.register")}
-            </Link>
             <MobileMenuToggle />
           </div>
         </div>
         <MobileMenu>
           <div className="flex flex-col gap-3 border-t border-on-chrome/20 pt-4 md:hidden">
             <ThemeSwitch className="self-start" />
-            <Link
+            <MobileMenuLink
               href="/login"
               className={buttonClasses({
                 variant: "inverse",
@@ -80,17 +71,7 @@ export async function PublicLayout({
               })}
             >
               {t("publicNav.login")}
-            </Link>
-            <Link
-              href="/register"
-              className={buttonClasses({
-                variant: "highlight",
-                fullWidth: true,
-                className: "rounded-full shadow-none",
-              })}
-            >
-              {t("publicNav.register")}
-            </Link>
+            </MobileMenuLink>
           </div>
         </MobileMenu>
       </header>

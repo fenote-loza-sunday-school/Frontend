@@ -1,0 +1,913 @@
+"Summary","Issue Type","Priority","Labels","Assignee","Description"
+"Save the Figma frames in the repo and check the colour palette","Task","High","groundwork","","Only two frames (home 114:2 and admin dashboard 42:2) are saved in {{design/figma/}}. The Figma plan allows very few API calls, so developers need the rest saved too.
+
+h2. To do
+* Export a screenshot of every frame listed in {{src/config/routes.ts}} to {{design/figma/<node>/}}. A manual export from Figma works without the API limit.
+* Add short notes per frame: structure, text, states and interactions.
+* Compare the ""Color Palette"" page ([125:2|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=125-2]) with {{src/styles/tokens.css}} and list the differences.
+* Check the Figma file for frames that are missing from {{routes.ts}}, and for open comments.
+* Add missing details to the screen issues."
+"Agree the missing API contracts with the backend team","Task","High","groundwork","","Several screens have no agreed endpoints. See ""Not defined yet"" in {{docs/INTEGRATION.md}}.
+
+h2. To do
+* Confirm the endpoints, error format and session cookie already proposed
+* Password recovery
+* Dashboards for teachers, coordinators and super admins
+* Exams and results
+* Finance and family payments
+* Schedules and events
+* Staff, roles and class assignment
+* Messages
+* Public content and content editing
+* Reports, monthly reports and teacher evaluations
+* Property
+* Settings and activity log
+
+h2. Done when
+* Each agreed endpoint is in {{docs/INTEGRATION.md}} and {{src/lib/api/endpoints.ts}}, with a zod schema and a mock."
+"Compare the screens already built with Figma","Task","Medium","groundwork","","These screens are built, but should be checked against their frames. Some differences are deliberate, such as the home page section order chosen by the school; record those instead of changing them.
+
+h2. To do
+* {{/}}: [114:2|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=114-2] (desktop), [114:279|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=114-279] (mobile)
+* {{/contact}}: [12:1677|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-1677] (desktop)
+* {{/news}}: [12:1878|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-1878] (desktop)
+* {{/news/\[slug\]}}: [12:1984|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-1984] (desktop)
+* {{/login}}: [12:2164|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-2164] (desktop)
+* {{/register}}: [12:2243|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-2243] (desktop)
+* {{/admin}}: [42:2|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=42-2] (desktop)"
+"Collect the public site content from the school","Task","High","groundwork","","h2. To do
+* Official Telegram, YouTube, Instagram and TikTok links ({{src/config/social-links.ts}})
+* Names and availability of the youth and adult programmes ({{content/programs.ts}})
+* Dates for the home page advertisement effect ({{content/advertisement.ts}})
+* About page text and photos
+* Curriculum text
+* Hymns that may be published
+* Gallery photos, with permission to publish them, especially where children appear
+
+The {{content/}} files are in {{src/features/public-site/}}. Some of these files are on {{feat/public-site-redesign}} until it is merged."
+"Build the About page","Task","High","public-site","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/about}} | [12:291|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-291] (desktop) | everyone |
+
+*Scope:* Draft text ({{about.*}} in the locale files) and shared sections ({{PageBanner}}, {{Values}}, {{CirclePhotos}}) exist on {{feat/public-site-redesign}}. Compare them with the frame, and have the school confirm the text and photos.
+
+*API:* None needed: static content.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette"
+"Build the Programs & curriculum page","Task","Medium","public-site","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/curriculum}} | [12:512|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-512] (desktop) | everyone |
+
+*Scope:* Reuse the class list and age ranges in {{src/config/classes.ts}}. Agree with the school how this page differs from {{/programs/\[group\]}}.
+
+*API:* None needed: static content.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette"
+"Build the Hymns page","Task","Medium","public-site","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/hymns}} | [12:788|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-788] (desktop) | everyone |
+
+*Scope:* Keep the {{data-surface=""hymns""}} wrapper that is already on the page.
+
+*API:* Not defined yet: public hymns content.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the News & events page","Task","Medium","public-site","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/news-events}} | [12:1506|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-1506] (desktop) | everyone |
+
+*Scope:* Agree how it relates to {{/news}}, which already lists announcements. Show event dates in the Ethiopian calendar.
+
+*API:* Not defined yet: public events; news is static in {{content/announcements.ts}} for now.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Gallery page","Task","Medium","public-site","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/gallery}} | [12:2055|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-2055] (desktop) | everyone |
+
+*Scope:* Every photo needs alt text in both languages, and the school's approval to publish.
+
+*API:* Not defined yet: public gallery content.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the password recovery screens (family and staff)","Task","High","sign-in-and-accounts","","These screens show the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/forgot-password/family}} | [12:2731|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-2731] (desktop) | everyone |
+| {{/forgot-password/staff}} | [12:2805|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-2805] (desktop) | everyone |
+
+*Scope:* Two screens. Error messages must not reveal whether an account exists.
+
+*API:* Not defined yet: recovery request and reset. The backend must first decide how families, who sign in by phone, prove who they are.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Family home page","Task","High","family-portal","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/family}} | [12:2352|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-2352] (desktop) | parent, student |
+
+*Scope:* The landing page after a parent or student signs in. The home page design promises results, attendance, payments and the QR ID card here.
+
+*API:* Partly defined: {{GET /students}} exists; results and payments do not.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Add a child page","Task","High","family-portal","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/family/children/new}} | [12:2474|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-2474] (desktop) | parent |
+
+*Scope:* Reuse {{ChildRegistrationForm}}, which {{/register}} already uses.
+
+*API:* Proposed endpoints and mocks already exist: {{POST /registrations}}.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette"
+"Build the Student page","Task","High","family-portal","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/students/\[studentId\]}} | [12:2587|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-2587] (desktop) | parent, student |
+
+*Scope:* Student profile for the family portal.
+
+*API:* Partly defined: {{GET /students/\{id\}}} exists; results and per-student attendance do not.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Student ID card page","Task","Medium","family-portal","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/students/\[studentId\]/id-card}} | [12:4892|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-4892] (desktop) | parent, student |
+
+*Scope:* Shows the permanent student number and a QR code. Must print cleanly. Agree what the QR code contains with the backend team; avoid personal data in it.
+
+*API:* Partly defined: {{GET /students/\{id\}}} exists; the QR payload does not.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the admin Students page","Task","High","admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/admin/students}} | [42:217|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=42-217] (desktop) | admin, super_admin |
+
+*Scope:* The dashboard describes this area as the student list and class transfer. Check how the frame differs from Student list ({{/admin/students/list}}).
+
+*API:* Partly defined: {{GET /students}} exists; class transfer does not.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the admin Student list page","Task","High","admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/admin/students/list}} | [12:3126|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-3126] (desktop) | admin, super_admin |
+
+*Scope:* Search, sorting and pagination, using the shared table and pagination components.
+
+*API:* Proposed endpoints and mocks already exist: {{GET /students}}.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette"
+"Build the Years & classes page","Task","High","admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/admin/classes}} | [42:2139|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=42-2139] (desktop) | admin, super_admin |
+
+*Scope:* Academic years, seasons and the six classes (KG to G5).
+
+*API:* Partly defined: {{GET /classes}} exists; academic years and editing do not.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Teachers page","Task","Medium","admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/admin/teachers}} | [42:673|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=42-673] (desktop) | admin, super_admin |
+
+*Scope:* Teacher list.
+
+*API:* Not defined yet: staff list, create and update.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Staff assignment page","Task","Medium","admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/admin/staff-assignment}} | [12:3300|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-3300] (desktop) | admin, super_admin |
+
+*Scope:* Assign teachers and coordinators to classes.
+
+*API:* Not defined yet: staff list and class assignments.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Attendance report page","Task","High","admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/admin/attendance}} | [42:1409|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=42-1409] (desktop) | admin, super_admin |
+
+*Scope:* Attendance across all classes.
+
+*API:* Partly defined: {{GET /attendance}} covers one class and date; a report across classes does not exist.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Messages page","Task","Medium","admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/admin/messages}} | [42:1616|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=42-1616] (desktop) | admin, super_admin |
+
+*Scope:* Inbox, and sending to a class or to parents.
+
+*API:* Not defined yet: inbox and sending.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Finance page","Task","Medium","admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/admin/finance}} | [42:1730|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=42-1730] (desktop) | admin, super_admin |
+
+*Scope:* Income and expense records. Validate payment data with zod.
+
+*API:* Not defined yet: fees, payments, receipts and expenses.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Schedules & events page","Task","Medium","admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/admin/schedules}} | [42:1859|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=42-1859] (desktop) | admin, super_admin |
+
+*Scope:* Calendar based on Ethiopian dates; reuse {{src/lib/date}}.
+
+*API:* Not defined yet: events and class schedules.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Property page","Task","Low","admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/admin/property}} | [42:2011|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=42-2011] (desktop) | admin, super_admin |
+
+*Scope:* Register of the school's property.
+
+*API:* Not defined yet: items and assignments.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Reports page","Task","Low","admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/admin/reports}} | [42:2381|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=42-2381] (desktop) | admin, super_admin |
+
+*Scope:* Summary reports and exports.
+
+*API:* Not defined yet: aggregated reports and exports.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Website content page","Task","Medium","admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/admin/cms}} | [12:4776|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-4776] (desktop) | admin, super_admin |
+
+*Scope:* Manages the public site's content in Amharic and English. Confirm the content types from the frame.
+
+*API:* Not defined yet: content editing, publishing and image upload.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Teacher dashboard","Task","High","teacher","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/teacher}} | [12:3950|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-3950] (desktop) | teacher |
+
+*Scope:* The landing page after a teacher signs in.
+
+*API:* Not defined yet: teacher summary.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the My classes page","Task","High","teacher","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/teacher/classes}} | [12:3768|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-3768] (desktop) | teacher, coordinator |
+
+*Scope:* Classes assigned to the signed-in teacher, and their attendance. The home page design mentions QR attendance; confirm whether it belongs here.
+
+*API:* Partly defined: {{GET /classes}} and {{/attendance}} exist; filtering by teacher does not.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Exams & results page","Task","Medium","teacher","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/teacher/exams}} | [42:493|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=42-493] (desktop) | teacher, coordinator, admin, super_admin |
+
+*Scope:* Exams and score entry.
+
+*API:* Not defined yet: exams, scores and report cards.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Coordinator dashboard","Task","Medium","coordinator","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/coordinator}} | [12:4101|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-4101] (desktop) | coordinator |
+
+*Scope:* The landing page after a coordinator signs in.
+
+*API:* Not defined yet: coordinator summary.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Monthly report page","Task","Medium","coordinator","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/coordinator/monthly-report}} | [12:4401|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-4401] (desktop) | coordinator, admin, super_admin |
+
+*Scope:* Confirm from the frame whether coordinators fill the report in or only read it.
+
+*API:* Not defined yet: monthly reports.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Teacher evaluation page","Task","Low","coordinator","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/coordinator/teacher-evaluation}} | [12:4503|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-4503] (desktop) | coordinator, admin, super_admin |
+
+*Scope:* Agree who may read an evaluation; the backend must enforce it.
+
+*API:* Not defined yet: evaluations.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Super admin dashboard","Task","Medium","super-admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/super-admin}} | [12:4265|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-4265] (desktop) | super_admin |
+
+*Scope:* The landing page after a super admin signs in. Reuse the admin dashboard components.
+
+*API:* Not defined yet: super admin summary.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Staff & roles page","Task","Medium","super-admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/super-admin/staff-roles}} | [12:3574|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-3574] (desktop) | super_admin |
+
+*Scope:* Assign and remove staff roles, with confirmation. Use the role names in {{src/lib/auth/roles.ts}}.
+
+*API:* Not defined yet: staff accounts and role assignment.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Activity log page","Task","Low","super-admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/super-admin/activity-log}} | [12:4659|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=12-4659] (desktop) | super_admin |
+
+*Scope:* Read-only log.
+
+*API:* Not defined yet: audit entries.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the Settings page","Task","Low","super-admin","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/super-admin/settings}} | [42:2481|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=42-2481] (desktop) | super_admin |
+
+*Scope:* School-wide settings.
+
+*API:* Not defined yet: organisation settings.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the mobile Attendance screen","Task","High","staff-mobile","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/m/attendance}} | [42:2588|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=42-2588] (mobile) | teacher, coordinator, admin, super_admin |
+
+*Scope:* Quick marking on a phone. A failed save must be visible and easy to retry.
+
+*API:* Proposed endpoints and mocks already exist: {{GET}} and {{PUT /attendance}}, {{GET /classes}}.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette"
+"Build the mobile staff Dashboard screen","Task","Medium","staff-mobile","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/m/dashboard}} | [42:2646|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=42-2646] (mobile) | teacher, coordinator, admin, super_admin |
+
+*Scope:* Reuse the desktop dashboard's data.
+
+*API:* Partly defined: {{GET /dashboard/admin}} exists; other roles have no summary.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette; Agree the missing API contracts with the backend team"
+"Build the mobile Students screen","Task","Medium","staff-mobile","","This screen shows the ""In progress"" placeholder today.
+
+|| Route || Figma || Roles ||
+| {{/m/students}} | [42:2950|https://www.figma.com/design/6QloY7o3ZsCOmgHuQtAf9t/Fenote-loza-new-designs?node-id=42-2950] (mobile) | teacher, coordinator, admin, super_admin |
+
+*Scope:* Reuse the Student list's data and search.
+
+*API:* Proposed endpoints and mocks already exist: {{GET /students}}.
+
+h2. To do
+* Review the Figma frame and add any missing requirements here
+* Use the agreed endpoints, or build on mocks and mark new ones {{TODO(backend)}}
+* Replace the placeholder, using the shared components and design tokens
+* Add all text to {{am.json}} and {{en.json}}
+* Handle the loading, empty, error and success states
+* Add tests
+
+h2. Done when
+* It matches the frame, or the differences are agreed here.
+* It works in Amharic and English, on phone and desktop, in light and dark themes.
+* It has no serious accessibility violations.
+* Only the roles above can open it.
+* {{pnpm check}} passes.
+
+*Depends on:* Save the Figma frames in the repo and check the colour palette"

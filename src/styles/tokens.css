@@ -146,6 +146,7 @@
   --color-on-highlight: var(--palette-primary-900);
   --color-highlight-border: var(--palette-secondary-500);
 
+  /* Chrome = site header and footer: brand blue in light, night navy in dark. */
   --color-chrome: var(--palette-primary-800);
   --color-on-chrome: var(--palette-neutral-0);
   --color-on-chrome-muted: var(--palette-primary-100);
@@ -166,8 +167,8 @@
   --color-info-bg: var(--palette-info-50);
 
   --color-overlay: rgb(8 30 58 / 0.6);
-  /* Darkens photos (hero, feature cards) in the brand blue family; use with an opacity, e.g. bg-scrim/70. */
-  --color-scrim: var(--palette-primary-950);
+  /* Background photos: untouched in light, dimmed in dark. Text sits on a transparent photo-panel. */
+  --photo-opacity: 1;
   --color-skeleton: var(--palette-neutral-100);
   --color-scrollbar: var(--palette-primary-300); /* brand-blue tint */
   --color-scrollbar-hover: var(--palette-primary-800);

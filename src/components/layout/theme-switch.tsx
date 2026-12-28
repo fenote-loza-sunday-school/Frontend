@@ -12,7 +12,7 @@ const ICONS: Record<ThemePreference, IconName> = {
   system: "themeSystem",
 };
 
-/** Light / dark / device theme picker. "chrome" = on the navy header (next to LanguageSwitch pill); "surface" = staff header. */
+/** Light / dark / device theme picker. "chrome" = on the site header (next to LanguageSwitch pill); "surface" = staff header. */
 export function ThemeSwitch({
   variant = "chrome",
   className,
