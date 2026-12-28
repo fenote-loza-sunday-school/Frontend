@@ -20,15 +20,12 @@
     "label": "Main navigation",
     "home": "Home",
     "about": "About us",
-    "programs": "Programs",
-    "events": "Events",
     "news": "News",
-    "gallery": "Gallery",
-    "contact": "Contact",
+    "contact": "Contact us",
     "login": "Sign in",
-    "register": "Register",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu"
+    "closeMenu": "Close menu",
+    "registration": "Registration"
   },
   "footer": {
     "copyright": "Fenote Loza Sunday School · {year} E.C.",
@@ -103,7 +100,8 @@
       "contact": "Contact",
       "newsList": "News",
       "newsDetail": "News article",
-      "gallery": "Gallery"
+      "gallery": "Gallery",
+      "programs": "Programmes"
     },
     "auth": {
       "login": "Sign in",
@@ -319,7 +317,12 @@
     "telegram": "Join the class Telegram group",
     "another": "Register another child",
     "familyHome": "Go to family home",
-    "selectPlaceholder": "Select…"
+    "selectPlaceholder": "Select…",
+    "groupSoonTitle": "Online registration is not ready yet",
+    "groupSoonBody": "To register for this class, please call us:",
+    "groupProgram": "Programme: {name}",
+    "groupClosed": "This programme is not available at the moment.",
+    "groupBack": "Back to programmes"
   },
   "home": {
     "dateChip": "{date} · {season}",
@@ -329,32 +332,8 @@
     "ctaSignIn": "Family sign-in",
     "heroImageAlt": "Children gathered at Sunday school",
     "verse": "“Train up a child in the way he should go.” — Proverbs 22:6",
-    "hubEyebrow": "Registration",
-    "hubTitle": "Everything in one place",
-    "hubGroups": {
-      "kids": {
-        "title": "Children",
-        "body": "Faith, prayers and hymns for young children. Parents register their children through a family account.",
-        "cta": "Register a child"
-      },
-      "maekelawiyan": {
-        "title": "Intermediate",
-        "body": "Deeper study of the faith and preparation for service for students in the intermediate group.",
-        "cta": "Register for Intermediate"
-      },
-      "tadagi": {
-        "title": "Teens",
-        "body": "Faith formation, hymns and fellowship for teenagers growing up in the Church.",
-        "cta": "Register for Teens"
-      },
-      "wetat": {
-        "title": "Youth",
-        "body": "Teaching, service and active participation in the life of the Church for young people.",
-        "cta": "Register for Youth"
-      }
-    },
-    "hubAgesRange": "Ages {min}–{max}",
-    "hubAgesFrom": "Ages {min}+",
+    "hubEyebrow": "Our classes",
+    "hubTitle": "Find your class",
     "guideEyebrow": "How to register",
     "guideTitle": "Five simple steps",
     "guideTabsLabel": "Registration steps",
@@ -417,7 +396,7 @@
     "newsEvents": {
       "eyebrow": "Stay up to date",
       "title": "News & events",
-      "seeAll": "All news & events",
+      "seeAll": "All news",
       "upcoming": "Upcoming",
       "announcements": "Announcements",
       "readMore": "Read more",
@@ -444,7 +423,29 @@
       },
       "next": "Next",
       "daysToGo": "days to go"
-    }
+    },
+    "values": {
+      "eyebrow": "What we live by",
+      "title": "Our Sunday school values",
+      "faith": {
+        "title": "Faith",
+        "body": "Holding to the faith of the Ethiopian Orthodox Tewahedo Church."
+      },
+      "love": {
+        "title": "Love",
+        "body": "Loving God and one another, and growing up together in fellowship."
+      },
+      "knowledge": {
+        "title": "Knowledge",
+        "body": "Learning Scripture and the teaching of the Church."
+      },
+      "service": {
+        "title": "Service",
+        "body": "Serving the Church gladly with the gifts we have been given."
+      }
+    },
+    "aboutEyebrow": "About us",
+    "aboutCta": "More about us"
   },
   "dashboard": {
     "title": "Dashboard",
@@ -472,5 +473,67 @@
     "linkReports": "Reports",
     "linkReportsSub": "Exports for the board",
     "empty": "No data for this academic year yet."
+  },
+  "groups": {
+    "kids": {
+      "title": "Children",
+      "registration": "Children's registration",
+      "body": "Faith, prayers and hymns for young children. Parents register their children through a family account."
+    },
+    "tadagi": {
+      "title": "Teens",
+      "registration": "Teens' registration",
+      "body": "Faith formation, hymns and fellowship for teenagers growing up in the Church."
+    },
+    "wetat": {
+      "title": "Youth (courses)",
+      "registration": "Youth registration",
+      "body": "Teaching, service and active participation in the life of the Church for young people."
+    },
+    "golmasa": {
+      "title": "Adults",
+      "registration": "Adults' registration",
+      "body": "Learning the faith and taking part in the life of the Church together as adults."
+    },
+    "agesRange": "Ages {min}–{max}",
+    "agesFrom": "Ages {min}+",
+    "register": "Register",
+    "viewPrograms": "View programmes",
+    "studentLogin": "Student sign-in"
+  },
+  "programs": {
+    "eyebrow": "Programmes",
+    "lead": "Choose a programme to see its registration.",
+    "available": "Available now",
+    "unavailable": "Not available now",
+    "register": "Register",
+    "closed": "Registration closed",
+    "back": "Back to home"
+  },
+  "about": {
+    "title": "About Fenote Loza Sunday School",
+    "lead": "We teach children, teens, young people and adults the faith, prayers, hymns and traditions of the Ethiopian Orthodox Tewahedo Church, every Sunday.",
+    "teachTitle": "What we teach",
+    "whoTitle": "Who we teach",
+    "photosTitle": "In pictures",
+    "photos": {
+      "church": "Our church",
+      "students": "Our students",
+      "logo": "Our emblem"
+    },
+    "contactCta": "Contact us"
+  },
+  "contact": {
+    "title": "Contact us",
+    "lead": "Call us or follow us on social media.",
+    "phoneTitle": "Phone",
+    "socialTitle": "Social media",
+    "comingSoon": "Link coming soon",
+    "newTab": "opens in a new tab"
+  },
+  "news": {
+    "title": "News",
+    "lead": "News and notices from the Sunday school.",
+    "back": "All news"
   }
 }

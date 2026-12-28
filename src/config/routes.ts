@@ -47,6 +47,13 @@ export const SCREENS = [
     figma: { desktop: "12:512" },
   },
   {
+    id: "public.programs",
+    path: "/programs/[group]",
+    group: "public",
+    feature: "public-site",
+    figma: {}, // requested by the school; no Figma frame
+  },
+  {
     id: "public.hymns",
     path: "/hymns",
     group: "public",

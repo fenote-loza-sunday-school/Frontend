@@ -1,14 +1,16 @@
 import { screenMetadata } from "@/components/layout/screen-placeholder";
-import { HomeHero, NewsEvents, PortalHub } from "@/features/public-site";
+import { AboutPreview, ClassCards, HomeHero, NewsEvents, Values } from "@/features/public-site";
 
 export const generateMetadata = screenMetadata("public.home");
 
-/** Home — Figma 114:2 (desktop) / 114:279 (mobile). Header and footer come from the (public) layout. */
+/** Home. Section order comes from the school. Header and footer come from the (public) layout. */
 export default function HomePage() {
   return (
     <>
       <HomeHero />
-      <PortalHub />
+      <ClassCards />
+      <Values />
+      <AboutPreview />
       <NewsEvents />
     </>
   );

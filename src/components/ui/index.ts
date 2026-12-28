@@ -13,6 +13,7 @@ export { Icon, ICON_NAMES, type IconName } from "./icon";
 export { IconButton } from "./icon-button";
 export { Checkbox, Input, Radio, Select, Textarea } from "./input";
 export { Modal, type ModalProps } from "./modal";
+export { PhotoBackdrop } from "./photo-backdrop";
 export { Pagination, type PaginationProps } from "./pagination";
 export { Skeleton } from "./skeleton";
 export { Spinner } from "./spinner";

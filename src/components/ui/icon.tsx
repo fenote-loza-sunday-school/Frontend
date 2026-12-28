@@ -54,6 +54,13 @@ const PATHS = {
   offline:
     "M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0M12 19h.01M3 3l18 18",
   refresh: "M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7",
+  heart: "M12 20s-8-4.7-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.3 12 20 12 20z",
+  telegram: "M21 4L3 11l6 2 2 6 3.5-4 4.5 3zM9 13l8-6",
+  youtube:
+    "M5 5.5h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2zM10 9l5 3-5 3z",
+  instagram:
+    "M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM17 7h.01",
+  tiktok: "M13 3v12a4 4 0 1 1-4-4M13 3c.4 3 2.6 5 6 5",
 } as const;
 
 export type IconName = keyof typeof PATHS;
