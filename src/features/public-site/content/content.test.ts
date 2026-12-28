@@ -2,6 +2,7 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { GROUPS, findGroup, groupHref, registerHref } from "@/config/groups";
+import { CIRCLES } from "./about";
 import { isAdEffectActive } from "./advertisement";
 import { ANNOUNCEMENTS, DEFAULT_NEWS_IMAGE } from "./announcements";
 import { PROGRAMS, programsFor } from "./programs";
@@ -43,6 +44,12 @@ describe("groups and programmes", () => {
 
   it("only uses photos that exist", () => {
     for (const g of GROUPS) expect(inPublic(g.image), g.image).toBe(true);
+  });
+});
+
+describe("about page", () => {
+  it("only uses photos that exist", () => {
+    for (const { src } of CIRCLES.flatMap((c) => c.photos)) expect(inPublic(src), src).toBe(true);
   });
 });
 

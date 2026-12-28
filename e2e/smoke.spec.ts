@@ -1,5 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
+import { LOCALE_COOKIE } from "../src/config/constants";
 
 test.describe("smoke", () => {
   test("home page renders", async ({ page }) => {
@@ -46,6 +47,18 @@ test.describe("public pages", () => {
       expect(serious, JSON.stringify(serious.map((v) => v.id))).toEqual([]);
     });
   }
+
+  test("about page shows every section in Amharic and English", async ({ page }) => {
+    const sections = {
+      am: ["ታሪካችን እና የጉዞ ሂደት", "ተልዕኮ እና ራዕይ", "ፍኖተ ሎዛ ሰንበት ትምህርት ቤት"],
+      en: ["Our history and journey", "Mission and vision", "Fenote Loza Sunday School"],
+    };
+    await page.goto("/about");
+    await expect(page.locator("main h2")).toHaveText(sections.am);
+    await page.context().addCookies([{ name: LOCALE_COOKIE, value: "en", url: page.url() }]);
+    await page.reload();
+    await expect(page.locator("main h2")).toHaveText(sections.en);
+  });
 
   test("unknown programme groups and news are 404", async ({ page }) => {
     for (const path of ["/programs/nope", "/news/nope"]) {
