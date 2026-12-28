@@ -1,6 +1,8 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 import { LOCALE_COOKIE } from "../src/config/constants";
+import { CONTACT } from "../src/features/public-site/content/contact";
+import { HELP_LINES, toTelHref } from "../src/config/help-lines";
 
 test.describe("smoke", () => {
   test("home page renders", async ({ page }) => {
@@ -28,6 +30,16 @@ test.describe("smoke", () => {
 });
 
 test.describe("public pages", () => {
+  // Stand-in for the embedded map on /contact, so the tests do not depend on Google.
+  test.beforeEach(({ page }) =>
+    page.route("https://www.google.com/maps/**", (route) =>
+      route.fulfill({
+        contentType: "text/html",
+        body: '<!doctype html><html lang="en"><title>Map</title><main>Map</main></html>',
+      }),
+    ),
+  );
+
   for (const path of [
     "/about",
     "/contact",
@@ -55,6 +67,29 @@ test.describe("public pages", () => {
     };
     await page.goto("/about");
     await expect(page.locator("main h2")).toHaveText(sections.am);
+    await page.context().addCookies([{ name: LOCALE_COOKIE, value: "en", url: page.url() }]);
+    await page.reload();
+    await expect(page.locator("main h2")).toHaveText(sections.en);
+  });
+
+  test("contact page shows every section and calls the help lines", async ({ page }) => {
+    const sections = {
+      am: ["አድራሻ", "የአገልግሎትና የትምህርት ሰዓታት", "ስልክ", "የቦታው ካርታ", "ማኅበራዊ ሚዲያ"],
+      en: ["Address", "Service and class hours", "Phone", "Map", "Social media"],
+    };
+    await page.goto("/contact");
+    await expect(page.locator("main h2")).toHaveText(sections.am);
+    for (const phone of HELP_LINES) {
+      await expect(page.locator(`main a[href="${toTelHref(phone)}"]`)).toBeVisible();
+    }
+    await expect(page.getByRole("link", { name: "በካርታ ክፈት" })).toHaveAttribute(
+      "href",
+      CONTACT.map!.url,
+    );
+    const map = page.locator("main iframe");
+    await expect(map).toHaveAttribute("src", CONTACT.map!.embedUrl("am"));
+    await map.scrollIntoViewIfNeeded();
+    await expect(page.frameLocator("main iframe").getByText("Map")).toBeVisible();
     await page.context().addCookies([{ name: LOCALE_COOKIE, value: "en", url: page.url() }]);
     await page.reload();
     await expect(page.locator("main h2")).toHaveText(sections.en);

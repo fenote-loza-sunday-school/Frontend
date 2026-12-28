@@ -4,6 +4,8 @@ export { AboutPreview } from "./components/about-preview";
 export { CirclePhotos } from "./components/circle-photos";
 export { ClassCards } from "./components/class-cards";
 export { ClassList } from "./components/class-list";
+export { ContactCards } from "./components/contact-cards";
+export { ContactMap } from "./components/contact-map";
 export { GroupRegistration } from "./components/group-registration";
 export { History } from "./components/history";
 export { HomeHero } from "./components/home-hero";

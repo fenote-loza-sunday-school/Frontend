@@ -549,9 +549,33 @@
     }
   },
   "contact": {
-    "title": "Contact us",
-    "lead": "Call us or follow us on social media.",
-    "phoneTitle": "Phone",
+    "eyebrow": "Contact information • {year} E.C.",
+    "title": "Address and hours",
+    "lead": "Where to find Fenote Loza Sunday School, our service and class hours, and our phone numbers.",
+    "pending": "Coming soon",
+    "address": {
+      "title": "Address",
+      "email": "Email",
+      "office": "Registrar's office"
+    },
+    "hours": {
+      "title": "Service and class hours",
+      "bega": "Dry season (Meskerem – Ginbot)",
+      "kiremt": "Rainy season (Sene – Pagume)",
+      "office": "Office hours"
+    },
+    "phone": {
+      "title": "Phone",
+      "other": "Other phone",
+      "note": "Call us about registration or for information for parents.",
+      "call": "Call"
+    },
+    "map": {
+      "title": "Map",
+      "open": "Open in maps",
+      "frame": "Map showing where Fenote Loza Sunday School is",
+      "pending": "The map link is coming soon."
+    },
     "socialTitle": "Social media",
     "comingSoon": "Link coming soon",
     "newTab": "opens in a new tab"

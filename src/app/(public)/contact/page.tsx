@@ -1,9 +1,9 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { screenMetadata } from "@/components/layout/screen-placeholder";
 import { Icon } from "@/components/ui/icon";
-import { HELP_LINES, toTelHref } from "@/config/help-lines";
 import { SOCIAL_LINKS } from "@/config/social-links";
-import { PageBanner } from "@/features/public-site";
+import { ContactCards, ContactMap, PageBanner } from "@/features/public-site";
+import { academicYearForDate, todayInEthiopia } from "@/lib/date";
 
 export const generateMetadata = screenMetadata("public.contact");
 
@@ -11,33 +11,17 @@ const CARD = "flex items-center gap-4 rounded-lg border border-border bg-surface
 const ICON =
   "inline-flex size-12 shrink-0 items-center justify-center rounded-full bg-brand text-brand-mark";
 
+/** Contact us (Figma 12:1677). Header and footer come from the (public) layout. */
 export default async function ContactPage() {
   const [t, locale] = await Promise.all([getTranslations("contact"), getLocale()]);
   const lang = locale === "en" ? "en" : "am";
+  const year = academicYearForDate(todayInEthiopia());
   return (
     <>
-      <PageBanner title={t("title")} lead={t("lead")} />
+      <PageBanner eyebrow={t("eyebrow", { year })} title={t("title")} lead={t("lead")} />
       <div className="container-page space-y-12 py-14">
-        <section aria-labelledby="phone-title" className="space-y-5">
-          <h2 id="phone-title" className="text-2xl">
-            {t("phoneTitle")}
-          </h2>
-          <ul className="grid gap-5 md:grid-cols-2">
-            {HELP_LINES.map((phone) => (
-              <li key={phone}>
-                <a
-                  href={toTelHref(phone)}
-                  className={`${CARD} no-underline transition-shadow hover:shadow-lg`}
-                >
-                  <span className={ICON}>
-                    <Icon name="phone" size={24} />
-                  </span>
-                  <span className="text-lg font-bold text-heading">{phone}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </section>
+        <ContactCards />
+        <ContactMap />
         <section aria-labelledby="social-title" className="space-y-5">
           <h2 id="social-title" className="text-2xl">
             {t("socialTitle")}

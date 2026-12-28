@@ -13,7 +13,12 @@ export interface SocialLink {
 
 // TODO(content): fill in the official links.
 export const SOCIAL_LINKS: readonly SocialLink[] = [
-  { id: "telegram", icon: "telegram", name: { am: "ቴሌግራም", en: "Telegram" }, url: null },
+  {
+    id: "telegram",
+    icon: "telegram",
+    name: { am: "ቴሌግራም", en: "Telegram" },
+    url: "https://t.me/Fenoteloza16",
+  },
   { id: "youtube", icon: "youtube", name: { am: "ዩቲዩብ", en: "YouTube" }, url: null },
   { id: "instagram", icon: "instagram", name: { am: "ኢንስታግራም", en: "Instagram" }, url: null },
   { id: "tiktok", icon: "tiktok", name: { am: "ቲክቶክ", en: "TikTok" }, url: null },
