@@ -513,15 +513,40 @@
   "about": {
     "title": "About Fenote Loza Sunday School",
     "lead": "We teach children, teens, young people and adults the faith, prayers, hymns and traditions of the Ethiopian Orthodox Tewahedo Church, every Sunday.",
-    "teachTitle": "What we teach",
-    "whoTitle": "Who we teach",
-    "photosTitle": "In pictures",
     "photos": {
       "church": "Our church",
       "students": "Our students",
       "logo": "Our emblem"
     },
-    "contactCta": "Contact us"
+    "heading": "About us",
+    "intro": "A Sunday school where the faith, order and traditions of the Ethiopian Orthodox Tewahedo Church are passed on to children and young people in an organised way.",
+    "history": {
+      "eyebrow": "Our beginnings",
+      "title": "Our history and journey",
+      "today": "Today Fenote Loza Sunday School is organised into six age classes (KG–G5) and two school terms, with a family portal.",
+      "pending": "The story of how the school was founded and grew will be published here soon."
+    },
+    "purpose": {
+      "eyebrow": "Our purpose",
+      "title": "Mission and vision",
+      "mission": {
+        "title": "Our mission",
+        "body": "To teach children and young people the canon, dogma and traditions of the Ethiopian Orthodox Tewahedo Church in a way that suits their age, and so raise a generation grounded in faith and good character."
+      },
+      "vision": {
+        "title": "Our vision",
+        "body": "To see a generation that loves the Church, is mature in spiritual knowledge, serves actively and sets a good example to family and community."
+      }
+    },
+    "circles": {
+      "eyebrow": "Our church and our school",
+      "title": "Fenote Loza Sunday School",
+      "church": "Our church",
+      "school": "Sunday school",
+      "service": "Spiritual service",
+      "pause": "Pause photos",
+      "play": "Play photos"
+    }
   },
   "contact": {
     "title": "Contact us",
