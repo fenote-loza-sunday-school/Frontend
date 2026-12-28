@@ -5,6 +5,7 @@ import { GROUPS, findGroup, groupHref, registerHref } from "@/config/groups";
 import { CIRCLES } from "./about";
 import { isAdEffectActive } from "./advertisement";
 import { ANNOUNCEMENTS, DEFAULT_NEWS_IMAGE } from "./announcements";
+import { CONTACT } from "./contact";
 import { PROGRAMS, programsFor } from "./programs";
 
 const inPublic = (path: string) => existsSync(join(process.cwd(), "public", path));
@@ -50,6 +51,16 @@ describe("groups and programmes", () => {
 describe("about page", () => {
   it("only uses photos that exist", () => {
     for (const { src } of CIRCLES.flatMap((c) => c.photos)) expect(inPublic(src), src).toBe(true);
+  });
+});
+
+describe("contact page", () => {
+  it("has a valid email and https map links, or none yet", () => {
+    if (CONTACT.email !== null) expect(CONTACT.email).toMatch(/^[^\s@]+@[^\s@]+\.[^\s@]+$/);
+    if (CONTACT.map !== null) {
+      for (const url of [CONTACT.map.url, CONTACT.map.embedUrl("am"), CONTACT.map.embedUrl("en")])
+        expect(new URL(url).protocol).toBe("https:");
+    }
   });
 });
 
