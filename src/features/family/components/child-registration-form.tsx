@@ -46,10 +46,11 @@ const EMPTY: Record<keyof RegistrationFields, string> = {
   studentPassword: "",
 };
 
-type Props = { parentName: string; phone?: string };
+/** childTitle replaces the "2. Child details" heading outside the two-step /register flow. */
+type Props = { parentName: string; phone?: string; childTitle?: string };
 
 /** Step 2: the child's details + photo → POST /registrations (multipart, with progress and cancel). */
-export function ChildRegistrationForm({ parentName, phone = "" }: Props) {
+export function ChildRegistrationForm({ parentName, phone = "", childTitle }: Props) {
   const [result, setResult] = useState<RegistrationResult | null>(null);
   const [formKey, setFormKey] = useState(0);
   if (result) {
@@ -63,12 +64,21 @@ export function ChildRegistrationForm({ parentName, phone = "" }: Props) {
       />
     );
   }
-  return <ChildForm key={formKey} parentName={parentName} phone={phone} onDone={setResult} />;
+  return (
+    <ChildForm
+      key={formKey}
+      parentName={parentName}
+      phone={phone}
+      childTitle={childTitle}
+      onDone={setResult}
+    />
+  );
 }
 
 function ChildForm({
   parentName,
   phone,
+  childTitle,
   onDone,
 }: Props & { phone: string; onDone: (result: RegistrationResult) => void }) {
   const t = useTranslations();
@@ -129,7 +139,7 @@ function ChildForm({
     >
       <Card padding="lg" className="space-y-4">
         <h2 className="font-serif text-xl font-semibold text-heading">
-          {t("register.childTitle")}
+          {childTitle ?? t("register.childTitle")}
         </h2>
         <div className="grid gap-4 md:grid-cols-2">
           <FormField label={t("register.amharicName")} error={form.error("amharicName")} required>

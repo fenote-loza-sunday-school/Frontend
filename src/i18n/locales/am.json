@@ -341,6 +341,14 @@
     "groupClosed": "ይህ መርሐ ግብር በአሁኑ ጊዜ ክፍት አይደለም።",
     "groupBack": "ወደ መርሐ ግብሮች"
   },
+  "addChild": {
+    "back": "ወደ ቤተሰብ ገጽ ተመለስ",
+    "parentLabel": "የተመዘገበ የወላጅ መለያ",
+    "registered": "ተመዝግቧል",
+    "title": "ሌላ ልጅ ጨምር",
+    "subtitle": "ክፍል የሚመደበው በልጁ ዕድሜ መሠረት ነው (KG–G5)።",
+    "childTitle": "የልጁ መረጃ"
+  },
   "home": {
     "dateChip": "{date} · {season}",
     "heroTitle": "ልጆቻችንን በሃይማኖት፣ በፍቅርና በዕውቀት እናሳድግ",

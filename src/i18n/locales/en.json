@@ -341,6 +341,14 @@
     "groupClosed": "This programme is not available at the moment.",
     "groupBack": "Back to programmes"
   },
+  "addChild": {
+    "back": "Back to family home",
+    "parentLabel": "Registered parent account",
+    "registered": "Registered",
+    "title": "Add another child",
+    "subtitle": "The class is assigned by the child's age (KG–G5).",
+    "childTitle": "Child details"
+  },
   "home": {
     "dateChip": "{date} · {season}",
     "heroTitle": "Raising our children in faith, love and knowledge",
