@@ -129,17 +129,18 @@ Business rules the UI already assumes (please confirm they live in the backend):
 
 These screens exist in the UI as placeholders. They need endpoints before they can be built:
 
-| Feature                 | Screens                     | Needs                            |
-| ----------------------- | --------------------------- | -------------------------------- |
-| Exams & results         | staff exams, family results | exams, scores, report cards      |
-| Finance                 | admin finance               | fees, payments, receipts         |
-| Schedules               | schedules, calendar         | classes/events by Ethiopian date |
-| Property                | property register           | items, assignments               |
-| CMS / public site       | home, news, hymns, gallery  | public content (no auth)         |
-| Messages                | messages                    | inbox, send to class/parents     |
-| Settings & activity log | settings, audit log         | org settings, audit entries      |
-| Staff management        | staff list, roles           | staff CRUD, role assignment      |
-| Reports                 | reports                     | aggregated exports               |
+| Feature                 | Screens                     | Needs                             |
+| ----------------------- | --------------------------- | --------------------------------- |
+| Exams & results         | staff exams, family results | exams, scores, report cards       |
+| Finance                 | admin finance               | fees, payments, receipts          |
+| Schedules               | schedules, calendar         | classes/events by Ethiopian date  |
+| Property                | property register           | items, assignments                |
+| CMS / public site       | home, news, hymns, gallery  | public content (no auth)          |
+| Messages                | messages                    | inbox, send to class/parents      |
+| Settings & activity log | settings, audit log         | org settings, audit entries       |
+| Account settings        | my account (view only)      | edit own details, change password |
+| Staff management        | staff list, roles           | staff CRUD, role assignment       |
+| Reports                 | reports                     | aggregated exports                |
 
 ## Requests to the backend team
 

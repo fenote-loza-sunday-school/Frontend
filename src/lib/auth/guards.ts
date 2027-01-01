@@ -13,6 +13,7 @@ const PROTECTED_PREFIXES: ReadonlyArray<{ prefix: string; roles: readonly Role[]
   { prefix: "/coordinator", roles: ["coordinator", "admin", "super_admin"] },
   { prefix: "/teacher", roles: ["teacher", "coordinator", "admin", "super_admin"] },
   { prefix: "/m", roles: ["teacher", "coordinator", "admin", "super_admin"] },
+  { prefix: "/account", roles: ["teacher", "coordinator", "admin", "super_admin"] },
   { prefix: "/family", roles: ["parent", "student"] },
   { prefix: "/students", roles: ["parent", "student"] },
 ];

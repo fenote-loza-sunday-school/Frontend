@@ -1,9 +1,10 @@
 /**
  * Feature: settings
- * Structure when you build it: pages/ components/ api.ts queries.ts schemas.ts types.ts server/
- * See README → "Add a feature". Screens for this feature are listed in src/config/routes.ts.
+ * - Account settings (every signed-in user): built, uses only the session and browser preferences.
+ * - School-wide settings (/super-admin/settings): still a placeholder.
  */
-export {};
+export { AccountSettings } from "./components/account-settings";
 
-// TODO(backend): endpoints for this feature are not defined yet (docs/INTEGRATION.md → "Backend gaps").
-// Do not invent endpoints; agree the contract with the backend first, then regenerate types.
+// TODO(backend): endpoints for school-wide settings, editing your own details and changing your
+// password are not defined yet (docs/INTEGRATION.md → "Not defined yet").
+// Do not invent endpoints; agree the contract with the backend first.

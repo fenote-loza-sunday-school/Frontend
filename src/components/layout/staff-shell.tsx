@@ -13,13 +13,12 @@ import {
 } from "@/lib/date";
 import { SessionProvider } from "@/stores/session";
 import { BottomNav } from "./bottom-nav";
-import { LanguageSwitch } from "./language-switch";
 import { StaffFrame } from "./staff-frame";
-import { ThemeSwitch } from "./theme-switch";
 
 /**
- * Staff ERP shell: full-width top bar (menu, back, logo · status pill, avatar), a collapsible
+ * Staff ERP shell: full-width top bar (menu, back, logo · date), a collapsible
  * left panel (title, filter, nav cards) and the page. Layout and state live in StaffFrame.
+ * Language and theme are on the account page (/account), not in the top bar.
  */
 export async function StaffShell({ session, children }: { session: Session; children: ReactNode }) {
   const t = await getTranslations();
@@ -37,12 +36,6 @@ export async function StaffShell({ session, children }: { session: Session; chil
         title={role ? t(ROLE_LABEL_KEYS[role]) : t("nav.dashboard")}
         subtitle={`${t("app.academicYear", { year })} · ${season}`}
         dateline={`${formatEthiopianDate(today, { locale, weekday: false })} · ${season}`}
-        actions={
-          <>
-            <ThemeSwitch variant="surface" />
-            <LanguageSwitch variant="button" />
-          </>
-        }
       >
         {children}
       </StaffFrame>

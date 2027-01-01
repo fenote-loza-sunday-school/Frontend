@@ -49,7 +49,6 @@ export function StaffFrame({
   title,
   subtitle,
   dateline,
-  actions,
   children,
 }: {
   groups: NavGroup[];
@@ -57,7 +56,6 @@ export function StaffFrame({
   title: string;
   subtitle: string;
   dateline: string;
-  actions: ReactNode;
   children: ReactNode;
 }) {
   const t = useTranslations();
@@ -117,10 +115,7 @@ export function StaffFrame({
           </Link>
         </div>
 
-        <div className="flex items-center gap-2 md:gap-3">
-          <p className="hidden text-xs text-on-chrome-muted lg:block">{dateline}</p>
-          {actions}
-        </div>
+        <p className="hidden pe-2 text-xs text-on-chrome-muted lg:block">{dateline}</p>
       </header>
 
       {drawerOpen ? (

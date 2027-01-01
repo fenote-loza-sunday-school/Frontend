@@ -28,6 +28,9 @@ describe("route guards", () => {
     expect(decideAccess("/family", ["parent"])).toEqual({ allow: true });
     expect(decideAccess("/students/abc/id-card", ["student"])).toEqual({ allow: true });
     expect(decideAccess("/family/children/new", ["student"])).toMatchObject({ allow: false });
+    expect(decideAccess("/account", null)).toMatchObject({ redirect: "/login" });
+    expect(decideAccess("/account", ["parent"])).toMatchObject({ allow: false });
+    expect(decideAccess("/family/account", ["student"])).toEqual({ allow: true });
   });
 
   it("protects unknown sub-pages under protected prefixes", () => {

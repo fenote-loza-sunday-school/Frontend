@@ -2,12 +2,11 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { getTranslations } from "next-intl/server";
 import type { Session } from "@/lib/auth/schemas";
+import { Icon } from "@/components/ui/icon";
 import { mobileNavFor } from "@/lib/auth/nav-config";
 import { SessionProvider } from "@/stores/session";
 import { BottomNav } from "./bottom-nav";
 import { BrandMark } from "./brand-mark";
-import { LanguageSwitch } from "./language-switch";
-import { ThemeSwitch } from "./theme-switch";
 import { SignOutButton } from "./sign-out-button";
 
 /** Family / student portal (original deep-blue palette → data-surface="portal"). */
@@ -19,6 +18,7 @@ export async function PortalLayout({
   children: ReactNode;
 }) {
   const t = await getTranslations("app");
+  const tNav = await getTranslations("nav");
   return (
     <SessionProvider session={session}>
       <div data-surface="portal" className="flex min-h-dvh flex-col bg-bg text-text">
@@ -36,9 +36,16 @@ export async function PortalLayout({
               <span className="font-serif text-base font-semibold">{t("name")}</span>
             </Link>
             <div className="flex items-center gap-2">
-              <ThemeSwitch className="max-sm:hidden" />
-              <LanguageSwitch />
-              <div className="hidden w-32 sm:block">
+              {/* language and theme are on this page; phones reach it (and sign-out) from the bottom nav */}
+              <Link
+                href="/family/account"
+                aria-label={tNav("account")}
+                title={tNav("account")}
+                className="hidden min-touch items-center justify-center rounded-full text-on-chrome hover:bg-on-chrome/10 md:inline-flex"
+              >
+                <Icon name="badge" size={20} />
+              </Link>
+              <div className="hidden w-32 md:block">
                 <SignOutButton />
               </div>
             </div>

@@ -20,10 +20,21 @@ export interface NavGroup {
   items: NavItem[];
 }
 
+const STAFF_ACCOUNT: NavItem = { labelKey: "nav.account", href: "/account", icon: "badge" };
+const PORTAL_ACCOUNT: NavItem = {
+  labelKey: "nav.account",
+  href: "/family/account",
+  icon: "badge",
+  mobile: true,
+};
+
 const ADMIN_NAV: NavGroup[] = [
   {
     labelKey: null,
-    items: [{ labelKey: "nav.dashboard", href: "/admin", icon: "dashboard", mobile: true }],
+    items: [
+      { labelKey: "nav.dashboard", href: "/admin", icon: "dashboard", mobile: true },
+      STAFF_ACCOUNT,
+    ],
   },
   {
     labelKey: "nav.groups.studentsClasses",
@@ -67,7 +78,10 @@ const ADMIN_NAV: NavGroup[] = [
 const SUPER_ADMIN_NAV: NavGroup[] = [
   {
     labelKey: null,
-    items: [{ labelKey: "nav.dashboard", href: "/super-admin", icon: "dashboard", mobile: true }],
+    items: [
+      { labelKey: "nav.dashboard", href: "/super-admin", icon: "dashboard", mobile: true },
+      STAFF_ACCOUNT,
+    ],
   },
   ...ADMIN_NAV.slice(1),
   {
@@ -88,6 +102,7 @@ const TEACHER_NAV: NavGroup[] = [
       { labelKey: "nav.myClasses", href: "/teacher/classes", icon: "class", mobile: true },
       { labelKey: "nav.attendance", href: "/m/attendance", icon: "attendance", mobile: true },
       { labelKey: "nav.examsResults", href: "/teacher/exams", icon: "exam", mobile: true },
+      STAFF_ACCOUNT,
     ],
   },
 ];
@@ -99,6 +114,7 @@ const COORDINATOR_NAV: NavGroup[] = [
       { labelKey: "nav.dashboard", href: "/coordinator", icon: "dashboard", mobile: true },
       { labelKey: "nav.myClasses", href: "/teacher/classes", icon: "class", mobile: true },
       { labelKey: "nav.examsResults", href: "/teacher/exams", icon: "exam" },
+      STAFF_ACCOUNT,
     ],
   },
   {
@@ -126,6 +142,7 @@ const FAMILY_NAV: NavGroup[] = [
     items: [
       { labelKey: "nav.familyHome", href: "/family", icon: "home", mobile: true },
       { labelKey: "nav.addChild", href: "/family/children/new", icon: "personAdd", mobile: true },
+      PORTAL_ACCOUNT,
     ],
   },
 ];
@@ -133,7 +150,10 @@ const FAMILY_NAV: NavGroup[] = [
 const STUDENT_NAV: NavGroup[] = [
   {
     labelKey: null,
-    items: [{ labelKey: "nav.familyHome", href: "/family", icon: "home", mobile: true }],
+    items: [
+      { labelKey: "nav.familyHome", href: "/family", icon: "home", mobile: true },
+      PORTAL_ACCOUNT,
+    ],
   },
 ];
 
