@@ -23,14 +23,22 @@ export const SECULAR_GRADES = [
   "9ኛ ክፍል",
   "10ኛ ክፍል",
 ] as const;
-export const RELATIONSHIPS = ["parent", "guardian", "grandparent", "sibling", "other"] as const;
 
 const yesNo = z.enum(["yes", "no"], "validation.required");
+/** Optional yes/no radio: "" until answered. */
+const optionalYesNo = z.enum(["yes", "no", ""]);
 /** Required text field; messages are i18n keys (see useZodForm). */
 const text = (max: number) => z.string().trim().min(1, "validation.required").max(max);
+/** Optional text field: empty, or within `max`. */
+const optionalText = (max: number) => z.string().trim().max(max);
 
+/**
+ * Fields follow the school's kids form (issue #14). Everything the school marked * is required;
+ * the English name, parent's occupation, health and previous-school questions are optional.
+ * TODO(backend): these field changes are not agreed yet (docs/INTEGRATION.md → POST /registrations).
+ */
 export const registrationFieldsSchema = z.object({
-  englishName: text(200).regex(NAME, "validation.name"),
+  englishName: optionalText(200).refine((v) => v === "" || NAME.test(v), "validation.name"),
   amharicName: text(150).regex(NAME_LOOSE, "validation.name"),
   baptismName: text(100).regex(NAME_LOOSE, "validation.name"),
   gender: z.enum(["male", "female"], "validation.required"),
@@ -39,9 +47,15 @@ export const registrationFieldsSchema = z.object({
   parentName: text(200).regex(NAME_LOOSE, "validation.name"),
   phone: text(20).refine(isValidPhoneNumber, "validation.phone"),
   address: text(500),
-  confessor: yesNo,
-  service: yesNo,
-  relationship: z.enum(RELATIONSHIPS, "validation.required"),
+  confessorName: text(200).regex(NAME_LOOSE, "validation.name"),
+  /** the school's transport service ("ሰርቪስ"), not church service */
+  needsTransport: yesNo,
+  parentOccupation: optionalText(200),
+  hasHealthCondition: optionalYesNo,
+  healthDetails: optionalText(500),
+  attendedOtherSchool: optionalYesNo,
+  otherSchoolName: optionalText(200),
+  certificateSubmitted: optionalYesNo,
   studentPassword: z
     .string()
     .min(PASSWORD_MIN_LENGTH, "validation.passwordLength")
