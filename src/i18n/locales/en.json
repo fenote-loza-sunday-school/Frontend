@@ -10,7 +10,6 @@
   },
   "language": {
     "label": "Language",
-    "switch": "Switch language",
     "am": "አማ",
     "en": "EN",
     "amFull": "አማርኛ",
@@ -51,6 +50,7 @@
     "staffRoles": "Staff & roles",
     "activityLog": "Activity log",
     "settings": "Settings",
+    "account": "My account",
     "myClasses": "My classes",
     "monthlyReport": "Monthly report",
     "teacherEvaluation": "Teacher evaluation",
@@ -113,7 +113,11 @@
       "home": "Family home",
       "addChild": "Add a child",
       "student": "Student page",
-      "idCard": "Student ID card"
+      "idCard": "Student ID card",
+      "account": "My account"
+    },
+    "staff": {
+      "account": "My account"
     },
     "admin": {
       "dashboard": "Admin dashboard",
@@ -257,6 +261,19 @@
     "forgot": "Forgot password?",
     "sessionExpired": "Your session ended. Please sign in again.",
     "help": "Need help? Call {phones}."
+  },
+  "account": {
+    "title": "My account",
+    "subtitle": "Your details and how the app looks on this device.",
+    "profile": "Profile",
+    "profileHelp": "If a detail is wrong, contact the administration.",
+    "name": "Name",
+    "role": "Role",
+    "languageHelp": "The language used across the whole app.",
+    "themeHelp": "The colours used on this device.",
+    "saved": "Changes are saved automatically on this device.",
+    "signOutTitle": "Sign out",
+    "signOutBody": "Sign out when you finish on a shared phone or computer."
   },
   "theme": {
     "label": "Theme",

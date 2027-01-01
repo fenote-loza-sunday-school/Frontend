@@ -2,32 +2,13 @@
 
 import { useTranslations } from "next-intl";
 import { cn } from "@/lib/utils/cn";
-import { Icon } from "@/components/ui/icon";
 import { SUPPORTED_LOCALES } from "@/i18n/config";
 import { useLocaleSwitch } from "@/stores/locale";
 
-/** "pill" = public header segmented control (Figma 114:27); "button" = staff header toggle (42:10). */
-export function LanguageSwitch({ variant = "pill" }: { variant?: "pill" | "button" }) {
+/** Segmented control in the public and sign-in headers (Figma 114:27). Signed-in users use the account page. */
+export function LanguageSwitch() {
   const t = useTranslations("language");
   const { locale, change, pending } = useLocaleSwitch();
-
-  if (variant === "button") {
-    const next = locale === "am" ? "en" : "am";
-    return (
-      <button
-        type="button"
-        onClick={() => change(next)}
-        disabled={pending}
-        aria-label={t("switch")}
-        className="inline-flex min-touch shrink-0 items-center gap-1.5 rounded-sm border border-border bg-surface-muted px-3 text-xs font-bold whitespace-nowrap text-text"
-      >
-        <Icon name="language" size={16} className="hidden sm:block" />
-        <span>
-          {t("am")} / {t("en")}
-        </span>
-      </button>
-    );
-  }
 
   return (
     <div

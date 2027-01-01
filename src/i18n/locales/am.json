@@ -10,7 +10,6 @@
   },
   "language": {
     "label": "ቋንቋ",
-    "switch": "ቋንቋ ቀይር",
     "am": "አማ",
     "en": "EN",
     "amFull": "አማርኛ",
@@ -51,6 +50,7 @@
     "staffRoles": "ሠራተኞችና ሚናዎች",
     "activityLog": "የእንቅስቃሴ መዝገብ",
     "settings": "ቅንብሮች",
+    "account": "የእኔ መለያ",
     "myClasses": "ክፍሎቼ",
     "monthlyReport": "ወርሐዊ ሪፖርት",
     "teacherEvaluation": "የመምህራን ግምገማ",
@@ -113,7 +113,11 @@
       "home": "የቤተሰብ ገጽ",
       "addChild": "ልጅ ጨምር",
       "student": "የተማሪ ገጽ",
-      "idCard": "የተማሪ መታወቂያ"
+      "idCard": "የተማሪ መታወቂያ",
+      "account": "የእኔ መለያ"
+    },
+    "staff": {
+      "account": "የእኔ መለያ"
     },
     "admin": {
       "dashboard": "የአስተዳዳሪ ዳሽቦርድ",
@@ -257,6 +261,19 @@
     "forgot": "የይለፍ ቃል ረሱ?",
     "sessionExpired": "ክፍለ ጊዜዎ አብቅቷል። እባክዎ እንደገና ይግቡ።",
     "help": "እርዳታ ይፈልጋሉ? ይደውሉ፦ {phones}።"
+  },
+  "account": {
+    "title": "የእኔ መለያ",
+    "subtitle": "የእርስዎ መረጃ እና መተግበሪያው በዚህ መሣሪያ ላይ የሚታይበት ሁኔታ።",
+    "profile": "መገለጫ",
+    "profileHelp": "የተሳሳተ መረጃ ካለ አስተዳደሩን ያነጋግሩ።",
+    "name": "ስም",
+    "role": "ሚና",
+    "languageHelp": "በመላው መተግበሪያ የሚታየው ቋንቋ።",
+    "themeHelp": "በዚህ መሣሪያ ላይ የሚታዩት ቀለሞች።",
+    "saved": "ለውጦች በዚህ መሣሪያ ላይ በራስ-ሰር ይቀመጣሉ።",
+    "signOutTitle": "ከመለያ መውጣት",
+    "signOutBody": "የጋራ ስልክ ወይም ኮምፒውተር ሲጠቀሙ ሲጨርሱ ይውጡ።"
   },
   "theme": {
     "label": "ገጽታ",

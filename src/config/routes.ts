@@ -157,6 +157,23 @@ export const SCREENS = [
     figma: { desktop: "12:4892" },
     roles: PORTAL,
   },
+  {
+    id: "family.account",
+    path: "/family/account",
+    group: "portal",
+    feature: "settings",
+    figma: {}, // no Figma frame
+    roles: PORTAL,
+  },
+  // ── All staff ──
+  {
+    id: "staff.account",
+    path: "/account",
+    group: "staff",
+    feature: "settings",
+    figma: {}, // no Figma frame
+    roles: STAFF,
+  },
   // ── Admin ──
   {
     id: "admin.dashboard",
