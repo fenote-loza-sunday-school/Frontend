@@ -1,0 +1,129 @@
+# 114:2: መነሻ (Redesigned Hybrid) - ፍኖተ ሎዛ
+
+- Screen: `public.home`, route `/` (desktop entry in `routes.ts`)
+- Frame size: 1280×1921
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 28 of 78 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Header - ROYAL NAVY TOP BAR (Legacy Identity + Modern Clarity)** (1280×72)
+  - **Left: Logo Slot & School Name** (283×44)
+    - **የሎጎ ቦታ** (44×44)
+      - _1 text layer without exported wording_
+    - _2 text layers without exported wording_
+  - **Nav - ዋና ማውጫ** (356×44)
+    - **Link** (61×44)
+      - _1 text layer without exported wording_
+    - **Link** (58×44)
+      - _1 text layer without exported wording_
+    - **Link** (74×44)
+      - _1 text layer without exported wording_
+    - **Link** (72×44)
+      - _1 text layer without exported wording_
+    - **Link** (67×44)
+      - _1 text layer without exported wording_
+  - **Right: Language Switch, Auth & EOTC Crest** (301×46)
+    - **Button** (42×36)
+      - _1 text layer without exported wording_
+    - **Button** (40×36)
+      - _1 text layer without exported wording_
+    - **Link** (54×44)
+      - _1 text layer without exported wording_
+    - **Link** (85×44)
+      - _1 text layer without exported wording_
+    - **የቤተክርስቲያን አርማ** (40×40)
+- **Main** (1280×1775)
+  - **Section - HERO SECTION (Sanctuary Royal Navy & Gold + Clear Hierarchy)** (1280×444)
+    - **Left Content** (705×320)
+      - _1 text layer without exported wording_
+      - **Heading 1** (705×112)
+        - "እንኳን ወደ ፍኖተ ሎዛ ሰንበት ትምህርት ቤት በሰላም መጡ"
+      - _1 text layer without exported wording_
+      - **Link** (197×51)
+        - _1 text layer without exported wording_
+      - **Link** (210×53)
+        - _1 text layer without exported wording_
+    - **Right Visual Card (Photo + Ethiopian Calendar & Daily Verse)** (495×344)
+      - **የፍኖተ ሎዛ ሰንበት ትምህርት ቤት ተማሪ** (491×340)
+      - _4 text layers without exported wording_
+  - **Section - SECTION 1: 4-ROLE PORTAL HUB (Replaces spinning orbital wheel with clear, direct-access cards)** (1280×449)
+    - _1 text layer without exported wording_
+    - "Heading 2 → ወደሚፈልጉት ገጽ በቀጥታ ይግቡ"
+    - **Link** (149×45)
+      - _1 text layer without exported wording_
+    - **Article - Card 1: Registration** (293×259)
+      - **Heading 3** (241×27)
+        - "ተማሪ ምዝገባ"
+      - "አዲስ ተማሪን በ3 ቀላል ደረጃዎች ይመዝግቡና የክፍል ID ይውሰዱ።"
+      - **Link** (241×45)
+        - _1 text layer without exported wording_
+    - **Article - Card 2: Student & Family** (293×259)
+      - **Heading 3** (243×27)
+        - "የተማሪና ቤተሰብ ገጽ"
+      - "ውጤት፣ የመገኘት ክትትል፣ ክፍያ እና የQR መታወቂያ ካርድ ይመልከቱ።"
+      - **Link** (243×45)
+        - _1 text layer without exported wording_
+    - **Article - Card 3: Teacher Portal** (293×259)
+      - **Heading 3** (243×27)
+        - "የመምህር ገጽ"
+      - "የተመደቡ ክፍሎችን፣ በQR መገኘት መመዝገብንና የፈተና ውጤት ያስተዳድሩ።"
+      - **Link** (243×45)
+        - _1 text layer without exported wording_
+    - **Article - Card 4: Administration** (293×259)
+      - **Heading 3** (243×27)
+        - "አስተዳደር (ERP)"
+      - "ተማሪዎችን፣ ክፍያዎችን፣ የሠራተኞች ምደባንና ወርሐዊ ሪፖርቶችን ያስተዳድሩ።"
+      - **Link** (243×45)
+        - _1 text layer without exported wording_
+  - **Section - SECTION 2: ጠቃሚ ማሳሰቢያ / 5-STEP INTERACTIVE GUIDE (Replaces clipped 3D stack with clean tabbed layout)** (1280×579)
+    - _1 text layer without exported wording_
+    - "Heading 2 → ጠቃሚ ማሳሰቢያዎች (በ5 ደረጃ)"
+    - **Button - ቀዳሚ** (44×44)
+    - _1 text layer without exported wording_
+    - **Button - ቀጣይ** (44×44)
+    - **Tablist - 5 Step Tabs** (1232×48)
+      - **Button** (240×48)
+        - _2 text layers without exported wording_
+      - **Button** (240×48)
+        - _2 text layers without exported wording_
+      - **Button** (240×48)
+        - _2 text layers without exported wording_
+      - **Button** (240×48)
+        - _2 text layers without exported wording_
+      - **Button** (240×48)
+        - _2 text layers without exported wording_
+    - **Active Guide Panel** (1232×315)
+      - **Heading 3** (667×36)
+        - "ከመጀመርዎ በፊት ይዘጋጁ"
+      - "ምዝገባውን በፍጥነት ለመጨረስ የሚያስፈልጉ መረጃዎች"
+      - _3 text layers without exported wording_
+      - **የፍኖተ ሎዛ ቤተክርስቲያን** (465×238)
+      - "የእርዳታ ስልኮች"
+      - "0905097955 · 0977308676"
+  - **Section - SECTION 3: 6 CLASSES OVERVIEW (KG–G5)** (1280×303)
+    - _1 text layer without exported wording_
+    - **Heading 2** (1232×42)
+      - "ስድስቱ የትምህርት ክፍሎች (KG – G5)"
+    - _1 text layer without exported wording_
+    - "ህጻናት (KG)"
+    - "ዕድሜ 4–6"
+    - _1 text layer without exported wording_
+    - "1ኛ ክፍል"
+    - "ዕድሜ 7"
+    - _1 text layer without exported wording_
+    - "2ኛ ክፍል"
+    - "ዕድሜ 8"
+    - _1 text layer without exported wording_
+    - "3ኛ ክፍል"
+    - "ዕድሜ 9"
+    - _1 text layer without exported wording_
+    - "4ኛ ክፍል"
+    - "ዕድሜ 10"
+    - _1 text layer without exported wording_
+    - "5ኛ ክፍል"
+    - "ዕድሜ 11+"
+- **Footer - FOOTER** (1280×74)
+  - _2 text layers without exported wording_

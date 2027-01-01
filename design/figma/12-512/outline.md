@@ -1,0 +1,166 @@
+# 12:512: ትምህርቶች - ሰንበት ትምህርት ቤት (Curriculum)
+
+- Screen: `public.curriculum`, route `/curriculum` (desktop entry in `routes.ts`)
+- Frame size: 1280×2293
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 58 of 88 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Header - HEADER** (1280×132)
+  - **የሎጎ ቦታ / Logo Slot** (44×44)
+    - _1 text layer without exported wording_
+  - _2 text layers without exported wording_
+  - **Button** (44×44)
+    - "አማ"
+  - **Button** (44×44)
+  - **Link** (50×44)
+    - _1 text layer without exported wording_
+  - **Link** (81×44)
+    - "ተመዝገብ"
+  - **Nav - ዋና ማውጫ** (1280×57)
+    - **Link** (56×44)
+      - "መነሻ"
+    - **Link** (65×44)
+      - "ስለ እኛ"
+    - **Link** (105×44)
+      - "መርሐ ግብሮች"
+    - **Link** (77×44)
+      - "ዝግጅቶች"
+    - **Link** (45×44)
+      - "ዜና"
+    - **Link** (96×44)
+      - "የፎቶ ማዕከል"
+    - **Link** (63×44)
+      - "አድራሻ"
+- **Main** (1280×1762)
+  - **Section - PAGE INTRO** (1280×244)
+    - "2019 ዓ.ም • በዕድሜ የተደራጁ ክፍሎች"
+    - **Heading 1** (1216×40)
+      - "የፍኖተ ሎዛ የትምህርት መርሐ ግብሮች"
+    - _1 text layer without exported wording_
+  - **Section - SIX AGE-BASED CLASS CARDS (KG, G1, G2, G3, G4, G5)** (1280×658)
+    - "ስድስት የክፍል ደረጃዎች"
+    - **Heading 2** (1216×36)
+      - "በዕድሜ የተከፋፈሉ ክፍሎች (KG – G5)"
+    - **Article** (392×220)
+      - _1 text layer without exported wording_
+      - "ዕድሜ: 4–5 ዓመት"
+      - **Heading 3** (342×28)
+        - "የመጀመሪያ ደረጃ (KG)"
+      - "ለታዳጊ ሕፃናት የተዘጋጀ የጸሎት ልምምድ፣ መሠረታዊ መንፈሳዊ ታሪኮች እና ጨዋታ-ተኮር የሥነ-ምግባር ትምህርት።"
+      - **HorizontalBorder** (342×29)
+        - _1 text layer without exported wording_
+    - **Article** (392×220)
+      - _1 text layer without exported wording_
+      - "ዕድሜ: 6–7 ዓመት"
+      - **Heading 3** (342×28)
+        - "ደረጃ አንድ (G1)"
+      - "የግዕዝ ፊደል መሠረታዊ ንባብ፣ የዕለት ጸሎታት፣ እና የብሉይና ሐዲስ ኪዳን ዋና ዋና ታሪኮች።"
+      - **HorizontalBorder** (342×29)
+        - _1 text layer without exported wording_
+    - **Article** (392×220)
+      - _1 text layer without exported wording_
+      - "ዕድሜ: 8–10 ዓመት"
+      - **Heading 3** (342×28)
+        - "ደረጃ ሁለት (G2)"
+      - "አምስቱ አዕማደ ምሥጢር በቀላል አቀራረብ፣ የቤተክርስቲያን ሥርዓት መግቢያ እና መሠረታዊ መዝሙራት።"
+      - **HorizontalBorder** (342×29)
+        - _1 text layer without exported wording_
+    - **Article** (392×220)
+      - _1 text layer without exported wording_
+      - "ዕድሜ: 11–12 ዓመት"
+      - **Heading 3** (342×28)
+        - "ደረጃ ሦስት (G3)"
+      - "ሰባቱ ምሥጢራተ ቤተክርስቲያን፣ የቅዱሳን ታሪክ፣ እና የያሬዳዊ ዜማ መሠረታዊ ስልት ትምህርት።"
+      - **HorizontalBorder** (342×29)
+        - _1 text layer without exported wording_
+    - **Article** (392×220)
+      - _1 text layer without exported wording_
+      - "ዕድሜ: 13–14 ዓመት"
+      - **Heading 3** (342×28)
+        - "ደረጃ አራት (G4)"
+      - "የብሉይና ሐዲስ ኪዳን ጥናት፣ የኢትዮጵያ ቤተክርስቲያን ታሪክ እና የወጣቶች ክርስቲያናዊ ሥነ-ምግባር።"
+      - **HorizontalBorder** (342×29)
+        - _1 text layer without exported wording_
+    - **Article** (392×220)
+      - _1 text layer without exported wording_
+      - "ዕድሜ: 15–18 ዓመት"
+      - **Heading 3** (342×28)
+        - "ደረጃ አምስት (G5)"
+      - "ጥልቅ የዶግማና የቀኖና ትምህርት፣ የመጽሐፍ ቅዱስ ትርጓሜ መግቢያ እና ለማኅበራዊ አገልግሎት ዝግጅት።"
+      - **HorizontalBorder** (342×29)
+        - _1 text layer without exported wording_
+  - **Section - TWO SEASON CARDS** (1280×460)
+    - "የትምህርት ዘመን አወቃቀር"
+    - **Heading 2** (1216×36)
+      - "ሁለቱ የትምህርት ወቅቶች (2019 ዓ.ም)"
+    - **Article - Season 1** (596×258)
+      - "9 ወራት"
+      - **Heading 3** (530×28)
+        - "የበጋ ወቅት (መስከረም – ግንቦት)"
+      - "ከመስከረም እስከ ግንቦት የሚካሄድ መደበኛ የዓመቱ የትምህርት ክፍለ ጊዜ። ተማሪዎች በየሳምንቱ መደበኛ ትምህርታቸውን፣ የመገኘት ክትትላቸውን እና የወቅቱን ምዘና ይወስዳሉ።"
+      - **HorizontalBorder** (530×29)
+        - _1 text layer without exported wording_
+    - **Article - Season 2** (596×258)
+      - "3 ወራት + ጷጉሜ"
+      - **Heading 3** (530×28)
+        - "የክረምት ወቅት (ሰኔ – ጷጉሜ)"
+      - "ከሰኔ እስከ ጷጉሜ በትምህርት ቤቶች የዕረፍት ወቅት የሚሰጥ የተጠናከረ መንፈሳዊ ኮርስ፣ የመዝሙር ልምምድ እና የክረምት ልዩ የሕፃናትና የወጣቶች መርሐ ግብር።"
+      - **HorizontalBorder** (530×29)
+        - _1 text layer without exported wording_
+  - **Section - REGISTER BANNER** (1216×158)
+    - "የ2019 ዓ.ም ምዝገባ"
+    - **Heading 2** (538×35)
+      - _1 text layer without exported wording_
+    - _1 text layer without exported wording_
+    - **Link - Single Primary Navy CTA on the entire screen** (194×48)
+      - _1 text layer without exported wording_
+  - **Section - የገጽ ሁኔታዎች** (1216×91)
+    - **HorizontalBorder** (1182×57)
+      - _1 text layer without exported wording_
+      - **Tablist** (582×44)
+        - **Button** (114×44)
+          - _1 text layer without exported wording_
+        - **Button** (140×44)
+          - _1 text layer without exported wording_
+        - **Button** (89×44)
+          - _1 text layer without exported wording_
+        - **Button** (96×44)
+          - _1 text layer without exported wording_
+        - **Button** (119×44)
+          - _1 text layer without exported wording_
+- **Footer - FOOTER** (1280×399)
+  - **HorizontalBorder** (1216×258)
+    - **የሎጎ ቦታ / Logo Slot** (44×44)
+      - "ሎጎ"
+    - "ፍኖተ ሎዛ ሰንበት ትምህርት ቤት"
+    - "በኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ቀኖናና ትውፊት የታነጹ ተማሪዎችን ለማፍራት የሚተጋ ሰንበት ትምህርት ቤት።"
+    - **Heading 4** (280×24)
+      - "ፈጣን ማያያዣዎች"
+    - **Link** (280×44)
+      - "መነሻ"
+    - **Link** (280×44)
+      - "ስለ እኛ"
+    - **Link** (280×44)
+      - "ዝግጅቶች"
+    - **Link** (280×44)
+      - "ዜና"
+    - **Heading 4** (280×24)
+      - "አድራሻ"
+    - "[አድራሻ ይገባል]"
+    - "[ስልክ ቁጥር ይገባል]"
+    - "[ኢሜይል ይገባል]"
+    - **Heading 4** (280×24)
+      - "የትምህርት ዘመን"
+    - "የበጋ ክፍለ ጊዜ"
+    - _1 text layer without exported wording_
+    - "የክረምት ክፍለ ጊዜ"
+    - _1 text layer without exported wording_
+  - "© 2019 ዓ.ም ፍኖተ ሎዛ ሰንበት ትምህርት ቤት | መብቱ በሕግ የተጠበቀ ነው።"
+  - **Link** (69×44)
+    - "የግላዊነት ፖሊሲ"
+  - **Link** (82×44)
+    - "የአገልግሎት ውሎች"

@@ -1,0 +1,141 @@
+# 42:2950: ተማሪዎችና መረጃ - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት (Mobile)
+
+- Screen: `staffMobile.students`, route `/m/students` (mobile entry in `routes.ts`)
+- Frame size: 390×1867
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 19 of 108 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Main** (390×1867)
+  - **Screen Header & Context** (358×83)
+    - _2 text layers without exported wording_
+    - **Heading 2** (358×30)
+      - "የተማሪዎች ማውጫና መረጃ"
+    - "አጠቃላይ [--] ተማሪዎች • 2019 ዓ.ም የትምህርት ዘመን"
+  - **Search & Filter Controls** (358×100)
+    - **Input - በስም፣ በመታወቂያ ወይም በስልክ ቁጥር...** (310×44)
+      - "በስም፣ በመታወቂያ ወይም በስልክ ቁጥር..."
+    - **Button - Filter** (44×44)
+    - **Filter Chips Horizontally Scrollable** (390×52)
+      - **Button** (84×44)
+        - _1 text layer without exported wording_
+      - **Button** (116×44)
+        - _1 text layer without exported wording_
+      - **Button** (109×44)
+        - _1 text layer without exported wording_
+      - **Button** (123×44)
+        - _1 text layer without exported wording_
+      - **Button** (141×44)
+        - _1 text layer without exported wording_
+  - **Key Metrics Strip** (358×81)
+    - _1 text layer without exported wording_
+    - "[--]"
+    - "የተመዘገቡ"
+    - _1 text layer without exported wording_
+    - "94.8%"
+    - "አማካይ ምጣኔ"
+    - _1 text layer without exported wording_
+    - "191"
+    - "የሚጠበቅባቸው"
+  - **Selected Student Profile Hero Card** (358×740)
+    - **Card Top Banner** (358×34)
+      - _2 text layers without exported wording_
+    - **Student Header Section** (358×706)
+      - **Initials Avatar & Spiritual Badge** (64×64)
+        - _1 text layer without exported wording_
+      - **Student Title and Quick Tags** (246×70)
+        - **Heading 3** (119×26)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+        - "የክርስትና ስም: ወልደ ማርያም"
+        - _3 text layers without exported wording_
+      - **Quick Action Buttons: Call & SMS** (326×44)
+        - **Link** (161×44)
+          - _1 text layer without exported wording_
+        - **Link** (161×44)
+          - _1 text layer without exported wording_
+      - **Detailed Segment: Sacred Scripture / Teacher Note Callout** (326×114)
+        - _2 text layers without exported wording_
+        - ""በትምህርቱና በመዝሙር ተሳትፎው እጅግ ንቁና ምሳሌያዊ ተማሪ ነው። በተለይ በጸሎትና በስርዓተ ቤተክርስቲያን አክብሮቱ የላቀ ነው።""
+      - **Info Accordion / Tonal Breakdown Sections** (326×334)
+        - **1. Basic Info Details** (326×134)
+          - _1 text layer without exported wording_
+          - "የወላጅ ስም"
+          - "አቶ ሰሎሞን ተሾመ"
+          - "ስልክ ቁጥር"
+          - "0911-234567"
+          - "መኖሪያ አድራሻ"
+          - "የካ ክፍለ ከተማ • ወረዳ 08 • የቤት ቁጥር 344"
+        - **2. Attendance & Academic Performance** (326×124)
+          - _2 text layers without exported wording_
+          - "የመገኘት ምጣኔ"
+          - _2 text layers without exported wording_
+          - "የፈተና ውጤት"
+          - _2 text layers without exported wording_
+        - **3. Financial / Monthly Contribution Status** (326×68)
+          - _3 text layers without exported wording_
+      - **Action Footer for Active Profile** (326×48)
+        - **Button** (161×44)
+          - _1 text layer without exported wording_
+        - **Button** (161×44)
+          - _1 text layer without exported wording_
+  - **Student Roster Directory (የተማሪዎች ዝርዝር)** (358×418)
+    - **Heading 3** (181×26)
+      - _1 text layer without exported wording_
+    - _1 text layer without exported wording_
+    - **Student Card List** (358×336)
+      - _1 text layer without exported wording_
+      - **Heading 4** (87×20)
+        - _1 text layer without exported wording_
+      - _6 text layers without exported wording_
+      - **Heading 4** (104×20)
+        - _1 text layer without exported wording_
+      - _6 text layers without exported wording_
+      - **Heading 4** (67×20)
+        - _1 text layer without exported wording_
+      - _6 text layers without exported wording_
+      - **Heading 4** (75×20)
+        - _1 text layer without exported wording_
+      - _6 text layers without exported wording_
+      - **Heading 4** (104×20)
+        - _1 text layer without exported wording_
+      - _5 text layers without exported wording_
+    - **Button - Pagination / Load More Control** (358×44)
+      - _1 text layer without exported wording_
+  - **Section - የገጽ ሁኔታዎች** (358×165)
+    - **HorizontalBorder** (324×131)
+      - _1 text layer without exported wording_
+      - **Tablist** (324×94)
+        - **Button** (114×44)
+          - _1 text layer without exported wording_
+        - **Button** (140×44)
+          - _1 text layer without exported wording_
+        - **Button** (89×44)
+          - _1 text layer without exported wording_
+        - **Button** (96×44)
+          - _1 text layer without exported wording_
+        - **Button** (119×44)
+          - _1 text layer without exported wording_
+- **Header** (390×80)
+  - _2 text layers without exported wording_
+  - **Heading 1** (124×26)
+    - _2 text layers without exported wording_
+  - **Button** (44×44)
+    - _1 text layer without exported wording_
+  - **Button** (44×44)
+    - _1 text layer without exported wording_
+  - **Button - Notifications** (44×44)
+- **Nav** (390×64)
+  - **Link** (64×48)
+    - _1 text layer without exported wording_
+  - **Link** (64×48)
+    - _1 text layer without exported wording_
+  - **Link** (64×48)
+    - _1 text layer without exported wording_
+  - **Link** (64×48)
+    - _1 text layer without exported wording_
+  - **Link** (64×48)
+    - _1 text layer without exported wording_

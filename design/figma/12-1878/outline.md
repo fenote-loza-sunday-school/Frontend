@@ -1,0 +1,88 @@
+# 12:1878: ዜና - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት
+
+- Screen: `public.newsList`, route `/news` (desktop entry in `routes.ts`)
+- Frame size: 1280×1067
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 26 of 37 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Header** (1280×132)
+  - **የሎጎ ቦታ / Logo Slot** (44×44)
+    - _1 text layer without exported wording_
+  - _2 text layers without exported wording_
+  - **Button** (44×44)
+    - "አማ"
+  - **Button** (44×44)
+  - **Link** (50×44)
+    - _1 text layer without exported wording_
+  - **Link** (81×44)
+    - "ተመዝገብ"
+  - **Nav - ዋና ማውጫ** (1280×57)
+    - **Link** (56×44)
+      - "መነሻ"
+    - **Link** (65×44)
+      - "ስለ እኛ"
+    - **Link** (104×44)
+      - "መርሐ ግብሮች"
+    - **Link** (77×44)
+      - "ዝግጅቶች"
+    - **Link** (46×44)
+      - "ዜና"
+    - **Link** (96×44)
+      - "የፎቶ ማዕከል"
+    - **Link** (63×44)
+      - "አድራሻ"
+- **Main** (1280×818)
+  - **Section** (1280×201)
+    - "ዜናና ማስታወቂያ • 2019 ዓ.ም"
+    - **Heading 1** (1216×43)
+      - "የሰንበት ትምህርት ቤቱ ዜናዎች"
+    - _1 text layer without exported wording_
+  - **Section** (1216×406)
+    - **Article** (389×406)
+      - **የ2019 ዓ.ም የበጋ ወቅት ምዝገባ** (387×192)
+      - "ኅዳር 20 ቀን 2019 ዓ.ም"
+      - **Heading 2** (347×31)
+        - "የ2019 ዓ.ም የበጋ ወቅት ተማሪዎች ምዝገባ"
+      - "ወላጆች ልጆቻቸውን ከKG (4–5) እስከ G5 (15–18) ባሉት ክፍሎች ማስመዝገብ ይችላሉ።"
+      - **Link** (347×44)
+        - "ሙሉውን አንብብ →"
+    - **Article** (389×406)
+      - **የወላጆች መከታተያ ገጽ** (387×192)
+      - "ኅዳር 15 ቀን 2019 ዓ.ም"
+      - **Heading 2** (347×31)
+        - "አዲሱ የወላጆች መከታተያ ገጽ ተጀመረ"
+      - "ወላጆች በስልክ ቁጥራቸው በመግባት የልጆቻቸውን መገኘትና መርሐ ግብር በአንድ ቦታ ይከታተላሉ።"
+      - **Link** (347×44)
+        - "ሙሉውን አንብብ →"
+    - **Article** (389×406)
+      - **የክፍሎች የትምህርት ዝግጅት** (387×192)
+      - "ኅዳር 8 ቀን 2019 ዓ.ም"
+      - **Heading 2** (347×31)
+        - "የ2019 ዓ.ም የመማሪያ መጻሕፍት ዝግጅት"
+      - "ለስድስቱ የዕድሜ ክፍሎች የተዘጋጁ የትምህርት ማስተማሪያ መጻሕፍት ተሰራጭተዋል።"
+      - **Link** (347×44)
+        - "ሙሉውን አንብብ →"
+  - **Section - የገጽ ሁኔታዎች** (1216×91)
+    - **HorizontalBorder** (1182×57)
+      - _1 text layer without exported wording_
+      - **Tablist** (582×44)
+        - **Button** (114×44)
+          - _1 text layer without exported wording_
+        - **Button** (140×44)
+          - _1 text layer without exported wording_
+        - **Button** (89×44)
+          - _1 text layer without exported wording_
+        - **Button** (96×44)
+          - _1 text layer without exported wording_
+        - **Button** (119×44)
+          - _1 text layer without exported wording_
+- **Footer** (1280×117)
+  - "© 2019 ዓ.ም ፍኖተ ሎዛ ሰንበት ትምህርት ቤት | [አድራሻ ይገባል] • [ስልክ ቁጥር ይገባል]"
+  - **Link** (69×44)
+    - "የግላዊነት ፖሊሲ"
+  - **Link** (82×44)
+    - "የአገልግሎት ውሎች"

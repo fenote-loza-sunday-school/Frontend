@@ -1,0 +1,71 @@
+# 12:4776: የድረ ገጽ ይዘት (CMS) - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት
+
+- Screen: `admin.cms`, route `/admin/cms` (desktop entry in `routes.ts`)
+- Frame size: 1280×1024
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 15 of 32 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Header** (1020×69)
+  - _2 text layers without exported wording_
+  - **Button - ቋንቋ ቀይር / Switch language** (94×44)
+    - _1 text layer without exported wording_
+- **Main** (1020×955)
+  - **Heading 1** (956×36)
+    - "የድረ ገጽ ይዘት (CMS)"
+  - "ዜና ያሳትሙ እና የፎቶ ማዕከል ፎቶዎችን በወላጆች ፈቃድ ይጫኑ"
+  - **Section - NEWS EDITOR** (956×328)
+    - **Heading 2** (914×24)
+      - "የዜና አዘጋጅ (News Editor)"
+    - **Label** (449×16)
+      - "የዜናው ርዕስ"
+    - **Input** (449×44)
+      - "ለምሳሌ፡ የ2019 ዓ.ም የበጋ ወቅት ትምህርት ተጀመረ"
+    - **Label** (449×16)
+      - "ምድብ"
+    - **Options** (449×44)
+      - **image** (21×21)
+      - "ማስታወቂያ"
+    - **Label** (914×16)
+      - "የዜናው ዝርዝር"
+    - **Textarea** (914×86)
+      - "የዜናውን ዝርዝር እዚህ ይጻፉ..."
+    - **Button** (102×44)
+      - _1 text layer without exported wording_
+  - **Section - GALLERY UPLOAD (REQUIRES PARENT CONSENT)** (956×274)
+    - **Heading 2** (914×24)
+      - "የፎቶ ማዕከል መጫኛ (Gallery Upload)"
+    - **Label** (449×16)
+      - "አልበም"
+    - **Options** (449×44)
+      - **image** (21×21)
+      - "የኅዳር ጽዮን በዓል (2019 ዓ.ም)"
+    - **Label** (449×16)
+      - "ፎቶ ይምረጡ"
+    - **Input** (449×44)
+      - **Input** (91×26)
+        - _1 text layer without exported wording_
+      - _1 text layer without exported wording_
+    - **Label** (914×52)
+      - "Strong → የወላጆች ፈቃድ ማረጋገጫ (ግዴታ)፡"
+    - **Button** (87×44)
+      - _1 text layer without exported wording_
+- **Aside - የአስተዳዳሪ የጎን ማውጫ** (260×1024)
+  - **HorizontalBorder** (259×73)
+    - _3 text layers without exported wording_
+  - **Nav** (259×242)
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - "ግንኙነት"
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+  - _2 text layers without exported wording_
+  - **Button** (231×44)
+    - _1 text layer without exported wording_

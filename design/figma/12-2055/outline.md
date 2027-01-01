@@ -1,0 +1,79 @@
+# 12:2055: የፎቶ ማዕከል - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት
+
+- Screen: `public.gallery`, route `/gallery` (desktop entry in `routes.ts`)
+- Frame size: 1280×1241
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 14 of 36 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Header** (1280×132)
+  - **የሎጎ ቦታ / Logo Slot** (44×44)
+    - _1 text layer without exported wording_
+  - _2 text layers without exported wording_
+  - **Button** (44×44)
+    - "አማ"
+  - **Button** (44×44)
+  - **Link** (50×44)
+    - _1 text layer without exported wording_
+  - **Link** (81×44)
+    - "ተመዝገብ"
+  - **Nav - ዋና ማውጫ** (1280×57)
+    - **Link** (56×44)
+      - "መነሻ"
+    - **Link** (65×44)
+      - "ስለ እኛ"
+    - **Link** (104×44)
+      - "መርሐ ግብሮች"
+    - **Link** (77×44)
+      - "ዝግጅቶች"
+    - **Link** (45×44)
+      - "ዜና"
+    - **Link** (98×44)
+      - "የፎቶ ማዕከል"
+    - **Link** (63×44)
+      - "አድራሻ"
+- **Main** (1280×992)
+  - **Section** (1280×263)
+    - "የፎቶ ማዕከል • 2019 ዓ.ም"
+    - **Heading 1** (1216×43)
+      - "የፎቶ ማዕከል"
+    - _1 text layer without exported wording_
+    - **Note - Parent Consent Notice** (333×42)
+      - _1 text layer without exported wording_
+  - **Section - ALBUM CHIPS → Group - የአልበም ማጣሪያ** (1216×52)
+    - **Button** (119×44)
+      - _1 text layer without exported wording_
+    - **Button** (116×44)
+      - _1 text layer without exported wording_
+    - **Button** (120×44)
+      - _1 text layer without exported wording_
+    - **Button** (110×44)
+      - _1 text layer without exported wording_
+  - **Section - PHOTO GRID** (1216×581)
+    - **Button** (95×282)
+      - **የበዓል ዝማሬ** (93×224)
+      - _2 text layers without exported wording_
+    - **Button** (119×282)
+      - **ዓመታዊ የደብር በዓል** (117×224)
+      - _2 text layers without exported wording_
+    - **Button** (127×282)
+      - **የመጽሐፍ ቅዱስ ጥናት ክፍል** (125×224)
+      - _2 text layers without exported wording_
+    - **Button** (124×282)
+      - **የዜማና በገና ልምምድ** (122×224)
+      - _2 text layers without exported wording_
+    - **Button** (116×282)
+      - **የቤተክርስቲያን ታሪክ ትምህርት** (114×224)
+      - _2 text layers without exported wording_
+    - **Button** (137×282)
+      - **የቤተክርስቲያን ቅጽር ግቢ** (135×224)
+      - _2 text layers without exported wording_
+- **Footer** (1280×117)
+  - "© 2019 ዓ.ም ፍኖተ ሎዛ ሰንበት ትምህርት ቤት | [አድራሻ ይገባል] • [ስልክ ቁጥር ይገባል]"
+  - **Link** (69×44)
+    - "የግላዊነት ፖሊሲ"
+  - **Link** (82×44)
+    - "የአገልግሎት ውሎች"

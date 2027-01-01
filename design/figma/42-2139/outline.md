@@ -1,0 +1,112 @@
+# 42:2139: ክፍሎችና ትምህርት - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት አስተዳደር
+
+- Screen: `admin.classes`, route `/admin/classes` (desktop entry in `routes.ts`)
+- Frame size: 1280×1025
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 3 of 70 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **MAIN SHELL** (1280×1025)
+  - **Header** (1020×75)
+    - _1 text layer without exported wording_
+    - **Button** (44×44)
+      - _1 text layer without exported wording_
+    - **Button** (44×44)
+  - **Main** (1020×950)
+    - **PAGE TITLE & STATE PREVIEW SWITCHER** (956×60)
+      - **Heading 1** (409×36)
+        - _1 text layer without exported wording_
+      - _1 text layer without exported wording_
+      - **Button** (112×44)
+        - _1 text layer without exported wording_
+      - **Button** (69×44)
+        - _1 text layer without exported wording_
+    - **ACTIVE YEAR VIEW** (956×480)
+      - **Section - ACADEMIC YEAR & SEASON CARD** (956×130)
+        - **Heading 2** (109×32)
+          - _1 text layer without exported wording_
+        - _2 text layers without exported wording_
+        - **ACTIVE-SEASON TOGGLE** (220×80)
+          - _1 text layer without exported wording_
+          - **Radiogroup - ንቁ የትምህርት ወቅት** (220×58)
+            - **Radio** (95×48)
+              - _2 text layers without exported wording_
+            - **Radio** (111×48)
+              - _2 text layers without exported wording_
+      - **Section - SIX CLASS CARDS (KG–G5)** (956×326)
+        - **Heading 2** (234×28)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+        - **Article** (308×135)
+          - _1 text layer without exported wording_
+          - **Heading 3** (65×24)
+            - _1 text layer without exported wording_
+          - _2 text layers without exported wording_
+          - **HorizontalBorder** (266×33)
+            - _2 text layers without exported wording_
+        - **Article** (308×135)
+          - _1 text layer without exported wording_
+          - **Heading 3** (62×24)
+            - _1 text layer without exported wording_
+          - _2 text layers without exported wording_
+          - **HorizontalBorder** (266×33)
+            - _2 text layers without exported wording_
+        - **Article** (308×135)
+          - _1 text layer without exported wording_
+          - **Heading 3** (64×24)
+            - _1 text layer without exported wording_
+          - _2 text layers without exported wording_
+          - **HorizontalBorder** (266×33)
+            - _2 text layers without exported wording_
+        - **Article - G3 (UNASSIGNED)** (308×135)
+          - _1 text layer without exported wording_
+          - **Heading 3** (71×24)
+            - _1 text layer without exported wording_
+          - _2 text layers without exported wording_
+          - **HorizontalBorder** (266×33)
+            - _2 text layers without exported wording_
+        - **Article** (308×135)
+          - _1 text layer without exported wording_
+          - **Heading 3** (71×24)
+            - _1 text layer without exported wording_
+          - _2 text layers without exported wording_
+          - **HorizontalBorder** (266×33)
+            - _2 text layers without exported wording_
+        - **Article - G5 (UNASSIGNED)** (308×135)
+          - _1 text layer without exported wording_
+          - **Heading 3** (71×24)
+            - _1 text layer without exported wording_
+          - _2 text layers without exported wording_
+          - **HorizontalBorder** (266×33)
+            - _2 text layers without exported wording_
+- **Aside - የአስተዳዳሪ የጎን ማውጫ** (260×1024)
+  - **HorizontalBorder** (259×73)
+    - _3 text layers without exported wording_
+  - **Nav - Admin navigation** (259×544)
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - "ተማሪዎችና ክፍሎች"
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - "ትምህርት"
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - "አስተዳደር"
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+  - _2 text layers without exported wording_
+  - **Button** (231×44)
+    - _1 text layer without exported wording_

@@ -1,0 +1,210 @@
+# 12:291: ስለ እኛ - ሰንበት ትምህርት ቤት (About Us)
+
+- Screen: `public.about`, route `/about` (desktop entry in `routes.ts`)
+- Frame size: 1280×3436
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 77 of 90 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Header - HEADER** (1280×132)
+  - **የሎጎ ቦታ / Logo Slot** (44×44)
+    - _1 text layer without exported wording_
+  - _2 text layers without exported wording_
+  - **Button** (44×44)
+    - "አማ"
+  - **Button** (44×44)
+  - **Link** (50×44)
+    - _1 text layer without exported wording_
+  - **Link** (81×44)
+    - "ተመዝገብ"
+  - **Nav - ዋና ማውጫ** (1280×57)
+    - **Link** (56×44)
+      - "መነሻ"
+    - **Link** (67×44)
+      - "ስለ እኛ"
+    - **Link** (104×44)
+      - "መርሐ ግብሮች"
+    - **Link** (77×44)
+      - "ዝግጅቶች"
+    - **Link** (45×44)
+      - "ዜና"
+    - **Link** (96×44)
+      - "የፎቶ ማዕከል"
+    - **Link** (63×44)
+      - "አድራሻ"
+- **Main** (1280×2905)
+  - **Section - PAGE INTRO** (1280×244)
+    - "ስለ ፍኖተ ሎዛ ሰንበት ትምህርት ቤት"
+    - **Heading 1** (1216×40)
+      - "ስለ እኛ"
+    - _1 text layer without exported wording_
+  - **Section - 1. HISTORY WITH A SHORT TIMELINE** (1280×791)
+    - "ታሪካዊ አመጣጥ"
+    - **Heading 2** (768×39)
+      - "ታሪካችን እና የጉዞ ሂደት"
+    - "[የፍኖተ ሎዛ ሰንበት ትምህርት ቤት አመሠራረትና ታሪካዊ ዳራ አጭር ማብራሪያ እዚህ ይገባል።]"
+    - **Card — ምሥረታ እና መጀመሪያ** (389×547)
+      - **Card image** (389×248)
+      - **Card body** (389×299)
+        - **Eyebrow** (85×20)
+          - "ምዕራፍ ፩"
+        - "ምሥረታ እና መጀመሪያ"
+        - "[የሰንበት ትምህርት ቤቱ የመጀመሪያ ጅማሮ እና የመሥራቾች ታሪክ"
+        - **Meta strip** (343×42)
+          - **Date** (127×19)
+            - "[የመመሥረቻ ዓ.ም]"
+          - **Category** (76×20)
+            - "ምሥረታ"
+        - **Action** (85×56)
+          - **Button** (85×46)
+            - "ዝርዝር"
+    - **Card — የትምህርት ክፍሎች መስፋፋት** (389×547)
+      - **Card image** (389×248)
+      - **Card body** (389×299)
+        - **Eyebrow** (85×20)
+          - "ምዕራፍ ፪"
+        - "የትምህርት ክፍሎች መስፋፋት"
+        - "[የክፍሎች፣ የመዝሙር እና የአገልግሎት ዘርፎች መስፋፋት ታሪክ /"
+        - **Meta strip** (343×42)
+          - **Date** (108×19)
+            - "[የእድገት ዓ.ም]"
+          - **Category** (64×20)
+            - "እድገት"
+        - **Action** (85×56)
+          - **Button** (85×46)
+            - "ዝርዝር"
+    - **Card — ዘመናዊ አደረጃጀት (KG–G5)** (389×547)
+      - **Card image** (389×248)
+      - **Card body** (389×299)
+        - **Eyebrow** (85×20)
+          - "ምዕራፍ ፫"
+        - "ዘመናዊ አደረጃጀት (KG–G5)"
+        - "በስድስት የዕድሜ ክፍሎች፣ በሁለት የትምህርት ወቅቶች እና በቤተ"
+        - **Meta strip** (343×42)
+          - **Date** (86×19)
+            - "2019 ዓ.ም"
+          - **Category** (69×20)
+            - "KG–G5"
+        - **Action** (85×56)
+          - **Button** (85×46)
+            - "ዝርዝር"
+  - **Section - 2. MISSION AND VISION CARDS** (1280×416)
+    - "ዓላማችን"
+    - **Heading 2** (1216×36)
+      - "ተልዕኮ እና ራዕይ"
+    - **Article - Mission Card** (596×214)
+      - **Heading 3** (530×28)
+        - "ተልዕኳችን (Mission)"
+      - "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያንን ቀኖና፣ ዶግማና ትውፊት ለሕፃናትና ለወጣቶች በዕድሜያቸው መጠን በማስተማር በእምነትና በሥነ-ምግባር የታነጸ ትውልድ ማፍራት።"
+    - **Article - Vision Card** (596×214)
+      - **Heading 3** (530×28)
+        - "ራዕያችን (Vision)"
+      - "ቤተክርስቲያንን የሚወድ፣ በመንፈሳዊ ዕውቀት የበሰለ፣ ለቤተሰቡና ለማኅበረሰቡ በበጎ ሥነ- ምግባር አርአያ የሚሆን ንቁ አገልጋይ ትውልድ ማየት።"
+  - **Our church and school — circular images** (1280×606)
+    - "ቤተክርስቲያናችን እና ትምህርት ቤታችን"
+    - "ፍኖተ ሎዛ ሰንበት ትምህርት ቤት"
+    - **Church and school circles** (1216×360)
+      - **Circle — ቤተክርስቲያናችን** (360×360)
+      - **Circle — ሰንበት ትምህርት ቤት** (360×360)
+      - **Circle — መንፈሳዊ አገልግሎት** (360×360)
+    - **Decorative dots** (112×100)
+  - **From the photo gallery — CMS album previews** (1280×717)
+    - **Gallery heading and action** (1216×94)
+      - **Gallery introduction** (524×94)
+        - "የፎቶ ማዕከል • 2019 ዓ.ም"
+        - "የፎቶ ማዕከል"
+        - "ከሰንበት ትምህርት ቤቱ በዓላት፣ የክፍል ትምህርቶችና መንፈሳዊ ዝግጅቶች የተወሰዱ ፎቶዎች።"
+      - **All albums** (121×42)
+        - "ሁሉም አልበሞች"
+    - **Featured album cards** (1216×487)
+      - **Card — የቤተክርስቲያን ቅጽር ግቢ** (389×487)
+        - **Card image** (389×248)
+        - **Card body** (389×239)
+          - **Eyebrow** (107×20)
+            - "የፎቶ አልበም"
+          - "የቤተክርስቲያን ቅጽር ግቢ"
+          - **Meta strip** (343×44)
+            - **Date** (137×22)
+              - "መስከረም 2019 ዓ.ም"
+            - **Category** (103×20)
+              - "ቤተክርስቲያን"
+          - **Action** (189×56)
+            - **Button** (189×46)
+              - "ሁሉንም ፎቶዎች ይመልከቱ"
+      - **Card — የመጽሐፍ ቅዱስ ጥናት** (389×487)
+        - **Card image** (389×248)
+        - **Card body** (389×239)
+          - **Eyebrow** (107×20)
+            - "የፎቶ አልበም"
+          - "የመጽሐፍ ቅዱስ ጥናት"
+          - **Meta strip** (343×44)
+            - **Date** (131×22)
+              - "ጥቅምት 2019 ዓ.ም"
+            - **Category** (83×20)
+              - "ትምህርት"
+          - **Action** (189×56)
+            - **Button** (189×46)
+              - "ሁሉንም ፎቶዎች ይመልከቱ"
+      - **Card — የዜማና በገና ልምምድ** (389×487)
+        - **Card image** (389×248)
+        - **Card body** (389×239)
+          - **Eyebrow** (107×20)
+            - "የፎቶ አልበም"
+          - "የዜማና በገና ልምምድ"
+          - **Meta strip** (343×44)
+            - **Date** (131×22)
+              - "ጥቅምት 2019 ዓ.ም"
+            - **Category** (53×20)
+              - "ዜማ"
+          - **Action** (189×56)
+            - **Button** (189×46)
+              - "ሁሉንም ፎቶዎች ይመልከቱ"
+  - **Section - የገጽ ሁኔታዎች** (1216×91)
+    - **HorizontalBorder** (1182×57)
+      - _1 text layer without exported wording_
+      - **Tablist** (582×44)
+        - **Button** (114×44)
+          - _1 text layer without exported wording_
+        - **Button** (140×44)
+          - _1 text layer without exported wording_
+        - **Button** (89×44)
+          - _1 text layer without exported wording_
+        - **Button** (96×44)
+          - _1 text layer without exported wording_
+        - **Button** (119×44)
+          - _1 text layer without exported wording_
+- **Footer - FOOTER** (1280×399)
+  - **HorizontalBorder** (1216×258)
+    - **የሎጎ ቦታ / Logo Slot** (44×44)
+      - "ሎጎ"
+    - "ፍኖተ ሎዛ ሰንበት ትምህርት ቤት"
+    - "በኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ቀኖናና ትውፊት የታነጹ ተማሪዎችን ለማፍራት የሚተጋ ሰንበት ትምህርት ቤት።"
+    - **Heading 4** (280×24)
+      - "ፈጣን ማያያዣዎች"
+    - **Link** (280×44)
+      - "መነሻ"
+    - **Link** (280×44)
+      - "መርሐ ግብሮች"
+    - **Link** (280×44)
+      - "ዝግጅቶች"
+    - **Link** (280×44)
+      - "ዜና"
+    - **Heading 4** (280×24)
+      - "አድራሻ"
+    - "[አድራሻ ይገባል]"
+    - "[ስልክ ቁጥር ይገባል]"
+    - "[ኢሜይል ይገባል]"
+    - **Heading 4** (280×24)
+      - "የትምህርት ዘመን"
+    - "የበጋ ክፍለ ጊዜ"
+    - _1 text layer without exported wording_
+    - "የክረምት ክፍለ ጊዜ"
+    - _1 text layer without exported wording_
+  - "© 2019 ዓ.ም ፍኖተ ሎዛ ሰንበት ትምህርት ቤት | መብቱ በሕግ የተጠበቀ ነው።"
+  - **Link** (69×44)
+    - "የግላዊነት ፖሊሲ"
+  - **Link** (82×44)
+    - "የአገልግሎት ውሎች"

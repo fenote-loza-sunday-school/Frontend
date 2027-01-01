@@ -1,0 +1,132 @@
+# 12:3300: የሠራተኞች ምደባ - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት አስተዳደር
+
+- Screen: `admin.staffAssignment`, route `/admin/staff-assignment` (desktop entry in `routes.ts`)
+- Frame size: 1280×1024
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 34 of 71 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **MAIN SHELL** (1280×1024)
+  - **Header** (1020×75)
+    - _1 text layer without exported wording_
+    - **Button** (44×44)
+      - "አማ"
+    - **Button** (44×44)
+  - **Main** (1020×949)
+    - **PAGE HEADER** (956×60)
+      - **Heading 1** (389×36)
+        - _1 text layer without exported wording_
+      - _1 text layer without exported wording_
+      - **Button** (176×44)
+        - _1 text layer without exported wording_
+    - **Section - ASSIGNMENT ROWS (KG–G5)** (956×690)
+      - **Heading 2** (157×24)
+        - _1 text layer without exported wording_
+      - _3 text layers without exported wording_
+      - "ከ4–5 ዓመት"
+      - _1 text layer without exported wording_
+      - **Label** (330×16)
+        - "ዋና መምህር"
+      - **Options** (330×44)
+        - **image** (21×21)
+        - "መምህርት ሳራ ገብረ"
+      - **Label** (330×16)
+        - "አስተባባሪ"
+      - **Options** (330×44)
+        - **image** (21×21)
+        - "አቶ ታደሰ ወልዴ"
+      - **HorizontalBorder** (954×105)
+        - _2 text layers without exported wording_
+        - "ከ6–7 ዓመት"
+        - _1 text layer without exported wording_
+        - **Label** (330×16)
+          - "ዋና መምህር"
+        - **Options** (330×44)
+          - **image** (21×21)
+          - "መምህር ዳዊት ተስፋዬ"
+        - **Label** (330×16)
+          - "አስተባባሪ"
+        - **Options** (330×44)
+          - **image** (21×21)
+          - "አቶ ታደሰ ወልዴ"
+      - **HorizontalBorder** (954×105)
+        - _2 text layers without exported wording_
+        - "ከ8–10 ዓመት"
+        - _1 text layer without exported wording_
+        - **Label** (330×16)
+          - "ዋና መምህር"
+        - **Options** (330×44)
+          - **image** (21×21)
+          - "መምህርት ራሄል ብርሃኑ"
+        - **Label** (330×16)
+          - "አስተባባሪ"
+        - **Options** (330×44)
+          - **image** (21×21)
+          - "ወ/ሮ ትዕግሥት አለሙ"
+      - **HorizontalBorder** (954×105)
+        - _2 text layers without exported wording_
+        - "ከ11–12 ዓመት"
+        - _2 text layers without exported wording_
+        - **Label** (330×16)
+          - "ዋና መምህር"
+        - **Options** (330×44)
+          - **image** (21×21)
+          - "— መምህር አልተመደበም —"
+        - **Label** (330×16)
+          - "አስተባባሪ"
+        - **Options** (330×44)
+          - **image** (21×21)
+          - "ወ/ሮ ትዕግሥት አለሙ"
+      - **HorizontalBorder** (954×105)
+        - _2 text layers without exported wording_
+        - "ከ13–14 ዓመት"
+        - _1 text layer without exported wording_
+        - **Label** (330×16)
+          - "ዋና መምህር"
+        - **Options** (330×44)
+          - **image** (21×21)
+          - "መምህር ዮሐንስ አለሙ"
+        - **Label** (330×16)
+          - "አስተባባሪ"
+        - **Options** (330×44)
+          - **image** (21×21)
+          - "አቶ ቢኒያም ጌታቸው"
+      - **HorizontalBorder** (954×105)
+        - _2 text layers without exported wording_
+        - "ከ15–18 ዓመት"
+        - _2 text layers without exported wording_
+        - **Label** (330×16)
+          - "ዋና መምህር"
+        - **Options** (330×44)
+          - **image** (21×21)
+          - "— መምህር አልተመደበም —"
+        - **Label** (330×16)
+          - "አስተባባሪ"
+        - **Options** (330×44)
+          - **image** (21×21)
+          - "አቶ ቢኒያም ጌታቸው"
+- **Aside - የአስተዳዳሪ የጎን ማውጫ** (260×1024)
+  - **HorizontalBorder** (259×73)
+    - _3 text layers without exported wording_
+  - **Nav - Admin navigation** (259×370)
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - "ተማሪዎችና ክፍሎች"
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - "ትምህርት"
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+  - _1 text layer without exported wording_
+  - "አስተዳዳሪ"
+  - **Button** (231×44)
+    - _1 text layer without exported wording_

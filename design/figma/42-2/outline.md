@@ -1,0 +1,93 @@
+# 42:2: ዳሽቦርድ - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት አስተዳደር
+
+- Screen: `admin.dashboard`, route `/admin` (desktop entry in `routes.ts`)
+- Frame size: 1280×1024
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 19 of 58 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Header** (1020×69)
+  - _2 text layers without exported wording_
+  - **Button - ቋንቋ ቀይር / Switch language** (94×44)
+    - _1 text layer without exported wording_
+- **Main** (1020×955)
+  - _1 text layer without exported wording_
+  - **Button** (60×44)
+    - _1 text layer without exported wording_
+  - **Button** (85×44)
+    - _1 text layer without exported wording_
+  - **Button** (42×44)
+    - _1 text layer without exported wording_
+  - **Button** (56×44)
+    - _1 text layer without exported wording_
+  - **Button** (65×44)
+    - _1 text layer without exported wording_
+  - **Heading 1** (956×36)
+    - "የአስተዳዳሪ ዳሽቦርድ"
+  - "የ2019 ዓ.ም የትምህርት ቤቱ አጠቃላይ መረጃ እና የአስተዳደር ፈጣን ማስፈንጠሪያዎች"
+  - **Section - የአስተዳዳሪ አሃዞች** (956×118)
+    - "ንቁ ተማሪዎች (2019)"
+    - "175"
+    - "ከKG እስከ G5"
+    - "ንቁ ክፍሎች"
+    - "6"
+    - "2 ክፍሎች መምህር ይፈልጋሉ"
+    - "የሳምንቱ መገኘት"
+    - "89%"
+    - "እሑድ ኅዳር 19"
+    - "የወሩ ገቢ (ኅዳር)"
+    - "42,500"
+    - "ብር ተሰብስቧል"
+  - **Section - ADMIN QUICK LINKS ONLY** (956×204)
+    - **Heading 2** (956×28)
+      - "ፈጣን ማስፈንጠሪያዎች (አስተዳዳሪ)"
+    - **Link** (308×74)
+      - _2 text layers without exported wording_
+    - **Link** (308×74)
+      - _2 text layers without exported wording_
+    - **Link** (308×74)
+      - _2 text layers without exported wording_
+    - **Link** (308×74)
+      - _2 text layers without exported wording_
+    - **Link** (308×74)
+      - _2 text layers without exported wording_
+    - **Link** (308×74)
+      - _2 text layers without exported wording_
+- **Aside - የአስተዳዳሪ የጎን ማውጫ** (260×1024)
+  - **HorizontalBorder** (259×73)
+    - _3 text layers without exported wording_
+  - **Nav - Admin navigation** (259×718)
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - "ተማሪዎችና ክፍሎች"
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - "ትምህርት"
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - "አስተዳደር"
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - "ግንኙነት"
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+  - _2 text layers without exported wording_
+  - **Button** (231×44)
+    - _1 text layer without exported wording_

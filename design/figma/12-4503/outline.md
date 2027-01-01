@@ -1,0 +1,104 @@
+# 12:4503: የመምህራን ግምገማ (አስተባባሪ) - ፍኖተ ሎዛ
+
+- Screen: `coordinator.teacherEvaluation`, route `/coordinator/teacher-evaluation` (desktop entry in `routes.ts`)
+- Frame size: 1280×1024
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 4 of 50 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Header** (1020×69)
+  - _2 text layers without exported wording_
+  - **Button - ቋንቋ ቀይር / Switch language** (94×44)
+    - _1 text layer without exported wording_
+- **Main** (896×955)
+  - _1 text layer without exported wording_
+  - **Button** (60×44)
+    - _1 text layer without exported wording_
+  - **Button** (85×44)
+    - _1 text layer without exported wording_
+  - **Button** (42×44)
+    - _1 text layer without exported wording_
+  - **Button** (56×44)
+    - _1 text layer without exported wording_
+  - **Button** (65×44)
+    - _1 text layer without exported wording_
+  - **Heading 1** (832×36)
+    - "የመምህራን ግምገማ (1–5)"
+  - "ለእያንዳንዱ መስፈርት ከ1 እስከ 5 ነጥብ በመስጠት የመምህራንን አፈጻጸም ይገምግሙ"
+  - **Section** (832×481)
+    - **Label** (384×16)
+      - "መምህርና ክፍል ይምረጡ"
+    - **Options** (384×44)
+      - **image** (21×21)
+      - "መምህርት ራሄል ብርሃኑ · G2 (ከ8–10 ዓመት)"
+    - _1 text layer without exported wording_
+    - **Button** (44×44)
+      - _1 text layer without exported wording_
+    - **Button** (44×44)
+      - _1 text layer without exported wording_
+    - **Button** (44×44)
+      - _1 text layer without exported wording_
+    - **Button** (44×44)
+      - _1 text layer without exported wording_
+    - **Button** (44×44)
+      - _1 text layer without exported wording_
+    - **HorizontalBorder** (790×73)
+      - _1 text layer without exported wording_
+      - **Button** (44×44)
+        - _1 text layer without exported wording_
+      - **Button** (44×44)
+        - _1 text layer without exported wording_
+      - **Button** (44×44)
+        - _1 text layer without exported wording_
+      - **Button** (44×44)
+        - _1 text layer without exported wording_
+      - **Button** (44×44)
+        - _1 text layer without exported wording_
+    - **HorizontalBorder** (790×73)
+      - _1 text layer without exported wording_
+      - **Button** (44×44)
+        - _1 text layer without exported wording_
+      - **Button** (44×44)
+        - _1 text layer without exported wording_
+      - **Button** (44×44)
+        - _1 text layer without exported wording_
+      - **Button** (44×44)
+        - _1 text layer without exported wording_
+      - **Button** (44×44)
+        - _1 text layer without exported wording_
+    - **HorizontalBorder** (790×73)
+      - _1 text layer without exported wording_
+      - **Button** (44×44)
+        - _1 text layer without exported wording_
+      - **Button** (44×44)
+        - _1 text layer without exported wording_
+      - **Button** (44×44)
+        - _1 text layer without exported wording_
+      - **Button** (44×44)
+        - _1 text layer without exported wording_
+      - **Button** (44×44)
+        - _1 text layer without exported wording_
+    - **Button** (167×44)
+      - _1 text layer without exported wording_
+- **Aside - የአስተባባሪ የጎን ማውጫ** (260×1024)
+  - **HorizontalBorder** (259×73)
+    - _3 text layers without exported wording_
+  - **Nav** (259×308)
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+  - _2 text layers without exported wording_
+  - **Button** (231×44)
+    - _1 text layer without exported wording_

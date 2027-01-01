@@ -1,0 +1,96 @@
+# 12:3768: የእኔ ክፍሎች (መምህር) - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት
+
+- Screen: `teacher.classes`, route `/teacher/classes` (desktop entry in `routes.ts`)
+- Frame size: 1280×1024
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 28 of 62 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **MAIN SHELL** (1280×1024)
+  - **Header** (1020×75)
+    - _1 text layer without exported wording_
+    - **Button** (44×44)
+      - "አማ"
+    - **Button** (44×44)
+  - **Main** (1020×949)
+    - _1 text layer without exported wording_
+    - **Button** (60×44)
+      - _1 text layer without exported wording_
+    - **Button** (85×44)
+      - _1 text layer without exported wording_
+    - **Button** (42×44)
+      - _1 text layer without exported wording_
+    - **Button** (56×44)
+      - _1 text layer without exported wording_
+    - **Button** (65×44)
+      - _1 text layer without exported wording_
+    - **Heading 1** (956×36)
+      - "የእኔ ክፍሎች"
+    - "የተመደቡልዎት ክፍሎች ማጠቃለያ እና የተማሪዎች ስም ዝርዝር"
+    - **Tablist - የተመደቡ ክፍሎች** (956×48)
+      - **Tab** (166×44)
+        - _1 text layer without exported wording_
+      - **Tab** (159×44)
+        - _1 text layer without exported wording_
+    - **Section - የክፍል ማጠቃለያ** (956×94)
+      - "ክፍልና ዕድሜ"
+      - "G2 (ከ8–10 ዓመት)"
+      - "የተማሪዎች ብዛት"
+      - "41 ተማሪዎች"
+      - "የትምህርት ሰዓት"
+      - "እሑድ · ከጠዋቱ 2:30 – 4:30"
+      - "አስተባባሪ"
+      - "ወ/ሮ ትዕግሥት አለሙ"
+    - **Section - ROSTER TABLE (DESKTOP) & CARDS (MOBILE)** (956×424)
+      - **Heading 2** (155×24)
+        - _1 text layer without exported wording_
+      - "G2 · 2019 ዓ.ም"
+      - **DESKTOP TABLE → Table** (954×365)
+        - **Header → Row** (954×41)
+          - _4 text layers without exported wording_
+        - _1 text layer without exported wording_
+        - "G2-2019-0004"
+        - _1 text layer without exported wording_
+        - "ወ/ሮ ትዕግሥት አለሙ"
+        - "+251 912 345 678"
+        - _1 text layer without exported wording_
+        - "G2-2019-0007"
+        - _1 text layer without exported wording_
+        - "አቶ ዮሐንስ በቀለ"
+        - "+251 911 234 567"
+        - _1 text layer without exported wording_
+        - "G2-2019-0011"
+        - _1 text layer without exported wording_
+        - "ወ/ሮ ፍቅርተ ታደሰ"
+        - "+251 913 456 789"
+        - _1 text layer without exported wording_
+        - "G2-2019-0015"
+        - _1 text layer without exported wording_
+        - "አቶ ዳዊት ኃይሉ"
+        - "+251 920 112 233"
+        - _1 text layer without exported wording_
+        - "G2-2019-0019"
+        - _1 text layer without exported wording_
+        - "ወ/ሮ ሰላም አበበ"
+        - "+251 914 778 899"
+- **Aside - የመምህር የጎን ማውጫ** (260×1024)
+  - **HorizontalBorder** (259×73)
+    - _3 text layers without exported wording_
+  - **Nav - Teacher navigation** (259×260)
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+  - _1 text layer without exported wording_
+  - "መምህር"
+  - **Button** (231×44)
+    - _1 text layer without exported wording_

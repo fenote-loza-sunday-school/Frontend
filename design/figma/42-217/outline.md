@@ -1,0 +1,105 @@
+# 42:217: ተማሪዎች - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት አስተዳደር
+
+- Screen: `admin.students`, route `/admin/students` (desktop entry in `routes.ts`)
+- Frame size: 1280×1024
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 9 of 80 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **MAIN SHELL** (1280×1024)
+  - **Header - TOP HEADER** (1020×75)
+    - _1 text layer without exported wording_
+    - **Button** (44×44)
+      - _1 text layer without exported wording_
+    - **Button** (44×44)
+  - **Main** (1020×949)
+    - **Section - TITLE ROW** (956×60)
+      - **Heading 1** (506×36)
+        - _1 text layer without exported wording_
+      - _1 text layer without exported wording_
+      - **Link** (175×44)
+        - _1 text layer without exported wording_
+    - **Section - የተማሪ መፈለጊያና ማጣሪያ** (956×100)
+      - **Label** (455×16)
+        - "በስም፣ በመለያ ቁጥር (G2-2019-0004) ወይም በወላጅ ስም ፈልግ"
+      - **Input** (455×44)
+        - _1 text layer without exported wording_
+      - **Label** (222×16)
+        - "ክፍል (KG–G5)"
+      - **Options** (222×44)
+        - **image** (21×21)
+        - "ሁሉም ክፍሎች"
+      - **Label** (222×16)
+        - "የትምህርት ዘመን"
+      - **Options** (222×44)
+        - **image** (21×21)
+        - "2019 ዓ.ም"
+    - **DATA AREA: POPULATED (DESKTOP TABLE + MOBILE CARDS) → DESKTOP TABLE** (956×484)
+      - **Header → Row** (954×45)
+        - _6 text layers without exported wording_
+      - _5 text layers without exported wording_
+      - **Link** (73×44)
+        - _1 text layer without exported wording_
+      - _5 text layers without exported wording_
+      - **Link** (73×44)
+        - _1 text layer without exported wording_
+      - _5 text layers without exported wording_
+      - **Link** (73×44)
+        - _1 text layer without exported wording_
+      - _5 text layers without exported wording_
+      - **Link** (73×44)
+        - _1 text layer without exported wording_
+      - _5 text layers without exported wording_
+      - **Link** (73×44)
+        - _1 text layer without exported wording_
+      - _5 text layers without exported wording_
+      - **Link** (73×44)
+        - _1 text layer without exported wording_
+    - **Section - የገጽ ሁኔታ መሞከሪያ** (956×78)
+      - _1 text layer without exported wording_
+      - **Button** (120×44)
+        - _1 text layer without exported wording_
+      - **Button** (147×44)
+        - _1 text layer without exported wording_
+      - **Button** (114×44)
+        - _1 text layer without exported wording_
+      - **Button** (101×44)
+        - _1 text layer without exported wording_
+- **Aside - የአስተዳዳሪ የጎን ማውጫ** (260×1024)
+  - **HorizontalBorder** (259×73)
+    - _3 text layers without exported wording_
+  - **Nav - Admin navigation** (259×718)
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - "ተማሪዎችና ክፍሎች"
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - "ትምህርት"
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - "አስተዳደር"
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - "ግንኙነት"
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+  - _2 text layers without exported wording_
+  - **Button** (231×44)
+    - _1 text layer without exported wording_

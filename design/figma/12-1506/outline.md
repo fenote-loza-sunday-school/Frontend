@@ -1,0 +1,124 @@
+# 12:1506: ዜናና መርሐ ግብር - ሰንበት ትምህርት ቤት (News & Events)
+
+- Screen: `public.newsEvents`, route `/news-events` (desktop entry in `routes.ts`)
+- Frame size: 1280×1351
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 26 of 62 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Header** (1280×132)
+  - **የሎጎ ቦታ / Logo Slot** (44×44)
+    - _1 text layer without exported wording_
+  - _2 text layers without exported wording_
+  - **Button** (44×44)
+    - "አማ"
+  - **Button** (44×44)
+  - **Link** (50×44)
+    - _1 text layer without exported wording_
+  - **Link** (81×44)
+    - "ተመዝገብ"
+  - **Nav - ዋና ማውጫ** (1280×57)
+    - **Link** (56×44)
+      - "መነሻ"
+    - **Link** (65×44)
+      - "ስለ እኛ"
+    - **Link** (104×44)
+      - "መርሐ ግብሮች"
+    - **Link** (78×44)
+      - "ዝግጅቶች"
+    - **Link** (45×44)
+      - "ዜና"
+    - **Link** (96×44)
+      - "የፎቶ ማዕከል"
+    - **Link** (63×44)
+      - "አድራሻ"
+- **Main** (1280×1102)
+  - **Section** (1280×215)
+    - "የኢትዮጵያ ዘመን አቆጣጠር • 2019 ዓ.ም"
+    - **Heading 1** (1216×40)
+      - "ዝግጅቶች እና መርሐ ግብራት"
+    - _1 text layer without exported wording_
+  - **Section - FILTER CHIPS → Group - የዝግጅት ማጣሪያ** (1216×84)
+    - **Button** (66×44)
+      - _1 text layer without exported wording_
+    - **Button** (67×44)
+      - _1 text layer without exported wording_
+    - **Button** (121×44)
+      - _1 text layer without exported wording_
+    - **Button** (80×44)
+      - _1 text layer without exported wording_
+  - **Section - EVENTS GROUPED BY ETHIOPIAN MONTH** (1280×672)
+    - **Month 1: ኅዳር 2019** (1216×176)
+      - **Heading 2** (1216×41)
+        - _1 text layer without exported wording_
+      - **Article** (600×119)
+        - "ኅዳር"
+        - _1 text layer without exported wording_
+        - "የወላጆች"
+        - **Heading 3** (250×24)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+      - **Article** (600×119)
+        - "ኅዳር"
+        - _1 text layer without exported wording_
+        - "በዓላት"
+        - **Heading 3** (250×24)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+    - **Month 2: ታኅሣሥ 2019** (1216×176)
+      - **Heading 2** (1216×41)
+        - _1 text layer without exported wording_
+      - **Article** (600×119)
+        - "ታኅሣሥ"
+        - _1 text layer without exported wording_
+        - "የክፍል ዝግጅቶች"
+        - **Heading 3** (256×24)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+      - **Article** (600×119)
+        - "ታኅሣሥ"
+        - _1 text layer without exported wording_
+        - "በዓላት"
+        - **Heading 3** (264×24)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+    - **Month 3: ጥር 2019** (1216×176)
+      - **Heading 2** (1216×41)
+        - _1 text layer without exported wording_
+      - **Article** (600×119)
+        - "ጥር"
+        - _1 text layer without exported wording_
+        - "በዓላት"
+        - **Heading 3** (246×24)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+      - **Article** (600×119)
+        - "ጥር"
+        - _1 text layer without exported wording_
+        - "የወላጆች"
+        - **Heading 3** (246×24)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+  - **Section - የገጽ ሁኔታዎች** (1216×91)
+    - **HorizontalBorder** (1182×57)
+      - _1 text layer without exported wording_
+      - **Tablist** (582×44)
+        - **Button** (114×44)
+          - _1 text layer without exported wording_
+        - **Button** (140×44)
+          - _1 text layer without exported wording_
+        - **Button** (89×44)
+          - _1 text layer without exported wording_
+        - **Button** (96×44)
+          - _1 text layer without exported wording_
+        - **Button** (119×44)
+          - _1 text layer without exported wording_
+- **Footer** (1280×117)
+  - "© 2019 ዓ.ም ፍኖተ ሎዛ ሰንበት ትምህርት ቤት | [አድራሻ ይገባል] • [ስልክ ቁጥር ይገባል]"
+  - **Link** (69×44)
+    - "የግላዊነት ፖሊሲ"
+  - **Link** (82×44)
+    - "የአገልግሎት ውሎች"

@@ -1,0 +1,90 @@
+# 42:1859: መርሐ ግብራትና በዓላት - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት አስተዳደር
+
+- Screen: `admin.schedules`, route `/admin/schedules` (desktop entry in `routes.ts`)
+- Frame size: 1280×1024
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 9 of 43 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Header** (1020×69)
+  - _2 text layers without exported wording_
+  - **Button - ቋንቋ ቀይር / Switch language** (94×44)
+    - _1 text layer without exported wording_
+- **Main** (1020×955)
+  - _1 text layer without exported wording_
+  - **Button** (60×44)
+    - _1 text layer without exported wording_
+  - **Button** (85×44)
+    - _1 text layer without exported wording_
+  - **Button** (42×44)
+    - _1 text layer without exported wording_
+  - **Button** (56×44)
+    - _1 text layer without exported wording_
+  - **Button** (65×44)
+    - _1 text layer without exported wording_
+  - **Heading 1** (956×36)
+    - "ዝግጅቶችና መርሐ ግብራት"
+  - "ዝግጅቶችን ይፍጠሩ፣ በድረ ገጽ ላይ ያሳትሙ እና ለተመረጡ ክፍሎች ወላጆች በSMS ያሳውቁ"
+  - **Section - CREATE / PUBLISH EVENT** (956×354)
+    - **Heading 2** (914×24)
+      - "አዲስ ዝግጅት መዝግብ"
+    - **Label** (449×16)
+      - "የዝግጅቱ ርዕስ"
+    - **Input** (449×44)
+      - "የገና በዓል የልጆች ዝግጅት"
+    - **Label** (449×16)
+      - "ቀን (2019 ዓ.ም)"
+    - **Input** (449×44)
+      - "ታኅሣሥ 29 ቀን 2019 ዓ.ም"
+    - "የሚመለከታቸው ክፍሎች (KG–G5)"
+    - **Label** (69×44)
+      - **Input - ግቤት** (18×18)
+        - **image** (16×16)
+      - _1 text layer without exported wording_
+    - **Label** (68×44)
+      - **Input - ግቤት** (18×18)
+        - **image** (16×16)
+      - _1 text layer without exported wording_
+    - **Label** (68×44)
+      - **Input - ግቤት** (18×18)
+        - **image** (16×16)
+      - _1 text layer without exported wording_
+    - **Label** (68×44)
+      - _1 text layer without exported wording_
+    - **Label** (68×44)
+      - _1 text layer without exported wording_
+    - **Label** (68×44)
+      - _1 text layer without exported wording_
+    - **Label** (143×44)
+      - **Input - ev web** (22×22)
+        - **image** (20×20)
+      - _1 text layer without exported wording_
+    - **Label** (256×44)
+      - **Input - ev sms** (22×22)
+        - **image** (20×20)
+      - _1 text layer without exported wording_
+    - **Button** (132×44)
+      - _1 text layer without exported wording_
+  - **Section - EXISTING EVENTS** (956×147)
+    - _3 text layers without exported wording_
+    - **HorizontalBorder** (954×73)
+      - _3 text layers without exported wording_
+- **Aside - የአስተዳዳሪ የጎን ማውጫ** (260×1024)
+  - **HorizontalBorder** (259×73)
+    - _3 text layers without exported wording_
+  - **Nav** (259×242)
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - "ግንኙነት"
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+  - _2 text layers without exported wording_
+  - **Button** (231×44)
+    - _1 text layer without exported wording_

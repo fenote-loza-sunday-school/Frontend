@@ -1,0 +1,123 @@
+# 12:1677: አድራሻ - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት
+
+- Screen: `public.contact`, route `/contact` (desktop entry in `routes.ts`)
+- Frame size: 1280×1730
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 41 of 63 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Header - HEADER** (1280×132)
+  - **የሎጎ ቦታ / Logo Slot** (44×44)
+    - _1 text layer without exported wording_
+  - _2 text layers without exported wording_
+  - **Button** (44×44)
+    - "አማ"
+  - **Button** (44×44)
+  - **Link** (50×44)
+    - _1 text layer without exported wording_
+  - **Link** (81×44)
+    - "ተመዝገብ"
+  - **Nav - ዋና ማውጫ** (1280×57)
+    - **Link** (56×44)
+      - "መነሻ"
+    - **Link** (65×44)
+      - "ስለ እኛ"
+    - **Link** (104×44)
+      - "መርሐ ግብሮች"
+    - **Link** (77×44)
+      - "ዝግጅቶች"
+    - **Link** (45×44)
+      - "ዜና"
+    - **Link** (96×44)
+      - "የፎቶ ማዕከል"
+    - **Link** (64×44)
+      - "አድራሻ"
+- **Main** (1280×1199)
+  - **Section - PAGE INTRO** (1280×210)
+    - "የመገኛ መረጃ • 2019 ዓ.ም"
+    - **Heading 1** (1216×40)
+      - "አድራሻ እና የመገኛ ሰዓታት"
+    - _1 text layer without exported wording_
+  - **Section - 3 CONTACT CARDS: ADDRESS, SERVICE & CLASS TIMES, PHONE** (1216×348)
+    - **Article - 1. Address Card** (392×348)
+      - **Heading 2** (342×28)
+        - "አድራሻ (Address)"
+      - "[የቤተክርስቲያኑ / የደብሩ ስም]"
+      - "[ከተማ፣ ክፍለ ከተማ፣ ወረዳ / የመንገድ አድራሻ ይገባል]"
+      - "ኢሜይል፦ [ኢሜይል ይገባል]"
+      - **HorizontalBorder** (342×29)
+        - _1 text layer without exported wording_
+    - **Article - 2. Service & Class Times Card** (392×348)
+      - **Heading 2** (342×28)
+        - "የአገልግሎትና የትምህርት ሰዓታት"
+      - "የበጋ ወቅት (መስከረም – ግንቦት)"
+      - _1 text layer without exported wording_
+      - "የክረምት ወቅት (ሰኔ – ጷጉሜ)"
+      - _1 text layer without exported wording_
+      - **HorizontalBorder** (342×29)
+        - _1 text layer without exported wording_
+    - **Article - 3. Phone Card with "ደውል" button** (392×348)
+      - **Heading 2** (342×28)
+        - "ስልክ (Phone)"
+      - "[ዋና ስልክ ቁጥር ይገባል]"
+      - "ተጨማሪ ስልክ፦ [ሁለተኛ ስልክ ቁጥር ይገባል]"
+      - "ለምዝገባና ለወላጆች መረጃ በስልክ ማግኘት ይችላሉ።"
+      - **Link - Single Primary Navy CTA on the entire screen** (342×44)
+        - _1 text layer without exported wording_
+  - **Section - LIGHTWEIGHT MAP PLACEHOLDER WITH "OPEN IN MAPS" LINK** (1216×366)
+    - **Heading 2** (395×28)
+      - _1 text layer without exported wording_
+    - _1 text layer without exported wording_
+    - **Link** (153×44)
+      - "Open in maps"
+    - **Img - የካርታ ቦታ / Map Placeholder** (1166×256)
+      - _2 text layers without exported wording_
+  - **Section - የገጽ ሁኔታዎች** (1216×91)
+    - **HorizontalBorder** (1182×57)
+      - _1 text layer without exported wording_
+      - **Tablist** (582×44)
+        - **Button** (114×44)
+          - _1 text layer without exported wording_
+        - **Button** (140×44)
+          - _1 text layer without exported wording_
+        - **Button** (89×44)
+          - _1 text layer without exported wording_
+        - **Button** (96×44)
+          - _1 text layer without exported wording_
+        - **Button** (119×44)
+          - _1 text layer without exported wording_
+- **Footer - FOOTER** (1280×399)
+  - **HorizontalBorder** (1216×258)
+    - **የሎጎ ቦታ / Logo Slot** (44×44)
+      - "ሎጎ"
+    - "ፍኖተ ሎዛ ሰንበት ትምህርት ቤት"
+    - "በኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን ቀኖናና ትውፊት የታነጹ ተማሪዎችን ለማፍራት የሚተጋ ሰንበት ትምህርት ቤት።"
+    - **Heading 4** (280×24)
+      - "ፈጣን ማያያዣዎች"
+    - **Link** (280×44)
+      - "መነሻ"
+    - **Link** (280×44)
+      - "ስለ እኛ"
+    - **Link** (280×44)
+      - "መርሐ ግብሮች"
+    - **Link** (280×44)
+      - "ዝግጅቶች"
+    - **Heading 4** (280×24)
+      - "አድራሻ"
+    - "[አድራሻ ይገባል]"
+    - "[ስልክ ቁጥር ይገባል]"
+    - "[ኢሜይል ይገባል]"
+    - **Heading 4** (280×24)
+      - "የትምህርት ዘመን"
+    - "የበጋ ክፍለ ጊዜ"
+    - _1 text layer without exported wording_
+    - "የክረምት ክፍለ ጊዜ"
+    - _1 text layer without exported wording_
+  - "© 2019 ዓ.ም ፍኖተ ሎዛ ሰንበት ትምህርት ቤት | መብቱ በሕግ የተጠበቀ ነው።"
+  - **Link** (69×44)
+    - "የግላዊነት ፖሊሲ"
+  - **Link** (82×44)
+    - "የአገልግሎት ውሎች"

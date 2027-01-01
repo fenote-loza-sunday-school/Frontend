@@ -1,0 +1,251 @@
+# 12:788: መዝሙራት - ሰንበት ትምህርት ቤት (Hymns)
+
+- Screen: `public.hymns`, route `/hymns` (desktop entry in `routes.ts`)
+- Frame size: 1280×2856
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 63 of 167 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Main** (1280×2477)
+  - **Section - Liturgical Golden Verse Ribbon** (1280×39)
+    - _1 text layer without exported wording_
+    - "ከ[--] በላይ መዝሙራት"
+    - "ያሬዳዊ ዜማዎች"
+  - **Section - Title & Narrative Lead** (1280×144)
+    - "ያሬዳዊ ዜማና ዝማሬ ማዕከል"
+    - **Heading 1** (653×44)
+      - _1 text layer without exported wording_
+    - _1 text layer without exported wording_
+    - **Quick Action Pill Group** (412×44)
+      - **Input - መዝሙር ወይም ዘማሪ ፈልግ...** (256×44)
+        - "መዝሙር ወይም ዘማሪ ፈልግ..."
+      - **Button** (148×44)
+        - _1 text layer without exported wording_
+  - **Interactive Hero Player Console & Synced Lyrics Section** (1216×404)
+    - **Media Art & Primary Player Panel (7 Cols)** (708×402)
+      - "አሁን እየተደመጠ ያለ"
+      - **Button** (32×44)
+      - **Button** (32×44)
+      - **Button** (32×44)
+      - **Album Artwork Placeholder** (176×176)
+        - **ALJJyrDc0s3cF8jargGZsnN8nVz9vasJK-sZs4zMoG2BxitzJ6ToARVkwkvNY8r2g5zKhJzoslGNiXavApcxABKqQl-4-ZDFLaVaKZ7QdzeMyDct6TuTHtZXbnCI4p1HFOPTbN92mESshwRfvURt2u6SxntUfqsZ6plzFEs4RF4SHlYgk15G7kMwUKZDfx-rvSGCN3VEZ-7A7ze0LCenp53QWy4_4tMysD1cGm1vOtmJ9pd9r-8b** (174×174)
+        - _1 text layer without exported wording_
+      - **Track Metadata** (230×149)
+        - "የእመቤታችን ቅድስት ድንግል ማርያም"
+        - **Heading 2** (230×75)
+          - "እመቤቴ ማርያም (Emebetie Maryam)"
+        - "በፍኖተ ሎዛ ሰንበት ትምህርት ቤት አጠቃላይ መዘምራን"
+        - "ዘመነ ጽጌ"
+        - _2 text layers without exported wording_
+      - **Scrub Bar & Controls** (660×86)
+        - _2 text layers without exported wording_
+        - **Controller Buttons** (660×56)
+          - **Button** (20×44)
+          - **Button** (20×44)
+          - **Button** (40×44)
+          - **Button** (56×56)
+          - **Button** (40×44)
+          - **Button** (114×44)
+            - "ስንኞች (Lyrics)"
+    - **Lyrics Sidebar / Realtime Synchronized Box (5 Cols)** (506×402)
+      - **HorizontalBorder** (457×35)
+        - **Heading 3** (126×26)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+      - _1 text layer without exported wording_
+      - "የአሁን ስንኝ • 02:45"
+      - _3 text layers without exported wording_
+      - "ስንኞቹን አትም (Print Sheet)"
+      - "የግዕዝ ምልክቶች"
+  - **Section - Hymn Category Filter Tabs** (1216×49)
+    - **Button** (128×44)
+      - _1 text layer without exported wording_
+    - **Button** (136×44)
+      - _1 text layer without exported wording_
+    - **Button** (164×44)
+      - _1 text layer without exported wording_
+    - **Button** (131×44)
+      - _1 text layer without exported wording_
+    - **Button** (158×44)
+      - _1 text layer without exported wording_
+    - **Button** (130×44)
+      - _1 text layer without exported wording_
+    - _1 text layer without exported wording_
+  - **Section - Main Playlist Track Grid (8 Liturgical Tracks)** (1216×618)
+    - **HorizontalBorder** (1182×33)
+      - _5 text layers without exported wording_
+    - **Track 1: Active** (1182×68)
+      - _5 text layers without exported wording_
+      - **Button** (26×44)
+      - **Button** (26×44)
+      - **Button** (26×44)
+    - **Track 2** (1182×69)
+      - _5 text layers without exported wording_
+      - "በዓለ መስቀል"
+      - **Button** (26×44)
+      - **Button** (26×44)
+      - **Button** (26×44)
+    - **Track 3** (1182×69)
+      - _6 text layers without exported wording_
+      - **Button** (26×44)
+      - **Button** (26×44)
+      - **Button** (26×44)
+    - **Track 4** (1182×69)
+      - _5 text layers without exported wording_
+      - "በዓለ ጥምቀት"
+      - **Button** (26×44)
+      - **Button** (26×44)
+      - **Button** (26×44)
+    - **Track 5** (1182×69)
+      - _6 text layers without exported wording_
+      - **Button** (26×44)
+      - **Button** (26×44)
+      - **Button** (26×44)
+    - **Track 6** (1182×69)
+      - _5 text layers without exported wording_
+      - "የሰንበት ት/ቤት"
+      - **Button** (26×44)
+      - **Button** (26×44)
+      - **Button** (26×44)
+    - **Track 7** (1182×69)
+      - _6 text layers without exported wording_
+      - **Button** (26×44)
+      - **Button** (26×44)
+      - **Button** (26×44)
+    - **Track 8** (1182×69)
+      - _5 text layers without exported wording_
+      - "ኅዳር 26 ቀን"
+      - **Button** (26×44)
+      - **Button** (26×44)
+      - **Button** (26×44)
+  - **Section - Featured Seasonal Playlists & Choir Highlights** (1280×394)
+    - **Heading 3** (309×30)
+      - _1 text layer without exported wording_
+    - _1 text layer without exported wording_
+    - **Button** (138×44)
+      - "ሁሉንም አልበሞች እይ"
+    - **Collection 1: Fasika Easter Special** (389×326)
+      - **ALJJyrCoIMb_DROBGZB6uOhy8MxdFEUXgrwmzz_k163CRluHsjVUB4qi_HGCUfodLjr01DiLWkpK7I2OQskc-I1adsHkdNOVGO28UzPuvw0kbJvacy_mOLE8E5jZE3g46GS7W-UQ37IKTa2dUiiHO8u6vdb6rZlFLYRMYEpawDXR9_znNUdSeGQYYu91bXMpCnC8DvqnbtZ9UKMg5XJvi5-alsTXUW89GoS3RxhDsc_oeZH1byFCgg** (387×192)
+      - _1 text layer without exported wording_
+      - **Button** (40×44)
+      - **Heading 4** (355×26)
+        - "የትንሣኤ በዓል መዝሙራት ስብስብ"
+      - "የትንሣኤውን ብሥራት የሚያበስሩ ጥንታዊና አዳዲስ ያሬዳዊ የድል ዝማሬዎችና ወረቦች በአንድ ላይ።"
+      - **HorizontalBorder** (355×23)
+        - _1 text layer without exported wording_
+        - "አጫውት →"
+    - **Collection 2: Sunday School Children** (389×326)
+      - **ALJJyrDoBy-pF_24-o9Mvm_X8Agwry1iZgT4D9zWEJ2LwIo9tw-3xz8wvtQnIhDMqMp4AjJ5R1CLSss7oQontxP_zUb2De2paE69Y99idsUaebbmmmV5qH6YuweX5pWWzo1bYrqIcBA-OkLOlhJV7HgfmcFhDzQy8o60V2cXv1-wxmJIQrQowGhIQufpUK0Oyu4vDzYvtHP3-BBuWt1NflvSUdI_IxEtN5tCNiwvUixAzPvhmfl88w** (387×192)
+      - _1 text layer without exported wording_
+      - **Button** (40×44)
+      - **Heading 4** (355×26)
+        - "የKG (4–5) ዝማሬ ክፍል (ለG2 (8–10))"
+      - "ለKG (4–5)ና G2 (8–10) ቀላል በሆነ መንገድ የተዘጋጁ፣ ሥነ ምግባርና የመጽሐፍ ቅዱስ ታሪኮችን የሚያስተምሩ ዜማዎች።"
+      - **HorizontalBorder** (355×23)
+        - _1 text layer without exported wording_
+        - "አጫውት →"
+    - **Collection 3: Begena & Ziq Chants** (389×326)
+      - **ALJJyrA25TU7O6bTSBi8fgS99_FbIEVTL5i-ZyJRgkXw_OZDag4mIfhSTfu161ROC-RBkExPKLTAncHp90XVJFTPYnrXB7NN8CfhvEVM83HncULPU2HOYLu_szqasaTmoavkqgBWtMAzLRHQObCvXM8h8Iubo9f4QX3J6VFdj3x28-5U9zMkkKFCE8KF2YpP-mOqGWzewtrrcwuFzyU2mPkr7w8Y2B78TUmd4uFle0PTx3XZMb9Fxw** (387×192)
+      - _1 text layer without exported wording_
+      - **Button** (40×44)
+      - **Heading 4** (355×26)
+        - "የበገናና የጾም መንፈሳዊ ድምፆች"
+      - "የዳዊት በገና ጥልቅ ቃና የታከለባቸው፣ ለጸሎትና ለኅሊና ጸጥታ የሚረዱ ጥንታዊ የንስሐ ድምፆች።"
+      - **HorizontalBorder** (355×23)
+        - _1 text layer without exported wording_
+        - "አጫውት →"
+  - **Yaredic Notation & Lyrics Library Section (Accordion/Searchable)** (1216×418)
+    - **HorizontalBorder** (1166×92)
+      - "የግዕዝ ስንኝና ዜማ ማስታወሻ"
+      - **Heading 3** (442×33)
+        - _1 text layer without exported wording_
+      - _1 text layer without exported wording_
+      - **Button** (117×44)
+        - _1 text layer without exported wording_
+      - **Button** (141×44)
+        - _1 text layer without exported wording_
+    - **Liturgical Notation Cards** (1166×276)
+      - "ግዕዝ • ዕዝል • አራራይ"
+      - "Heading 4 → «በሰላም ንዑ» የቅዱሳን ማኅበር ወረብ"
+      - **Button** (20×44)
+      - _1 text layer without exported wording_
+      - **HorizontalBorder** (541×27)
+        - _1 text layer without exported wording_
+        - "ሙሉውን ጽሑፍ አንብብ →"
+      - "የእመቤታችን ውዳሴ"
+      - "Heading 4 → «ኪዳነ ምሕረት እናቴ» የሰንበት ዝማሬ"
+      - **Button** (20×44)
+      - _1 text layer without exported wording_
+      - **HorizontalBorder** (541×27)
+        - _1 text layer without exported wording_
+        - "ሙሉውን ጽሑፍ አንብብ →"
+  - **Section - የገጽ ሁኔታዎች** (1280×91)
+    - **HorizontalBorder** (1246×57)
+      - _1 text layer without exported wording_
+      - **Tablist** (582×44)
+        - **Button** (114×44)
+          - _1 text layer without exported wording_
+        - **Button** (140×44)
+          - _1 text layer without exported wording_
+        - **Button** (89×44)
+          - _1 text layer without exported wording_
+        - **Button** (96×44)
+          - _1 text layer without exported wording_
+        - **Button** (119×44)
+          - _1 text layer without exported wording_
+- **Footer** (1280×363)
+  - **HorizontalBorder** (1216×256)
+    - **የሎጎ ቦታ / Logo Slot** (44×44)
+      - "ሎጎ"
+    - "ሰንበት ትምህርት ቤት"
+    - "የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን እምነት፣ ሥርዓት እና ትውፊት ተጠብቆ ለተተኪው ትውልድ እንዲተላለፍ በሃይማኖት የታነጹ አገልጋዮችን የማፍራት ቅዱስ ተልዕኮ።"
+    - **Heading 4** (274×26)
+      - "ፈጣን ማያያዣዎች"
+    - "ትምህርተ ወንጌልና ዶግማ"
+    - "የዜማና መዝሙር ክፍለ ጊዜያት"
+    - "የቤተክርስቲያን ታሪክና ቅዱሳን"
+    - "የበጎ አድራጎትና ልማት አገልግሎት"
+    - "የሰንበት ት/ቤት ቤተ መጻሕፍት"
+    - **Heading 4** (274×26)
+      - "አድራሻ"
+    - "አዲስ አበባ፣ ኢትዮጵያ (ደብረ ሰላም ቅዱስ ገብርኤል)"
+    - "[ኢሜይል]"
+    - "[ስልክ ቁጥር] / [ስልክ ቁጥር]"
+    - "ፖ.ሣ.ቁ: 1042 ኮድ 1110"
+    - **Heading 4** (274×26)
+      - "የሳምንቱ መርሐ ግብር"
+    - "ቅዳሜ ከሰዓት (9:00 - 12:00)"
+    - "የKG (4–5)ና G5 (15–18) ትምህርትና መዝሙር"
+    - "እሑድ ጠዋት (12:30 - 4:00)"
+    - "ቅዳሴና አጠቃላይ ጉባኤ ስብከት"
+    - "ረቡዕና ዓርብ (11:30 - 1:00)"
+    - "የአበው ሊቃውንት የትርጓሜ ጉባኤ"
+  - "© 2019 ዓ.ም ሰንበት ትምህርት ቤት | መብቱ በሕግ የተጠበቀ ነው (All Rights Reserved)።"
+  - "የግላዊነት ፖሊሲ"
+  - "የአገልግሎት ውሎች"
+  - "መርጃ ድጋፍ"
+- **Header** (1280×112)
+  - _5 text layers without exported wording_
+  - **Nav** (554×44)
+    - **Link** (60×44)
+      - _1 text layer without exported wording_
+    - **Link** (71×44)
+      - _1 text layer without exported wording_
+    - **Link** (90×44)
+      - _1 text layer without exported wording_
+    - **Link** (92×44)
+      - _1 text layer without exported wording_
+    - **Link** (126×44)
+      - _1 text layer without exported wording_
+    - **Link** (95×44)
+      - _1 text layer without exported wording_
+  - **Input - ፈልግ...** (160×44)
+    - "ፈልግ..."
+  - "አማ"
+  - "|"
+  - _1 text layer without exported wording_
+  - **Button** (133×44)
+    - "ተሳትፎ ያድርጉ"

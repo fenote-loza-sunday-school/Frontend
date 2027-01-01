@@ -1,0 +1,105 @@
+# 12:2587: የተማሪ ገጽ - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት
+
+- Screen: `family.student`, route `/students/[studentId]` (desktop entry in `routes.ts`)
+- Frame size: 1280×1025
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 10 of 43 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Header - HEADER** (1280×75)
+  - **የሎጎ ቦታ / Logo Slot** (44×44)
+    - _1 text layer without exported wording_
+  - _2 text layers without exported wording_
+  - **Button** (44×44)
+    - "አማ"
+  - **Button** (44×44)
+  - **Link** (81×44)
+    - _1 text layer without exported wording_
+- **Main** (1024×856)
+  - **Section - PROFILE HEADER** (960×108)
+    - _1 text layer without exported wording_
+    - **Heading 1** (183×36)
+      - _1 text layer without exported wording_
+    - "G2 (ከ8–10 ዓመት)"
+    - _1 text layer without exported wording_
+    - "G2-2019-0001"
+    - _1 text layer without exported wording_
+  - **TWO-COLUMN GRID: MY CLASS & PERSONAL INFO** (960×360)
+    - **Section - MY CLASS CARD** (468×360)
+      - **HorizontalBorder** (418×41)
+        - **Heading 2** (85×28)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+      - **Descriptions** (418×253)
+        - **Term** (28×20)
+          - _1 text layer without exported wording_
+        - **Details** (107×20)
+          - _1 text layer without exported wording_
+        - **HorizontalBorder** (418×45)
+          - **Term** (43×20)
+            - _1 text layer without exported wording_
+          - **Details** (125×20)
+            - _1 text layer without exported wording_
+        - **HorizontalBorder** (418×45)
+          - **Term** (79×20)
+            - _1 text layer without exported wording_
+          - **Details** (204×20)
+            - _1 text layer without exported wording_
+        - **HorizontalBorder** (418×45)
+          - **Term** (63×20)
+            - _1 text layer without exported wording_
+          - **Details** (153×20)
+            - _1 text layer without exported wording_
+    - **Section - PERSONAL INFO CARD** (468×360)
+      - **HorizontalBorder** (418×41)
+        - **Heading 2** (97×28)
+          - _1 text layer without exported wording_
+      - **Descriptions** (418×179)
+        - **Term** (49×20)
+          - _1 text layer without exported wording_
+        - **Details** (78×20)
+          - _1 text layer without exported wording_
+        - **HorizontalBorder** (418×45)
+          - **Term** (65×20)
+            - _1 text layer without exported wording_
+          - **Details** (151×20)
+            - _1 text layer without exported wording_
+        - **HorizontalBorder** (418×45)
+          - **Term** (70×20)
+            - _1 text layer without exported wording_
+          - **Details** (84×20)
+            - _1 text layer without exported wording_
+        - **HorizontalBorder** (418×45)
+          - **Term** (75×20)
+            - _1 text layer without exported wording_
+          - **Details** (89×20)
+            - _1 text layer without exported wording_
+      - _1 text layer without exported wording_
+  - **Section - ANNOUNCEMENTS AREA WITH EMPTY STATE** (960×249)
+    - **HorizontalBorder** (910×57)
+      - **Heading 2** (125×28)
+        - _1 text layer without exported wording_
+      - **Button** (114×44)
+        - "ማስታወቂያዎች (2)"
+      - **Button** (116×44)
+        - _1 text layer without exported wording_
+    - **POPULATED ANNOUNCEMENTS** (910×126)
+      - **Article** (447×126)
+        - "ኅዳር 24 ቀን 2019 ዓ.ም"
+        - **Heading 3** (413×24)
+          - "የG2 ክፍል የመዝሙር ልምምድ"
+        - "በዚህ ሳምንት ከክፍል ትምህርት በኋላ የበዓል መዝሙር ልምምድ ይኖረናል።"
+      - **Article** (447×126)
+        - "ኅዳር 20 ቀን 2019 ዓ.ም"
+        - **Heading 3** (413×24)
+          - "የወላጆችና የመምህራን ትውውቅ"
+        - "ኅዳር 28 ቀን 2019 ዓ.ም ወላጆች ከመምህራን ጋር የትውውቅ መርሐ ግብር አላቸው።"
+- **Footer** (1280×94)
+  - _1 text layer without exported wording_
+  - **Link** (69×45)
+    - _1 text layer without exported wording_
+  - **Link** (82×45)
+    - _1 text layer without exported wording_

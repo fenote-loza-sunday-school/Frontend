@@ -1,0 +1,226 @@
+# 42:673: መምህራንና አገልጋዮች - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት አስተዳደር
+
+- Screen: `admin.teachers`, route `/admin/teachers` (desktop entry in `routes.ts`)
+- Frame size: 1280×1750
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 27 of 186 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Main** (1020×1750)
+  - **Top Context Header & Actions** (972×134)
+    - _2 text layers without exported wording_
+    - "Heading 1 → የመምህራንና የአገልጋዮች ማውጫ"
+    - _2 text layers without exported wording_
+    - **Quick Action Toolset** (534×44)
+      - **Button** (173×44)
+        - _1 text layer without exported wording_
+      - **Button** (157×44)
+        - _1 text layer without exported wording_
+      - **Button** (187×44)
+        - _1 text layer without exported wording_
+  - **Key Metrics Bar (Sanctuary Balanced Cards)** (972×116)
+    - _14 text layers without exported wording_
+  - **Main Directory Search & Filter Controls** (972×148)
+    - **Search Field** (308×44)
+      - **Input - በመምህር ስም፣ በስልክ ቁጥር ወይም በክፍል ፈልግ...** (308×44)
+        - "በመምህር ስም፣ በስልክ ቁጥር ወይም በክፍል ፈልግ..."
+    - **Department Filter** (229×44)
+      - **Options - ግቤት** (229×44)
+        - "ክፍል / ዘርፍ: ሁሉም (All)"
+    - **Role Filter** (150×44)
+      - **Options - ግቤት** (150×44)
+        - "ሚና: ሁሉም"
+    - **Status Filter** (150×44)
+      - **Options - ግቤት** (150×44)
+        - "ሁኔታ: ንቁ አገልጋይ"
+    - **View Switcher** (71×52)
+      - **Button** (30×44)
+      - **Button** (30×44)
+    - **Active Filter Tags / Indicators** (940×48)
+      - _3 text layers without exported wording_
+      - **Button** (12×44)
+      - **Button** (99×44)
+        - _1 text layer without exported wording_
+  - **Primary Content Grid: Directory Cards (Left/Center) + Weekly Duty Schedule Roster (Right)** (972×1061)
+    - **Staff Cards Grid (8 cols on XL)** (640×880)
+      - **Staff Profile 1** (312×252)
+        - **image** (56×56)
+        - **Heading 3** (143×26)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+        - "ዋና ጸሐፊና የግዕዝ መምህር"
+        - _1 text layer without exported wording_
+        - **Details Block** (280×90)
+          - _8 text layers without exported wording_
+        - **Bottom Action Buttons** (280×48)
+          - **Button** (208×44)
+            - _1 text layer without exported wording_
+          - **Button** (32×44)
+          - **Button** (32×44)
+      - **Staff Profile 2** (312×252)
+        - **image** (56×56)
+        - **Heading 3** (143×26)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+        - "የትምህርት ክፍል ኃላፊ"
+        - _9 text layers without exported wording_
+        - **Button** (208×44)
+          - _1 text layer without exported wording_
+        - **Button** (32×44)
+        - **Button** (32×44)
+      - **Staff Profile 3** (312×252)
+        - **865a3a7907b557c96ab47443eae5dc[--]bf7d087f9a72fdfbc60a6bf49eb[--]4e5.jpg** (56×56)
+        - **Heading 3** (143×26)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+        - "የKG (4–5) አስተባባሪ"
+        - _9 text layers without exported wording_
+        - **Button** (208×44)
+          - _1 text layer without exported wording_
+        - **Button** (32×44)
+        - **Button** (32×44)
+      - **Staff Profile 4** (312×252)
+        - **image** (56×56)
+        - **Heading 3** (143×26)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+        - "የነገረ መለኮትና ቀኖና መምህር"
+        - _9 text layers without exported wording_
+        - **Button** (208×44)
+          - _1 text layer without exported wording_
+        - **Button** (32×44)
+        - **Button** (32×44)
+      - **Staff Profile 5** (312×252)
+        - **image** (56×56)
+        - **Heading 3** (143×26)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+        - "የመዝሙርና ዜማ ረዳት መምህርት"
+        - _9 text layers without exported wording_
+        - **Button** (208×44)
+          - _1 text layer without exported wording_
+        - **Button** (32×44)
+        - **Button** (32×44)
+      - **Staff Profile 6** (312×252)
+        - **image** (56×56)
+        - **Heading 3** (143×26)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+        - "የክርስቲያን ሥነ-ምግባር መምህር"
+        - _9 text layers without exported wording_
+        - **Button** (208×44)
+          - _1 text layer without exported wording_
+        - **Button** (32×44)
+        - **Button** (32×44)
+      - **Pagination / Footer Bar for Directory List** (640×76)
+        - _1 text layer without exported wording_
+        - **Button** (26×44)
+        - **Button** (32×44)
+          - _1 text layer without exported wording_
+        - **Button** (32×44)
+          - _1 text layer without exported wording_
+        - **Button** (32×44)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+        - **Button** (32×44)
+          - _1 text layer without exported wording_
+        - **Button** (26×44)
+    - **Right Column: Duty Roster & Scripture Accent Callout (4 cols on XL)** (308×1061)
+      - **Weekly Liturgical Duty Roster** (308×569)
+        - **HorizontalBorder** (276×57)
+          - **Heading 3** (179×52)
+            - _1 text layer without exported wording_
+          - _1 text layer without exported wording_
+        - "በሰንበት መደበኛ መርሐ ግብር ላይ ለተመደቡ አገልጋዮች የወጣ የኃላፊነት ክፍፍል።"
+        - **Duty Assignment Items** (276×344)
+          - _7 text layers without exported wording_
+          - "ቦታ፡ ዋና መግቢያ በርና የመሰብሰቢያ አዳራሽ"
+          - _4 text layers without exported wording_
+          - "ርዕስ፡ "የመንፈሳዊ አገልግሎት ጥሪና ጽናት""
+          - _4 text layers without exported wording_
+          - "ክፍል፡ አጠቃላይ ጉባኤ በጋራ"
+          - _4 text layers without exported wording_
+          - "የዕለቱን የመገኘት መዝገብና ንብረት ማረጋገጥ"
+        - **Button** (276×44)
+          - _1 text layer without exported wording_
+      - **Sacred Scripture Callout Card (Manuscript Aura)** (308×188)
+        - _1 text layer without exported wording_
+        - "«በመልካም ሥራ ሁሉ ፍሬ እያፈራችሁ በእግዚአብሔርም እውቀት እያደጋችሁ፥ በጌታ እንደሚገባ በሁሉ ደስ ልታሰኙት ትመላለሱ ዘንድ...»"
+        - "ወደ ቆላስይስ ሰዎች ፩፥፲ (COLOSSIANS 1:10)"
+      - **Quick SMS / Notification Broadcast to Staff** (308×256)
+        - **Heading 4** (198×26)
+          - _1 text layer without exported wording_
+        - "ለሁሉም ወይም ለተመረጡ መምህራን ፈጣን የጽሑፍ መልእክት (SMS) ያስተላልፉ።"
+        - **Textarea - መልእክትዎን እዚህ ይጻፉ... (ለምሳሌ፡ የነገው የአገልጋዮች ስብሰባ ከሰዓት 8፡00 ይጀመራል)** (276×82)
+          - "መልእክትዎን እዚህ ይጻፉ... (ለምሳሌ፡ የነገው የአገልጋዮች ስብሰባ ከሰዓት 8፡00 ይጀመራል)"
+        - _1 text layer without exported wording_
+        - **Button** (100×44)
+          - _1 text layer without exported wording_
+  - **Section - የገጽ ሁኔታዎች** (972×91)
+    - **HorizontalBorder** (938×57)
+      - _1 text layer without exported wording_
+      - **Tablist** (582×44)
+        - **Button** (114×44)
+          - _1 text layer without exported wording_
+        - **Button** (140×44)
+          - _1 text layer without exported wording_
+        - **Button** (89×44)
+          - _1 text layer without exported wording_
+        - **Button** (96×44)
+          - _1 text layer without exported wording_
+        - **Button** (119×44)
+          - _1 text layer without exported wording_
+- **Header** (1020×64)
+  - **Input - ተማሪ፣ መምህር፣ ወይም የG1 (6–7)ረጃ ፈልግ... / Search ERP...** (396×44)
+    - "ተማሪ፣ መምህር፣ ወይም የG1 (6–7)ረጃ ፈልግ... / Search ERP..."
+  - _1 text layer without exported wording_
+  - **Button** (127×44)
+    - _1 text layer without exported wording_
+  - **Button** (33×44)
+    - _1 text layer without exported wording_
+  - **Button** (31×44)
+    - _1 text layer without exported wording_
+  - **Button** (36×44)
+    - _1 text layer without exported wording_
+  - **Button** (36×44)
+- **Aside** (260×800)
+  - **HorizontalBorder** (259×103)
+    - **የሎጎ ቦታ / Logo Slot** (44×44)
+      - _1 text layer without exported wording_
+    - "ፍኖተ ሎዛ"
+    - "ሰንበት ት/ቤት አስተዳደር"
+    - _2 text layers without exported wording_
+  - **Nav** (259×754)
+    - "ዋና"
+    - **Link** (243×44)
+      - _1 text layer without exported wording_
+    - "አካዳሚክና ተማሪዎች"
+    - **Link** (243×44)
+      - _1 text layer without exported wording_
+    - **Link** (243×44)
+      - _1 text layer without exported wording_
+    - **Link** (243×44)
+      - _1 text layer without exported wording_
+    - **Link** (243×44)
+      - _1 text layer without exported wording_
+    - "አገልጋዮችና ማኅበረሰብ"
+    - **Link** (243×45)
+      - _1 text layer without exported wording_
+    - **Link** (243×44)
+      - _1 text layer without exported wording_
+    - **Link** (243×44)
+      - _1 text layer without exported wording_
+    - "አስተዳደር"
+    - **Link** (243×44)
+      - _1 text layer without exported wording_
+    - **Link** (243×44)
+      - _1 text layer without exported wording_
+    - **Link** (243×44)
+      - _1 text layer without exported wording_
+    - **Link** (243×44)
+      - _1 text layer without exported wording_
+  - _4 text layers without exported wording_
+  - **Link** (26×44)

@@ -1,0 +1,74 @@
+# 12:2474: ሌላ ልጅ ጨምር - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት
+
+- Screen: `family.addChild`, route `/family/children/new` (desktop entry in `routes.ts`)
+- Frame size: 390×1064
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 18 of 31 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Header - HEADER** (390×75)
+  - **የሎጎ ቦታ / Logo Slot** (44×44)
+    - _1 text layer without exported wording_
+  - _2 text layers without exported wording_
+  - **Button** (44×44)
+    - "አማ"
+  - **Button** (44×44)
+- **Main** (390×910)
+  - **Link** (151×44)
+    - "ወደ ቤተሰብ ገጽ ተመለስ"
+  - **Section - የተመዘገበ ወላጅ መረጃ** (358×90)
+    - "የተመዘገበ የወላጅ መለያ"
+    - _3 text layers without exported wording_
+  - **Section - CHILD FORM CARD** (358×688)
+    - **Heading 1** (316×28)
+      - "ሌላ ልጅ ጨምር"
+    - "ክፍል የሚመደበው በልጁ ዕድሜ መሠረት ነው (KG–G5)።"
+    - **Form** (316×574)
+      - **Label** (316×20)
+        - "የልጅ ስም"
+      - **Input** (316×44)
+        - "የልጅ የመጀመሪያ ስም"
+      - **Label** (316×20)
+        - "የአባት ስም (አማራጭ)"
+      - **Input** (316×44)
+        - "ዳዊት"
+      - **ETHIOPIAN DOB 3 SELECTS** (316×162)
+        - "የትውልድ ቀን (በኢትዮጵያ ዘመን አቆጣጠር)"
+        - **Label** (100×16)
+          - "ቀን"
+        - **Options** (100×44)
+          - **image** (21×21)
+          - "5"
+        - **Label** (100×16)
+          - "ወር"
+        - **Options** (100×44)
+          - **image** (21×21)
+          - "ኅዳር"
+        - **Label** (100×16)
+          - "ዓመት"
+        - **Options** (100×44)
+          - **image** (21×21)
+          - "2013"
+        - **LIVE AGE & CLASS** (316×66)
+          - _1 text layer without exported wording_
+      - **Fieldset - GENDER** (316×64)
+        - **Legend** (17×20)
+          - _1 text layer without exported wording_
+        - **Label** (153×44)
+          - _1 text layer without exported wording_
+        - **Label** (153×44)
+          - **Input - ግቤት** (18×18)
+            - **image** (16×16)
+          - _1 text layer without exported wording_
+      - **NOTES** (316×84)
+        - **Label** (316×20)
+          - "ተጨማሪ ማስታወሻ (አማራጭ)"
+        - **Textarea** (316×58)
+          - "የጤና ሁኔታ ወይም ልዩ ትኩረት የሚፈልግ ነገር ካለ..."
+      - **Button** (316×44)
+        - _1 text layer without exported wording_
+- **Footer** (390×79)
+  - _2 text layers without exported wording_

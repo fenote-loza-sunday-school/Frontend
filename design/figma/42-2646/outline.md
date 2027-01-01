@@ -1,0 +1,119 @@
+# 42:2646: ዳሽቦርድ - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት (Mobile)
+
+- Screen: `staffMobile.dashboard`, route `/m/dashboard` (mobile entry in `routes.ts`)
+- Frame size: 390×1941
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 14 of 72 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Main** (390×1941)
+  - **Teacher Welcome & Sanctuary Calendar Card** (358×126)
+    - **8fb1[--]a75a040c48c8795835dd4f98336ca71348c59857a36592bd5e097c7cd5.jpg** (48×48)
+    - _1 text layer without exported wording_
+    - **Heading 2** (215×30)
+      - _1 text layer without exported wording_
+    - **Button - ቀን ቀይር** (36×44)
+    - **Sacred Date Banner** (326×38)
+      - _2 text layers without exported wording_
+  - **Urgent Teacher Notification Banner** (358×87)
+    - _2 text layers without exported wording_
+    - "የመምህራን የዛሬው ሰዓት ለውጥ — ከቅዳሴ በኋላ 10:30 በዋናው አዳራሽ አጠቃላይ ስብሰባ አለ።"
+  - **Quick Action Buttons** (358×216)
+    - **Heading 3** (84×20)
+      - _1 text layer without exported wording_
+    - _1 text layer without exported wording_
+    - **Button - Primary Action: Attendance** (358×76)
+      - _2 text layers without exported wording_
+    - **Secondary Quick Actions (2 Columns)** (358×108)
+      - **Button** (175×108)
+        - _2 text layers without exported wording_
+      - **Button** (175×108)
+        - _2 text layers without exported wording_
+  - **Key KPI Summary (2x2 Balanced Cards)** (358×280)
+    - **Heading 3** (156×20)
+      - _1 text layer without exported wording_
+    - _1 text layer without exported wording_
+    - **Card 1: Students** (175×124)
+      - _1 text layer without exported wording_
+      - "[--]"
+      - "ጠቅላላ ተማሪዎች"
+    - **Card 2: Attendance Rate** (175×124)
+      - _1 text layer without exported wording_
+      - "[--%]"
+      - "የሳምንቱ መገኘት"
+    - **Card 3: Fee Collection** (175×124)
+      - _1 text layer without exported wording_
+      - "142.5k"
+      - "የወሩ መዋጮ (ብር)"
+    - **Card 4: Active Teachers** (175×124)
+      - "[--]"
+      - "ንቁ መምህራን"
+  - **Attendance Breakdown by Division** (358×254)
+    - **Heading 3** (152×28)
+      - _1 text layer without exported wording_
+    - _2 text layers without exported wording_
+    - **Progress List** (326×168)
+      - **Division 1: Children** (326×30)
+        - _2 text layers without exported wording_
+      - **Division 2: Juniors / Tadagiwoch** (326×30)
+        - _2 text layers without exported wording_
+      - **Division 3: Youth** (326×30)
+        - _2 text layers without exported wording_
+      - **Division 4: Elders / Parents** (326×30)
+        - _2 text layers without exported wording_
+  - **Upcoming Liturgical Feast & Agenda** (358×351)
+    - **Heading 3** (189×20)
+      - _1 text layer without exported wording_
+    - **Link** (50×45)
+      - _1 text layer without exported wording_
+    - **Agenda Item 1: Feast Day** (358×147)
+      - _4 text layers without exported wording_
+      - **Heading 4** (262×45)
+        - "የኅዳር ጽዮን ማርያም ዓመታዊ በዓል ዝግጅት"
+      - "የመዘምራን ልምምድ፣ የደጀ-ሰላም አገልግሎት ድልድል እና የG2 (8–10) የዝማሬ መርሐ-ግብር።"
+    - **Agenda Item 2: Mid-term Exam** (358×147)
+      - _4 text layers without exported wording_
+      - **Heading 4** (262×45)
+        - "የመንፈቀ ዓመት ፈተና (Mid-term Exam)"
+      - "የሃይማኖት፣ የሥርዓተ-ቤተክርስቲያን እና የግዕዝ ቋንቋ የጽሑፍ ፈተና ለሁሉም ክፍሎች ይሰጣል።"
+  - **Spiritual Scripture Meditation Callout** (358×102)
+    - "የዕለቱ ቃል • ምሳሌ ፳፪:፮"
+    - **Blockquote** (290×52)
+      - _1 text layer without exported wording_
+  - **Section - የገጽ ሁኔታዎች** (358×165)
+    - **HorizontalBorder** (324×131)
+      - _1 text layer without exported wording_
+      - **Tablist** (324×94)
+        - **Button** (114×44)
+          - _1 text layer without exported wording_
+        - **Button** (140×44)
+          - _1 text layer without exported wording_
+        - **Button** (89×44)
+          - _1 text layer without exported wording_
+        - **Button** (96×44)
+          - _1 text layer without exported wording_
+        - **Button** (119×44)
+          - _1 text layer without exported wording_
+- **Header** (390×80)
+  - _2 text layers without exported wording_
+  - **Heading 1** (124×26)
+    - _2 text layers without exported wording_
+  - **Button** (44×44)
+    - _1 text layer without exported wording_
+  - **Button** (44×44)
+    - _1 text layer without exported wording_
+  - **Button - Notifications** (44×44)
+- **Nav** (390×64)
+  - **Link** (64×48)
+    - _1 text layer without exported wording_
+  - **Link** (64×48)
+    - _1 text layer without exported wording_
+  - **Link** (64×48)
+    - _1 text layer without exported wording_
+  - **Link** (64×48)
+    - _1 text layer without exported wording_
+  - **Link** (64×48)
+    - _1 text layer without exported wording_

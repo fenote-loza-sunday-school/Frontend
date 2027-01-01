@@ -1,0 +1,103 @@
+# 12:2882: Staff Sidebar (4 Role Variants)
+
+- Screen: not listed in `routes.ts`
+- Frame size: 1280×946
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 8 of 56 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Aside - የመምህር የጎን ማውጫ** (293×898)
+  - **HorizontalBorder** (291×73)
+    - _3 text layers without exported wording_
+  - **Nav - Teacher navigation** (291×260)
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+  - _1 text layer without exported wording_
+  - "መምህር"
+  - **Button** (263×44)
+    - _1 text layer without exported wording_
+- **Aside - የአስተባባሪ የጎን ማውጫ** (293×898)
+  - **HorizontalBorder** (291×73)
+    - _3 text layers without exported wording_
+  - **Nav - Coordinator navigation** (291×308)
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+  - _1 text layer without exported wording_
+  - "አስተባባሪ"
+  - **Button** (263×44)
+    - _1 text layer without exported wording_
+- **Aside - የአስተዳዳሪ የጎን ማውጫ** (293×898)
+  - **HorizontalBorder** (291×73)
+    - _3 text layers without exported wording_
+  - **Nav - Admin navigation** (291×718)
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - "ተማሪዎችና ክፍሎች"
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - "ትምህርት"
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - "አስተዳደር"
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - "ግንኙነት"
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+  - _1 text layer without exported wording_
+  - "አስተዳዳሪ"
+  - **Button** (263×44)
+    - _1 text layer without exported wording_
+- **Aside - የዋና አስተዳዳሪ የጎን ማውጫ** (293×898)
+  - **HorizontalBorder** (291×73)
+    - _3 text layers without exported wording_
+  - **Nav - Super admin navigation** (291×212)
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+    - **Link** (267×44)
+      - _1 text layer without exported wording_
+  - _1 text layer without exported wording_
+  - "ዋና አስተዳዳሪ"
+  - **Button** (263×44)
+    - _1 text layer without exported wording_
+- **Button - ቋንቋ ቀይር / Switch language** (94×44)
+  - _1 text layer without exported wording_

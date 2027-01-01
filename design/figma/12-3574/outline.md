@@ -1,0 +1,92 @@
+# 12:3574: ሠራተኞችና ሚናዎች (ዋና አስተዳዳሪ) - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት
+
+- Screen: `superAdmin.staffRoles`, route `/super-admin/staff-roles` (desktop entry in `routes.ts`)
+- Frame size: 1280×1024
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 18 of 54 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **MAIN SHELL** (1280×1024)
+  - **Header** (1020×75)
+    - _1 text layer without exported wording_
+    - **Button** (44×44)
+      - "አማ"
+    - **Button** (44×44)
+  - **Main** (1020×949)
+    - **Heading 1** (956×36)
+      - "ሠራተኞችና ሚናዎች"
+    - "አዲስ ሠራተኞችን ይጨምሩ እና ለእያንዳንዱ ሰው የሚና ፈቃዶችን ይመድቡ"
+    - **Section - ADD STAFF FORM** (956×142)
+      - **Heading 2** (914×24)
+        - "አዲስ ሠራተኛ ጨምር"
+      - **Form** (914×64)
+        - **Label** (297×16)
+          - "ሙሉ ስም"
+        - **Input** (297×44)
+          - "ለምሳሌ፡ መምህር ኤርሚያስ"
+        - **Label** (297×16)
+          - "ስልክ ቁጥር"
+        - _1 text layer without exported wording_
+        - **Input** (240×44)
+          - "911 223 344"
+        - **Button** (297×44)
+          - _1 text layer without exported wording_
+    - **TWO-COLUMN STAFF LIST + ROLE PANEL** (956×571)
+      - **Section - STAFF LIST** (548×413)
+        - **Heading 2** (124×24)
+          - _1 text layer without exported wording_
+        - _1 text layer without exported wording_
+        - **Button** (546×70)
+          - _2 text layers without exported wording_
+          - "መምህር"
+        - **Button** (546×71)
+          - _2 text layers without exported wording_
+          - "አስተባባሪ"
+          - "መምህር"
+        - **Button** (546×71)
+          - _2 text layers without exported wording_
+          - "አስተዳዳሪ"
+        - **Button** (546×71)
+          - _3 text layers without exported wording_
+        - **Button** (546×71)
+          - _2 text layers without exported wording_
+          - "ዋና አስተዳዳሪ"
+          - "አስተዳዳሪ"
+      - **Section - ROLE CHECKBOX PANEL FOR SELECTED PERSON** (384×571)
+        - **HorizontalBorder** (342×81)
+          - "የተመረጠ ሠራተኛ ሚና"
+          - **Heading 2** (342×28)
+            - "ዳንኤል ብርሃኑ"
+          - "+251 914 112 233"
+        - **Alert - NO-ROLE WARNING** (342×84)
+          - _2 text layers without exported wording_
+        - **ROLE CHECKBOXES** (342×272)
+          - **Label** (342×62)
+            - _2 text layers without exported wording_
+          - **Label** (342×62)
+            - _2 text layers without exported wording_
+          - **Label** (342×62)
+            - _2 text layers without exported wording_
+          - **Label** (342×62)
+            - _2 text layers without exported wording_
+        - **Button** (342×44)
+          - _1 text layer without exported wording_
+- **Aside - የዋና አስተዳዳሪ የጎን ማውጫ** (260×1024)
+  - **HorizontalBorder** (259×73)
+    - _3 text layers without exported wording_
+  - **Nav - Super admin navigation** (259×212)
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+    - **Link** (235×44)
+      - _1 text layer without exported wording_
+  - _1 text layer without exported wording_
+  - "ዋና አስተዳዳሪ"
+  - **Button** (231×44)
+    - _1 text layer without exported wording_

@@ -1,0 +1,73 @@
+# 12:2243: ተመዝገብ - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት
+
+- Screen: `auth.register`, route `/register` (desktop entry in `routes.ts`)
+- Frame size: 390×1046
+- Source: Figma layer tree, fetched 2027-01-02. Generated, not written by hand.
+- Wording: 15 of 31 text layers have their wording in the layer name. The rest are only called "Text" in Figma, so their wording needs the screenshot. Colours and fonts are not in the layer tree.
+
+## Outline
+
+Bold = named layer with its size in px. Quoted = text as named in Figma. Unnamed wrapper layers are left out.
+
+- **Header - HEADER** (390×75)
+  - **የሎጎ ቦታ / Logo Slot** (44×44)
+    - _1 text layer without exported wording_
+  - _2 text layers without exported wording_
+  - **Button** (44×44)
+    - "አማ"
+  - **Button** (44×44)
+- **Main** (390×892)
+  - **Link** (75×44)
+    - "ወደ መነሻ"
+  - **Link** (99×44)
+    - "መለያ አለዎት? ግባ"
+  - **Section - REGISTRATION CARD** (358×556)
+    - **PROGRESS BAR** (316×32)
+      - "ደረጃ 1 ከ 4"
+      - _1 text layer without exported wording_
+      - **Progressbar** (316×8)
+    - **STEP 1: PARENT INFO** (316×462)
+      - **Heading 1** (316×28)
+        - "የወላጅ ወይም የአሳዳጊ መረጃ"
+      - "ለቤተሰብዎ አንድ መለያ ይፍጠሩ።"
+      - **Label** (316×20)
+        - "ሙሉ ስም"
+      - **Input** (316×44)
+        - "አቶ ዳዊት ተስፋዬ"
+      - **Label** (316×20)
+        - "ስልክ ቁጥር"
+      - _1 text layer without exported wording_
+      - **Input** (253×44)
+        - "911 456 789"
+      - **Label** (316×20)
+        - "የይለፍ ቃል"
+      - **Input** (270×44)
+        - "••••••••"
+      - **Button - የይለፍ ቃል አሳይ** (44×44)
+      - **Label** (316×20)
+        - "የይለፍ ቃል ያረጋግጡ"
+      - **Input** (270×44)
+        - "••••••••"
+      - **Button - የይለፍ ቃል አሳይ** (44×44)
+      - **Button** (316×44)
+        - _1 text layer without exported wording_
+  - **Section - የደረጃና የስህተት ሁኔታ መሞከሪያ** (358×204)
+    - "ደረጃዎች እና የስህተት ሁኔታዎች (Preview):"
+    - **Button** (78×44)
+      - _1 text layer without exported wording_
+    - **Button** (78×44)
+      - _1 text layer without exported wording_
+    - **Button** (78×44)
+      - _1 text layer without exported wording_
+    - **Button** (78×44)
+      - _1 text layer without exported wording_
+    - **Button** (161×44)
+      - _1 text layer without exported wording_
+    - **Button** (161×44)
+      - _1 text layer without exported wording_
+    - **Button** (161×44)
+      - _1 text layer without exported wording_
+    - **Button** (161×44)
+      - _1 text layer without exported wording_
+- **Footer** (390×79)
+  - _2 text layers without exported wording_
