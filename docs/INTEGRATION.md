@@ -88,7 +88,7 @@ sequenceDiagram
 | `GET /attendance?classId&date` | —                                                                            | `AttendanceMark[]`                                                                                                                   | attendance sheet                               |
 | `PUT /attendance`              | `AttendanceMark` (upsert one)                                                | 204                                                                                                                                  | attendance marking (optimistic UI)             |
 | `GET /dashboard/admin`         | —                                                                            | `AdminSummary`: `{ students: { total, newThisWeek }, attendance: { present, total } or null, pendingRegistrations, upcomingEvents }` | admin dashboard stat cards                     |
-| `POST /registrations`          | multipart: fields below + `photo` (JPEG/PNG/WebP ≤ 10 MB, `PHOTO_MAX_BYTES`) | 201 `RegistrationResult`                                                                                                             | child registration (parent session)            |
+| `POST /registrations`          | multipart: fields below + `photo` and `parentPhoto` (JPEG/PNG/WebP, ≤ 10 MB) | 201 `RegistrationResult`                                                                                                             | child registration (parent session)            |
 
 **Shapes** (source of truth: the zod schemas named here):
 
@@ -114,8 +114,15 @@ AttendanceMark = { classId; studentId: string; sessionDate: "YYYY-MM-DD";
 // src/features/dashboard/schemas.ts → adminSummarySchema (see the endpoint table)
 
 // src/features/family/schemas.ts → registrationFieldsSchema (request) / registrationResultSchema (response)
-RegistrationFields = { englishName; amharicName; baptismName; gender; dob; secularGrade; parentName;
-                       phone; address; confessor: "yes"|"no"; service: "yes"|"no"; relationship; studentPassword }
+RegistrationFields = { englishName?; amharicName; baptismName; gender; dob; secularGrade; parentName;
+                       phone; address; confessorName; needsTransport: "yes"|"no"; parentOccupation?;
+                       hasHealthCondition?: "yes"|"no"; healthDetails?; attendedOtherSchool?: "yes"|"no";
+                       otherSchoolName?; certificateSubmitted?: "yes"|"no"; studentPassword }
+// + files: photo (the child) and parentPhoto, each JPEG/PNG/WebP ≤ 10 MB
+// TODO(backend): changed for the school's kids form (issue #14), not yet agreed:
+//   confessor (yes/no) → confessorName; service (church) → needsTransport (the school's transport
+//   service); relationship removed; parentPhoto and the optional fields added. Empty optional
+//   fields are left out, and follow-ups are sent only when their question is answered "yes".
 RegistrationResult = { studentId; studentNumber; classId; className: string; telegramUrl: string | null }
 ```
 

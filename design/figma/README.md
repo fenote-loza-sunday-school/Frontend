@@ -6,6 +6,7 @@ File: `Fenote-loza-new-designs` · key `6QloY7o3ZsCOmgHuQtAf9t` (Starter plan �
 |---|---|---|---|---|
 | `114-2/` | `114:2` | Home — "መነሻ (Redesigned Hybrid)" 1280w | 2026-12-10 | `screenshot.png`, `assets/` (2 photos + 14 icon SVGs), `notes.md` |
 | `42-2/` | `42:2` | Admin dashboard 1024w | 2026-12-10 | `screenshot.png`, `assets/` (20 icon SVGs), `notes.md` |
+| `12-2474/` | `12:2474` | Family: Add a child (phone-width export) | 2027-01-01 | `screenshot.png` (manual export), `notes.md` |
 
 Calls used in Phase 1: `create_session`, `get_variable_defs(114:2)` → `{}` (file has no variables, as expected), `get_design_context(114:2)`, `get_design_context(42:2)`.
 

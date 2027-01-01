@@ -1,6 +1,5 @@
 export { registerStudent } from "./api";
 export {
-  RELATIONSHIPS,
   SECULAR_GRADES,
   registrationFieldsSchema,
   registrationResultSchema,
