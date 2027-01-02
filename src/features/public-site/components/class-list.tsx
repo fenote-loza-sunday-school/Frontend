@@ -1,5 +1,5 @@
 import { getTranslations } from "next-intl/server";
-import { CLASSES } from "@/config/classes";
+import { CLASSES, classAgeRange } from "@/config/classes";
 
 /** Figma 114:219 — the six classes with their age ranges. */
 export async function ClassList() {
@@ -24,14 +24,7 @@ export async function ClassList() {
             <div>
               <p className="font-serif font-bold text-heading">{t(c.labelKey)}</p>
               <p className="text-xs font-medium text-text-muted">
-                {t("classes.age", {
-                  range:
-                    c.maxAge === null
-                      ? `${c.minAge}+`
-                      : c.minAge === c.maxAge
-                        ? `${c.minAge}`
-                        : `${c.minAge}–${c.maxAge}`,
-                })}
+                {t("classes.age", { range: classAgeRange(c) })}
               </p>
             </div>
           </li>

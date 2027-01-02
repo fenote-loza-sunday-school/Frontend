@@ -27,6 +27,12 @@ export function classForAge(age: number): ClassDefinition | null {
   return CLASSES.find((c) => age >= c.minAge && (c.maxAge === null || age <= c.maxAge)) ?? null;
 }
 
+/** "4–6", "7" or "11+", for the `classes.age` message. */
+export function classAgeRange({ minAge, maxAge }: ClassDefinition): string {
+  if (maxAge === null) return `${minAge}+`;
+  return minAge === maxAge ? `${minAge}` : `${minAge}–${maxAge}`;
+}
+
 export function isClassCode(value: string): value is ClassCode {
   return (CLASS_CODES as readonly string[]).includes(value);
 }
