@@ -25,8 +25,9 @@ blues on this page. Do not change it to match Figma.
 | Soft stone `#F5F3EE` | Hymns player and search surfaces | `--palette-neutral-100` `#f3f0eb` |
 | Stone divider `#EFECE7` | Hymns playlist dividers | `--palette-neutral-100` `#f3f0eb` |
 
-Recommendation: use the closest token and add no new ones. If the Hymns page (#9) needs separate
-surface and divider colours, decide that there.
+**Decision (2027-01-02): use the closest token above and add no new ones.** One question is left for the
+Hymns page (#9): Soft stone and Stone divider map to the same token, so decide there whether the
+dividers need a different one.
 
 ## Exact matches (19)
 
