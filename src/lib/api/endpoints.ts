@@ -28,7 +28,7 @@ export const ENDPOINTS = {
     logout: "/auth/logout",
   },
   students: {
-    /** GET ?page&pageSize&search&sort&order → Paginated<Student> */
+    /** GET ?page&pageSize&search&class&year&sort&order → Paginated<Student> */
     list: "/students",
     /** GET → Student */
     detail: (id: string) => `/students/${encodeURIComponent(id)}` as const,

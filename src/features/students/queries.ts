@@ -23,6 +23,8 @@ export function useStudents(params: StudentListParams, { enabled = true } = {}) 
           page: params.page,
           pageSize: params.pageSize,
           search: params.search || undefined,
+          class: params.classCode,
+          year: params.year,
           sort: params.sort?.key,
           order: params.sort?.direction,
         },
