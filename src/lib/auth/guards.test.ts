@@ -24,6 +24,10 @@ describe("route guards", () => {
       redirect: "/unauthorized",
     });
     expect(decideAccess("/admin/finance", ["admin"])).toEqual({ allow: true });
+    expect(decideAccess("/admin/students", ["admin"])).toEqual({ allow: true });
+    expect(decideAccess("/admin/students", ["super_admin"])).toEqual({ allow: true });
+    for (const role of ["teacher", "coordinator", "parent", "student"] as const)
+      expect(decideAccess("/admin/students", [role]), role).toMatchObject({ allow: false });
     expect(decideAccess("/super-admin/settings", ["admin"])).toMatchObject({ allow: false });
     expect(decideAccess("/family", ["parent"])).toEqual({ allow: true });
     expect(decideAccess("/family", ["student"])).toEqual({ allow: true });

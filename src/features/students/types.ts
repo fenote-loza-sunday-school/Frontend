@@ -1,4 +1,5 @@
 import type { z } from "zod";
+import type { ClassCode } from "@/config/classes";
 import type { SortOrder } from "@/lib/api/schemas";
 import type { studentSchema } from "./schemas";
 
@@ -12,5 +13,10 @@ export interface StudentListParams {
   page: number;
   pageSize: number;
   search?: string;
+  // TODO(backend): the two filters are proposed for the admin student list (issue #17), not agreed yet.
+  /** Only students who are in this class now */
+  classCode?: ClassCode;
+  /** Only students enrolled in this Ethiopian school year, e.g. 2019 */
+  year?: number;
   sort?: { key: StudentSortKey; direction: SortOrder };
 }

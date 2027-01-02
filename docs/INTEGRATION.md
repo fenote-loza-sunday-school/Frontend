@@ -137,6 +137,12 @@ RegistrationFields = { englishName?; amharicName; baptismName; gender; dob; secu
 RegistrationResult = { studentId; studentNumber; classId; className: string; telegramUrl: string | null }
 ```
 
+`GET /students` filters, `TODO(backend)`: proposed for the admin student list (issue #17), not agreed yet.
+
+- `class=G2` returns only students whose `currentClass` is G2.
+- `year=2019` returns only students enrolled in that Ethiopian school year.
+- `search` also matches the parent's or guardian's name.
+
 Business rules the UI already assumes (please confirm they live in the backend):
 
 - Class is assigned from age: KG 4–6, G1 7, G2 8, G3 9, G4 10, G5 11+.

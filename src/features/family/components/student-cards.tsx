@@ -14,7 +14,7 @@ import {
 } from "@/components/ui";
 import { CLASSES, classAgeRange } from "@/config/classes";
 import { href } from "@/config/routes";
-import { type Student, useStudent, useStudents } from "@/features/students";
+import { type Student, studentName, useStudent, useStudents } from "@/features/students";
 
 /** More than any family needs, so the page has no pagination. */
 const MAX_CHILDREN = 50;
@@ -71,9 +71,7 @@ export function StudentCards({ studentId, year }: { studentId: string | null; ye
 
 function StudentCard({ student, year }: { student: Student; year: number }) {
   const t = useTranslations();
-  const fullName = `${student.firstName} ${student.lastName}`.trim();
-  const name =
-    useLocale() === "en" ? fullName || student.amharicName : student.amharicName || fullName;
+  const name = studentName(student, useLocale());
   const schoolClass = CLASSES.find((c) => c.code === student.currentClass);
   const params = { studentId: student.id };
   return (
