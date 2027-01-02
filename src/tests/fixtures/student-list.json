@@ -9,6 +9,7 @@
       "baptismName": "ገብረ ማርያም",
       "gender": "male",
       "dateOfBirth": "2018-03-14",
+      "currentClass": "G2",
       "enrollmentStatus": "active",
       "photoUrl": null
     },
@@ -21,6 +22,7 @@
       "baptismName": "ወለተ ማርያም",
       "gender": "female",
       "dateOfBirth": "2021-09-01",
+      "currentClass": "KG",
       "enrollmentStatus": "active",
       "photoUrl": null
     }
