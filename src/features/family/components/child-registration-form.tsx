@@ -2,6 +2,7 @@
 
 import { type ChangeEvent, type ReactNode, useState } from "react";
 import Link from "next/link";
+import { useQueryClient } from "@tanstack/react-query";
 import { useTranslations } from "next-intl";
 import { Alert } from "@/components/feedback/alert";
 import {
@@ -20,6 +21,7 @@ import { PASSWORD_MIN_LENGTH } from "@/config/constants";
 import { getAge } from "@/lib/date/age";
 import { validateFile } from "@/lib/api/upload";
 import { useZodForm } from "@/lib/forms/use-zod-form";
+import { studentKeys } from "@/features/students";
 import { registerStudent } from "../api";
 import {
   type RegistrationFields,
@@ -75,6 +77,7 @@ type Props = { parentName: string; phone?: string; childTitle?: string };
 export function ChildRegistrationForm({ parentName, phone = "", childTitle }: Props) {
   const [result, setResult] = useState<RegistrationResult | null>(null);
   const [formKey, setFormKey] = useState(0);
+  const queryClient = useQueryClient();
   if (result) {
     return (
       <RegistrationSuccess
@@ -92,7 +95,11 @@ export function ChildRegistrationForm({ parentName, phone = "", childTitle }: Pr
       parentName={parentName}
       phone={phone}
       childTitle={childTitle}
-      onDone={setResult}
+      onDone={(registered) => {
+        setResult(registered);
+        // The family home must show the new child straight away.
+        void queryClient.invalidateQueries({ queryKey: studentKeys.lists() });
+      }}
     />
   );
 }
