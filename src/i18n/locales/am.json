@@ -380,6 +380,28 @@
     "subtitle": "ክፍል የሚመደበው በልጁ ዕድሜ መሠረት ነው (KG–G5)።",
     "childTitle": "የልጁ መረጃ"
   },
+  "studentPage": {
+    "back": "ወደ ቤተሰብ ገጽ ተመለስ",
+    "studentNumber": "የተማሪ መለያ ቁጥር",
+    "noStudentNumber": "ገና አልተሰጠም",
+    "yearSeason": "{year} ዓ.ም · {season}",
+    "myClass": "የእኔ ክፍል",
+    "class": "ክፍል",
+    "teacher": "መምህር",
+    "yearAndSeason": "ዓመት እና ወቅት",
+    "classTime": "የክፍል ሰዓት",
+    "personal": "የግል መረጃ",
+    "fullName": "ሙሉ ስም",
+    "dateOfBirth": "የትውልድ ቀን",
+    "ageAndGender": "ዕድሜ እና ጾታ",
+    "age": "{age} ዓመት",
+    "guardian": "ወላጅ / አሳዳጊ",
+    "missing": "ገና አልገባም",
+    "correctionNote": "መረጃዎን ወይም የይለፍ ቃልዎን ለማስተካከል ወላጅዎን ከቤተሰብ ገጽ እንዲቀይሩልዎት ይጠይቁ።",
+    "announcements": "ማስታወቂያዎች",
+    "noAnnouncements": "እስካሁን ማስታወቂያ የለም",
+    "noAnnouncementsBody": "ከትምህርት ቤቱና ከክፍሉ የሚመጡ ማስታወቂያዎች እዚህ ይታያሉ።"
+  },
   "home": {
     "dateChip": "{date} · {season}",
     "heroTitle": "ልጆቻችንን በሃይማኖት፣ በፍቅርና በዕውቀት እናሳድግ",

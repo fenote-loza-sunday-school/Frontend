@@ -32,6 +32,8 @@ export const ENDPOINTS = {
     list: "/students",
     /** GET → Student */
     detail: (id: string) => `/students/${encodeURIComponent(id)}` as const,
+    /** GET → StudentAnnouncement[], newest first */
+    announcements: (id: string) => `/students/${encodeURIComponent(id)}/announcements` as const,
   },
   classes: {
     /** GET → SchoolClass[] */
