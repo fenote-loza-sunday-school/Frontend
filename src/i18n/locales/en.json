@@ -353,6 +353,28 @@
     "subtitle": "The class is assigned by the child's age (KG–G5).",
     "childTitle": "Child details"
   },
+  "studentPage": {
+    "back": "Back to family home",
+    "studentNumber": "Student ID number",
+    "noStudentNumber": "Not assigned yet",
+    "yearSeason": "{year} E.C. · {season}",
+    "myClass": "My class",
+    "class": "Class",
+    "teacher": "Teacher",
+    "yearAndSeason": "Year and season",
+    "classTime": "Class time",
+    "personal": "Personal information",
+    "fullName": "Full name",
+    "dateOfBirth": "Date of birth",
+    "ageAndGender": "Age and gender",
+    "age": "{age} years",
+    "guardian": "Parent or guardian",
+    "missing": "Not added yet",
+    "correctionNote": "To correct your details or password, ask your parent to change them from the family page.",
+    "announcements": "Announcements",
+    "noAnnouncements": "No announcements yet",
+    "noAnnouncementsBody": "Announcements from the school and the class will appear here."
+  },
   "home": {
     "dateChip": "{date} · {season}",
     "heroTitle": "Raising our children in faith, love and knowledge",
