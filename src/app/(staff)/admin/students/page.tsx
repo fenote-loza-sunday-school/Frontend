@@ -1,10 +1,11 @@
-import { ScreenPlaceholder, screenMetadata } from "@/components/layout/screen-placeholder";
+import { screenMetadata } from "@/components/layout/screen-placeholder";
+import { StudentList } from "@/features/students";
 import { requireScreenAccess } from "@/lib/auth/session";
+import { academicYearForDate, todayInEthiopia } from "@/lib/date";
 
-// Placeholder — replace with the feature page when this screen is built (see README → "Add a feature").
 export const generateMetadata = screenMetadata("admin.students");
 
 export default async function Page() {
   await requireScreenAccess("admin.students");
-  return <ScreenPlaceholder id="admin.students" />;
+  return <StudentList currentYear={academicYearForDate(todayInEthiopia())} />;
 }

@@ -22,6 +22,7 @@ import {
   todayInEthiopia,
 } from "@/lib/date";
 import { useStudentAnnouncements } from "../announcements";
+import { studentName } from "../name";
 import { useStudent } from "../queries";
 import type { Student } from "../types";
 
@@ -71,9 +72,7 @@ function Details({
 }: { student: Student } & Omit<StudentProfileProps, "studentId">) {
   const t = useTranslations();
   const locale = useLocale() === "en" ? "en" : "am";
-  const latinName = `${student.firstName} ${student.lastName}`.trim();
-  const name =
-    locale === "en" ? latinName || student.amharicName : student.amharicName || latinName;
+  const name = studentName(student, locale);
   const missing = t("studentPage.missing");
   const schoolClass = CLASSES.find((c) => c.code === student.currentClass);
   const classText =
