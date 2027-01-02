@@ -28,6 +28,21 @@ export const studentSchema = z.object({
   enrollmentStatus: z.enum(ENROLLMENT_STATUSES),
   /** Absolute or /api-relative URL served by the backend, or null */
   photoUrl: z.string().nullable(),
+  // TODO(backend): proposed for the student page (issue #15), not agreed yet. Shown as "not added yet" when missing.
+  guardianName: z.string().nullish(),
+  teacherName: z.string().nullish(),
+  /** Free text, e.g. "Sunday, 8:00–10:00" */
+  classTime: z.string().nullish(),
 });
+
+/** GET /students/{id}/announcements item. TODO(backend): proposed for issue #15, not agreed yet. */
+export const studentAnnouncementSchema = z.object({
+  id: z.string().min(1),
+  /** Gregorian YYYY-MM-DD */
+  date: z.iso.date(),
+  title: z.string(),
+  body: z.string(),
+});
+export const studentAnnouncementsResponseSchema = z.array(studentAnnouncementSchema);
 
 export const studentListResponseSchema = paginated(studentSchema);

@@ -1,12 +1,16 @@
 import { describe, expect, it } from "vitest";
 import { sessionSchema } from "@/lib/auth/schemas";
-import { studentListResponseSchema } from "@/features/students/schemas";
+import {
+  studentAnnouncementsResponseSchema,
+  studentListResponseSchema,
+} from "@/features/students/schemas";
 import { classListResponseSchema } from "@/features/classes/schemas";
 import { registrationResultSchema } from "@/features/family/schemas";
 import { adminSummarySchema } from "@/features/dashboard/schemas";
 import adminSummary from "@/tests/fixtures/admin-summary.json";
 import sessions from "@/tests/fixtures/sessions.json";
 import studentList from "@/tests/fixtures/student-list.json";
+import studentAnnouncements from "@/tests/fixtures/student-announcements.json";
 import classes from "@/tests/fixtures/classes.json";
 import registration from "@/tests/fixtures/registration-result.json";
 
@@ -21,6 +25,8 @@ describe("API contracts", () => {
   );
   it("student list", () =>
     expect(studentListResponseSchema.safeParse(studentList).success).toBe(true));
+  it("student announcements", () =>
+    expect(studentAnnouncementsResponseSchema.safeParse(studentAnnouncements).success).toBe(true));
   it("class list", () => expect(classListResponseSchema.safeParse(classes).success).toBe(true));
   it("registration result", () =>
     expect(registrationResultSchema.safeParse(registration).success).toBe(true));

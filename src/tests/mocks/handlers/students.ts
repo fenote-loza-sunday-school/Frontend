@@ -1,5 +1,6 @@
 import { HttpResponse } from "msw";
 import { ENDPOINTS } from "@/lib/api/endpoints";
+import announcements from "@/tests/fixtures/student-announcements.json";
 import list from "@/tests/fixtures/student-list.json";
 import { mockApi } from "../api";
 
@@ -28,4 +29,7 @@ export const studentHandlers = [
           { status: 404 },
         );
   }),
+  ...mockApi.get(`${ENDPOINTS.students.list}/:id/announcements`, ({ params }) =>
+    HttpResponse.json(params.id === "stu-0001" ? announcements : []),
+  ),
 ];
