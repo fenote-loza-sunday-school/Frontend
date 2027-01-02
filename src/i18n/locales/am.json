@@ -345,6 +345,33 @@
     "parentPhoto": "የወላጅ / አሳዳጊ ፎቶ",
     "parentPhotoHelp": "ግልጽ የፊት ፎቶ። PNG፣ JPG ወይም WEBP፣ እስከ 10 MB።"
   },
+  "familyHome": {
+    "schoolYear": "የትምህርት ዘመን፡ {year} ዓ.ም",
+    "season": "{year} ዓ.ም · {season} ({months})",
+    "months": {
+      "bega": "መስከረም–ግንቦት",
+      "kiremt": "ሰኔ–ጳጉሜን"
+    },
+    "greeting": "ሰላም፣ {name}",
+    "parentSubtitle": "የተመዘገቡ ልጆችዎን መረጃ፣ የተማሪ መለያ ቁጥር እና የክፍል ሁኔታ እዚህ ይከታተሉ።",
+    "studentSubtitle": "መረጃዎን፣ የተማሪ መለያ ቁጥርዎን እና ክፍልዎን እዚህ ይመልከቱ።",
+    "addChild": "ሌላ ልጅ ጨምር",
+    "upToDate": "የቤተሰብዎ መረጃ በትክክል ተዘምኗል። ሁሉም የተመዘገቡ ልጆች ከዚህ በታች ይታያሉ።",
+    "childrenTitle": "የተመዘገቡ ልጆች",
+    "studentTitle": "የእኔ መረጃ",
+    "studentNumber": "የተማሪ መለያ ቁጥር",
+    "noStudentNumber": "ገና አልተሰጠም",
+    "details": "ዝርዝር",
+    "idCard": "መታወቂያ ካርድ",
+    "status": {
+      "inactive": "በትምህርት ላይ ያልሆነ",
+      "graduated": "የተመረቀ",
+      "withdrawn": "ያቋረጠ"
+    },
+    "emptyTitle": "እስካሁን የተመዘገበ ልጅ የለም",
+    "emptyBody": "የልጅዎን መረጃ እና የተማሪ መለያ ቁጥር እዚህ ለማየት ልጅዎን ያስመዝግቡ።",
+    "emptyAction": "ልጅ መዝግብ"
+  },
   "addChild": {
     "back": "ወደ ቤተሰብ ገጽ ተመለስ",
     "parentLabel": "የተመዘገበ የወላጅ መለያ",
