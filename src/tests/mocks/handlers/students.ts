@@ -18,7 +18,8 @@ export const studentHandlers = [
       : list.items;
     return HttpResponse.json({ items, total: items.length, page, pageSize });
   }),
-  ...mockApi.get(ENDPOINTS.students.detail(":id"), ({ params }) => {
+  // detail() URL-encodes its argument, so the ":id" pattern has to be added to the list path.
+  ...mockApi.get(`${ENDPOINTS.students.list}/:id`, ({ params }) => {
     const student = list.items.find((s) => s.id === params.id);
     return student
       ? HttpResponse.json(student)
