@@ -76,4 +76,4 @@ To add a missing screenshot: select the frame in Figma, Export, PNG 1x, and save
 - The file has no comments (read 2027-01-02).
 - `12:2164`, `12:2243`, `12:2474`, `12:2731` and `12:2805` are 390 px wide, although `routes.ts` lists them as desktop frames. They have no desktop version.
 - **Class ages disagree.** `12:1984` says KG 4–5, G1 6–7, G2 8–10, G3 11–12, G4 13–14, G5 15–18, and `12:2352`, `12:2587`, `12:3126`, `12:3768`, `12:4503` and `42:493` also show G2 as 8–10. The redesigned home (`114:2`) and `src/config/classes.ts` use KG 4–6, G1 7, G2 8, G3 9, G4 10, G5 11+. The school needs to confirm which is right.
-- The "Color Palette" page (`125:2`) has **not** been compared with `src/styles/tokens.css` yet: it could not be read before the limit ran out.
+- The "Color Palette" page (`125:2`) is compared with `src/styles/tokens.css` in [125-2/notes.md](125-2/notes.md): 19 of 29 colours match exactly, 3 blues are replaced on purpose by the brand blue `#10509b`, and 7 light colours have a close token.
