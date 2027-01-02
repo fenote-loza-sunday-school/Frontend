@@ -26,6 +26,8 @@ describe("route guards", () => {
     expect(decideAccess("/admin/finance", ["admin"])).toEqual({ allow: true });
     expect(decideAccess("/super-admin/settings", ["admin"])).toMatchObject({ allow: false });
     expect(decideAccess("/family", ["parent"])).toEqual({ allow: true });
+    expect(decideAccess("/family", ["student"])).toEqual({ allow: true });
+    expect(decideAccess("/family", ["admin"])).toMatchObject({ allow: false });
     expect(decideAccess("/students/abc/id-card", ["student"])).toEqual({ allow: true });
     expect(decideAccess("/family/children/new", ["student"])).toMatchObject({ allow: false });
     expect(decideAccess("/family/children/new", ["parent"])).toEqual({ allow: true });

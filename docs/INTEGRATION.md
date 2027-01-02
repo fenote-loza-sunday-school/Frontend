@@ -102,7 +102,12 @@ Session = { userId: string; firstName: string; lastName: string;
 Student = { id: string; studentNumber: string | null /* KG|G1–G5-YYYY-NNNN, never changes */;
             firstName; lastName; amharicName; baptismName: string;
             gender: "male"|"female"|null; dateOfBirth: "YYYY-MM-DD";
-            enrollmentStatus: "active"|"inactive"|"graduated"|"withdrawn"; photoUrl: string | null }
+            enrollmentStatus: "active"|"inactive"|"graduated"|"withdrawn"; photoUrl: string | null;
+            currentClass?: "KG"|"G1"|"G2"|"G3"|"G4"|"G5"|null }
+// TODO(backend): currentClass is proposed for the family home (issue #13), not agreed yet. It is the
+//   class the student is in now; studentNumber keeps the class of the first registration.
+//   Also confirm: for a parent, GET /students returns only their own children, even when the
+//   same account is also a teacher's.
 
 // src/features/classes/schemas.ts → schoolClassSchema
 SchoolClass = { id; name: string; ageGroupMin; ageGroupMax: number; telegramUrl: string | null; academicYearId: string }

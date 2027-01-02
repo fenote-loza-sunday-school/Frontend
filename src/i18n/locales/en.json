@@ -345,6 +345,33 @@
     "parentPhoto": "Parent or guardian photo",
     "parentPhotoHelp": "A clear photo of the face. PNG, JPG or WEBP, up to 10 MB."
   },
+  "familyHome": {
+    "schoolYear": "School year: {year} E.C.",
+    "season": "{year} E.C. · {season} ({months})",
+    "months": {
+      "bega": "Meskerem–Ginbot",
+      "kiremt": "Sene–Pagume"
+    },
+    "greeting": "Hello, {name}",
+    "parentSubtitle": "Follow your registered children's details, student ID numbers and classes here.",
+    "studentSubtitle": "See your details, student ID number and class here.",
+    "addChild": "Add another child",
+    "upToDate": "Your family's information is up to date. All registered children are shown below.",
+    "childrenTitle": "Registered children",
+    "studentTitle": "My details",
+    "studentNumber": "Student ID number",
+    "noStudentNumber": "Not assigned yet",
+    "details": "Details",
+    "idCard": "ID card",
+    "status": {
+      "inactive": "Inactive",
+      "graduated": "Graduated",
+      "withdrawn": "Withdrawn"
+    },
+    "emptyTitle": "No children registered yet",
+    "emptyBody": "Register your child to see their details and student ID number here.",
+    "emptyAction": "Register a child"
+  },
   "addChild": {
     "back": "Back to family home",
     "parentLabel": "Registered parent account",

@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { paginated } from "@/lib/api/schemas";
+import { CLASS_CODES } from "@/config/classes";
 import { STUDENT_ID_PATTERN } from "@/lib/utils/student-id";
 
 /**
@@ -19,6 +20,11 @@ export const studentSchema = z.object({
   gender: z.enum(["male", "female"]).nullable(),
   /** Gregorian YYYY-MM-DD; display with formatIsoAsEthiopian */
   dateOfBirth: z.iso.date(),
+  /**
+   * The class the student is in now. Never derive it from studentNumber, which keeps the first class.
+   * TODO(backend): proposed field (issue #13), not agreed yet; the UI hides the class when it is missing.
+   */
+  currentClass: z.enum(CLASS_CODES).nullish(),
   enrollmentStatus: z.enum(ENROLLMENT_STATUSES),
   /** Absolute or /api-relative URL served by the backend, or null */
   photoUrl: z.string().nullable(),
