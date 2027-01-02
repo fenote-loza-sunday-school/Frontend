@@ -35,7 +35,7 @@ To add a missing screenshot: select the frame in Figma, Export, PNG 1x, and save
 | `12:2243` | ተመዝገብ - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት | `/register` | 390×1046 | [outline](12-2243/outline.md) | **missing** |
 | `12:2352` | የቤተሰብ ገጽ - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት | `/family` | 1280×1025 | [outline](12-2352/outline.md) | [screenshot](12-2352/screenshot.png) |
 | `12:2474` | ሌላ ልጅ ጨምር - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት | `/family/children/new` | 390×1064 | [outline](12-2474/outline.md) | [screenshot](12-2474/screenshot.png) |
-| `12:2587` | የተማሪ ገጽ - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት | `/students/[studentId]` | 1280×1025 | [outline](12-2587/outline.md) | **missing** |
+| `12:2587` | የተማሪ ገጽ - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት | `/students/[studentId]` | 1280×1025 | [outline](12-2587/outline.md) | [screenshot](12-2587/screenshot.png) |
 | `12:2731` | የይለፍ ቃል ረሱ (ቤተሰብ) - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት | `/forgot-password/family` | 390×884 | [outline](12-2731/outline.md) | **missing** |
 | `12:2805` | የይለፍ ቃል ረሱ (ሠራተኞች) - ፍኖተ ሎዛ ሰንበት ትምህርት ቤት | `/forgot-password/staff` | 390×884 | [outline](12-2805/outline.md) | **missing** |
 | `12:2882` | Staff Sidebar (4 Role Variants) | not in `routes.ts` | 1280×946 | [outline](12-2882/outline.md) | **missing** |
