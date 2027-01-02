@@ -42,7 +42,7 @@ export function FamilyHome({ name, year, season, studentId }: FamilyHomeProps) {
         {isParent ? (
           <Link
             href="/family/children/new"
-            className={buttonClasses({ className: "w-full sm:w-auto" })}
+            className={buttonClasses({ className: "w-full md:w-auto" })}
           >
             <Icon name="personAdd" size={20} />
             {t("familyHome.addChild")}
